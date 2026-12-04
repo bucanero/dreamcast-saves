@@ -1,4 +1,4 @@
-v67813.vmi=new flyers...dopita..fedetenko..and the like (fedoruk) 
+v67813.vmi=new flyers... dopita.. fedetenko.. and the like (fedoruk) 
 v41034.vmi=new rosters and some dynamic creadted players 
 v62214.vmi=complete flyers team as of 01-01-02 
 v70236.vmi=Rosters as of 01-26-01. 

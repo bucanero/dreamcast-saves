@@ -10,7 +10,7 @@ permalink: ./rsrogue/
 
 | Icon | Filename | VMI | VMS | Description |
 |------|----------|-----|-----|-------------|
-| ![Rainbow Six: Rogue Spear](../icons/ROGUE_SP.CM2.GIF) | `ROGUE_SP.CM2` | [v99068.vmi](v99068.vmi) | [v99068.VMS](v99068.VMS) | All stages in recruit level complete.Very few deads.  |
+| ![Rainbow Six: Rogue Spear](../icons/ROGUE_SP.CM2.GIF) | `ROGUE_SP.CM2` | [v99068.vmi](v99068.vmi) | [v99068.VMS](v99068.VMS) | All stages in recruit level complete. Very few deads.  |
 | ![Rainbow Six: Rogue Spear](../icons/ROGUE_SP.CM2.GIF) | `ROGUE_SP.CM2` | [v41423.vmi](v41423.vmi) | [v41423.VMS](v41423.VMS) | All missions completed  |
 | ![Rainbow Six: Rogue Spear](../icons/ROGUE_SP.CM2.GIF) | `ROGUE_SP.CM2` | [v20049.vmi](v20049.vmi) | [v20049.VMS](v20049.VMS) | I am on tha 3rd level I just cannot beat that level u try to beat that level if u do email me.  |
 | ![Rainbow Six: Rogue Spear](../icons/ROGUE_SP.CM2.GIF) | `ROGUE_SP.CM2` | [v68861.vmi](v68861.vmi) | [v68861.VMS](v68861.VMS) | ABSOLUTALY PERFECT ALL MISSIONS COMPLETE NO ONE KILLED  ELITE MODE (WASN'T EASY)TALENTO MADE IN BRASIL  |

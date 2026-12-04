@@ -10,11 +10,11 @@ permalink: ./aerowings2/
 
 | Icon | Filename | VMI | VMS | Description |
 |------|----------|-----|-----|-------------|
-| ![Aero Wings 2: Air Strike](../icons/AEROWIN2.SYS.GIF) | `AEROWIN2.SYS` | [v36311.vmi](v36311.vmi) | [v36311.VMS](v36311.VMS) | This save contains all 23 planes, all extra options, all levels beaten, very cool replay, all Fighter pilot missioncomplete.  |
+| ![Aero Wings 2: Air Strike](../icons/AEROWIN2.SYS.GIF) | `AEROWIN2.SYS` | [v36311.vmi](v36311.vmi) | [v36311.VMS](v36311.VMS) | This save contains all 23 planes, all extra options, all levels beaten, very cool replay, all Fighter pilot mission complete.  |
 | ![Aero Wings 2: Air Strike](../icons/AEROWIN2.SYS.GIF) | `AEROWIN2.SYS` | [v22200.vmi](v22200.vmi) | [v22200.VMS](v22200.VMS) | This save contains a shocking 364 kills, 50 carrier landings, all 23 planes which includes F-18 agressor 1, F-15 agressor 2, and the XF3 super recipro, along with all the regulars. I will have another when I reach 500 kills, and 100 carrier lan |
 | ![Aero Wings 2: Air Strike](../icons/AEROWIN2.000.GIF) | `AEROWIN2.000` | [v22413.vmi](v22413.vmi) | [v22413.VMS](v22413.VMS) | Everything unlocked plus 2 cool replays  |
 | ![Aero Wings 2: Air Strike](../icons/AEROWIN2.SYS.GIF) | `AEROWIN2.SYS` | [v60076.vmi](v60076.vmi) | [v60076.VMS](v60076.VMS) | All levels beaten, extra levels unlocked, all 22 planes unloked, including F-15 agressor 2, and XF3. Plus 201 kills.  |
-| ![Aero Wings 2: Air Strike](../icons/AEROWIN2.000.GIF) | `AEROWIN2.000` | [v43351.vmi](v43351.vmi) | [v43351.VMS](v43351.VMS) | Water trails behind F-1 as it goessupersonic barely over the ocean, followed by an edgey landing.  |
+| ![Aero Wings 2: Air Strike](../icons/AEROWIN2.000.GIF) | `AEROWIN2.000` | [v43351.vmi](v43351.vmi) | [v43351.VMS](v43351.VMS) | Water trails behind F-1 as it goes supersonic barely over the ocean, followed by an edgey landing.  |
 | ![Aero Wings 2: Air Strike](../icons/AEROWIN2.003.GIF) | `AEROWIN2.003` | [v51815.vmi](v51815.vmi) | [v51815.VMS](v51815.VMS) | F-14A Carrier landing under fire/shoot down 2 F-15 aggressors.  |
 | ![Aero Wings 2: Air Strike](../icons/AEROWIN2.001.GIF) | `AEROWIN2.001` | [v4721.vmi](v4721.vmi) | [v4721.VMS](v4721.VMS) | Perfect F-18 Carrier landings....  |
 | ![Aero Wings 2: Air Strike](../icons/AEROWIN2.000.GIF) | `AEROWIN2.000` | [v6206.vmi](v6206.vmi) | [v6206.VMS](v6206.VMS) | F-14A Carrier landing/evening/aircraft armed  |

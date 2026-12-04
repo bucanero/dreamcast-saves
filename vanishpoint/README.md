@@ -10,9 +10,9 @@ permalink: ./vanishpoint/
 
 | Icon | Filename | VMI | VMS | Description |
 |------|----------|-----|-----|-------------|
-| ![Vanishing Point](../icons/VNISHNPT.SYS.GIF) | `VNISHNPT.SYS` | [v96161.vmi](v96161.vmi) | [v96161.VMS](v96161.VMS) | To Put it Bluntly, But Sweet.This Download Is 100% Complete  |
+| ![Vanishing Point](../icons/VNISHNPT.SYS.GIF) | `VNISHNPT.SYS` | [v96161.vmi](v96161.vmi) | [v96161.VMS](v96161.VMS) | To Put it Bluntly, But Sweet. This Download Is 100% Complete  |
 | ![Vanishing Point](../icons/VNISHNPT.SYS.GIF) | `VNISHNPT.SYS` | [v85915.vmi](v85915.vmi) | [v85915.VMS](v85915.VMS) | All modes cleared, all tracks and all cars. Use the Viper RT-10 and say if it's not the best game of racing!  |
-| ![Vanishing Point](../icons/VNISHNPT.SYS.GIF) | `VNISHNPT.SYS` | [v94515.vmi](v94515.vmi) | [v94515.VMS](v94515.VMS) | ummm ahh...4 pros only....all cars, trax n tunes!  |
+| ![Vanishing Point](../icons/VNISHNPT.SYS.GIF) | `VNISHNPT.SYS` | [v94515.vmi](v94515.vmi) | [v94515.VMS](v94515.VMS) | ummm ahh...4 pros only.... all cars, trax n tunes!  |
 | ![Vanishing Point](../icons/VNISHNPT.SYS.GIF) | `VNISHNPT.SYS` | [v82234.vmi](v82234.vmi) | [v82234.VMS](v82234.VMS) | 5 cars 2 secret cars 12 tracks and stunt finished  |
 | ![Vanishing Point](../icons/VNISHNPT.SYS.GIF) | `VNISHNPT.SYS` | [v8703.vmi](v8703.vmi) | [v8703.VMS](v8703.VMS) | All tracks and options, more than 20 cars, and 7 tune options.  |
 | ![Vanishing Point](../icons/VNISHNPT.SYS.GIF) | `VNISHNPT.SYS` | [v90933.vmi](v90933.vmi) | [v90933.VMS](v90933.VMS) | All cars, tracks, tune ups, this one is complete.  |
@@ -21,7 +21,7 @@ permalink: ./vanishpoint/
 | ![Vanishing Point](../icons/VNISHNPT.SYS.GIF) | `VNISHNPT.SYS` | [v15424.vmi](v15424.vmi) | [v15424.VMS](v15424.VMS) | 10 normal cars open, 9 secret cars.  CWG mode beaten and one cheat unlocked.    |
 | ![Vanishing Point](../icons/VNISHNPT.SYS.GIF) | `VNISHNPT.SYS` | [v31381.vmi](v31381.vmi) | [v31381.VMS](v31381.VMS) | all stunts opened except last one two tune up options opened two secret cars opened.  |
 | ![Vanishing Point](../icons/VNISHNPT.SYS.GIF) | `VNISHNPT.SYS` | [v93427.vmi](v93427.vmi) | [v93427.VMS](v93427.VMS) | All cars unlocked.  |
-| ![Vanishing Point](../icons/VNISHNPT.SYS.GIF) | `VNISHNPT.SYS` | [v95731.vmi](v95731.vmi) | [v95731.VMS](v95731.VMS) | 5 cars and 2 secret cars unlocked. all tracks in single mode (regular direction) all but last stunt track unlocked. iknow its not alot but its a good start.  |
+| ![Vanishing Point](../icons/VNISHNPT.SYS.GIF) | `VNISHNPT.SYS` | [v95731.vmi](v95731.vmi) | [v95731.VMS](v95731.VMS) | 5 cars and 2 secret cars unlocked. all tracks in single mode (regular direction) all but last stunt track unlocked. i know its not alot but its a good start.  |
 | ![Vanishing Point](../icons/VNISHNPT.SYS.GIF) | `VNISHNPT.SYS` | [v3132.vmi](v3132.vmi) | [v3132.VMS](v3132.VMS) | Almost all stunts unlocked except for last one and 3 car unlocked.  |
 | ![Vanishing Point](../icons/VNISHNPT.SYS.GIF) | `VNISHNPT.SYS` | [v6158.vmi](v6158.vmi) | [v6158.VMS](v6158.VMS) | 5 cars and 3 secret cars.  |
 | ![Vanishing Point](../icons/VNISHNPT.SYS.GIF) | `VNISHNPT.SYS` | [v82699.vmi](v82699.vmi) | [v82699.VMS](v82699.VMS) | All stunts unlocked. All single races unlocked along with several reverse tracks. 5 secret cars unlocked.  |

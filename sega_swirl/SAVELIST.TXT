@@ -1,6 +1,6 @@
 v88351.vmi=Try to beat this. 
 v4692.vmi=Try these scores out. 
-v30522.vmi=Beat these scores me,my girlfriend,and my bud got.I got to level 9.Bring it. 
+v30522.vmi=Beat these scores me, my girlfriend, and my bud got. I got to level 9.Bring it. 
 v41763.vmi=My high scores they are beatable but i have some kool names for the scorers. 
 v4230.vmi=My score is 28 thousand something 
 v53983.vmi=Level 6 try to beat it. 
