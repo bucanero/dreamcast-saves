@@ -15,7 +15,7 @@ permalink: ./samba/
 | ![Samba de Amigo](../icons/SAMBAUS1.SYS.GIF) | `SAMBAUS1.SYS` | [v53877.vmi](v53877.vmi) | [v53877.VMS](v53877.VMS) | This is the best game file for sure. It has 22 songs. All the songs unlocked plus the 9 downloaded songs.  |
 | ![Samba de Amigo](../icons/SAMBAUS1.SYS.GIF) | `SAMBAUS1.SYS` | [v39888.vmi](v39888.vmi) | [v39888.VMS](v39888.VMS) | exclusive Sofdec.com save: * All Songs Unlocked. * 4 Exclusive Songs. * All maracas SE effects unlocked. * All challenges completed.  |
 | ![Samba de Amigo](../icons/SAMBAUS1.D04.GIF) | `SAMBAUS1.D04` | [v66472.vmi](v66472.vmi) | [v66472.VMS](v66472.VMS) | After Burner song!!!  |
-| ![Samba de Amigo](../icons/SAMBAUS1.SYS.GIF) | `SAMBAUS1.SYS` | [v35525.vmi](v35525.vmi) | [v35525.VMS](v35525.VMS) | All songs!Wec, Made in Brazil.  |
+| ![Samba de Amigo](../icons/SAMBAUS1.SYS.GIF) | `SAMBAUS1.SYS` | [v35525.vmi](v35525.vmi) | [v35525.VMS](v35525.VMS) | All songs! Wec, Made in Brazil.  |
 | ![Samba de Amigo](../icons/SAMBAUS1.SYS.GIF) | `SAMBAUS1.SYS` | [v78463.vmi](v78463.vmi) | [v78463.VMS](v78463.VMS) | 3 songs open  |
 | ![Samba de Amigo](../icons/SAMBAUS1.SYS.GIF) | `SAMBAUS1.SYS` | [v15984.vmi](v15984.vmi) | [v15984.VMS](v15984.VMS) | All songs unlocked  |
 | ![Samba de Amigo](../icons/SAMBADE1.SYS.GIF) | `SAMBADE1.SYS` | [v8053.vmi](v8053.vmi) | [v8053.VMS](v8053.VMS) | [Japanese] All Songs Unlocked.  |

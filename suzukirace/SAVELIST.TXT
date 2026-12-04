@@ -1,6 +1,6 @@
 v87960.vmi=Um bom save todas as pistas e motcicletas selecionaveis....BRAZIL>>>>16/03/2003>>> 
-v83451.vmi=Finished part of the reversedtracks. 
-v79472.vmi=All the tracks and all the bikes unlocked. Allyou have to do is finish the reverse. 
+v83451.vmi=Finished part of the reversed tracks. 
+v79472.vmi=All the tracks and all the bikes unlocked. All you have to do is finish the reverse. 
 v34840.vmi=all secrets unlocked 
 v42254.vmi=every thing is done have fun 
 v74081.vmi=Here it is th 8th session!! can u handle the speed?? 
