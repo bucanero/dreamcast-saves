@@ -1,10 +1,16 @@
+---
+layout: default
+title: "Hidden and Dangerous"
+parent: SEGA Dreamcast Saves
+permalink: ./hiddendangerous/
+---
 # Hidden and Dangerous
 
 ## VMU Saves
 
 | Icon | Filename | VMI | VMS | Description |
 |------|----------|-----|-----|-------------|
-| ![Hidden and Dangerous](../icons/_HIDDEN__000.GIF) | `_HIDDEN__000` | [v20234.vmi](v20234.vmi) | [v20234.VMS](v20234.VMS) | maldicao este save esta completo.traduction:damn this save is complete  |
+| ![Hidden and Dangerous](../icons/_HIDDEN__000.GIF) | `_HIDDEN__000` | [v20234.vmi](v20234.vmi) | [v20234.VMS](v20234.VMS) | maldicao este save esta completo. traduction: damn this save is complete  |
 | ![Hidden and Dangerous](../icons/_HIDDEN__000.GIF) | `_HIDDEN__000` | [v24654.vmi](v24654.vmi) | [v24654.VMS](v24654.VMS) | All levels with many weapons.  |
 | ![Hidden and Dangerous](../icons/_HIDDEN__000.GIF) | `_HIDDEN__000` | [v45698.vmi](v45698.vmi) | [v45698.VMS](v45698.VMS) | This is a great game file! Everything Complete  |
 | ![Hidden and Dangerous](../icons/_HIDDEN__000.GIF) | `_HIDDEN__000` | [v30423.vmi](v30423.vmi) | [v30423.VMS](v30423.VMS) | All Missions compleated with only one death  |

@@ -1,13 +1,19 @@
+---
+layout: default
+title: "Blue Stinger"
+parent: SEGA Dreamcast Saves
+permalink: ./bsting/
+---
 # Blue Stinger
 
 ## VMU Saves
 
 | Icon | Filename | VMI | VMS | Description |
 |------|----------|-----|-----|-------------|
-| ![Blue Stinger](../icons/BLUESTIN.000.GIF) | `BLUESTIN.000` | [v52713.vmi](v52713.vmi) | [v52713.VMS](v52713.VMS) | At Final Battle Eleit with bazookalots of ammo!   |
-| ![Blue Stinger](../icons/BLUESTIN.001.GIF) | `BLUESTIN.001` | [v20263.vmi](v20263.vmi) | [v20263.VMS](v20263.VMS) | Lazer, Ray, Crossbow, Acid, Napalm guns with loads of cash. Almost near the Dino-Site. Equippedwith iron fists for short range and plasma gun for high-range weapon.  Cash status: $9.000.000 and going down.  Also 150 lifehooks bought by me. |
-| ![Blue Stinger](../icons/BLUESTIN.000.GIF) | `BLUESTIN.000` | [v45198.vmi](v45198.vmi) | [v45198.VMS](v45198.VMS) | Handgun & crossbow hasinfinite ammo! Also includes$9.999.999 or less! Game savedfrom inside the market.  |
-| ![Blue Stinger](../icons/BLUESTIN.001.GIF) | `BLUESTIN.001` | [v22896.vmi](v22896.vmi) | [v22896.VMS](v22896.VMS) | Game savedinside Brain Area with loadsof cash, over $9.000.000! Withall weapons acquired.   |
+| ![Blue Stinger](../icons/BLUESTIN.000.GIF) | `BLUESTIN.000` | [v52713.vmi](v52713.vmi) | [v52713.VMS](v52713.VMS) | At Final Battle Eleit with bazooka lots of ammo!   |
+| ![Blue Stinger](../icons/BLUESTIN.001.GIF) | `BLUESTIN.001` | [v20263.vmi](v20263.vmi) | [v20263.VMS](v20263.VMS) | Lazer, Ray, Crossbow, Acid, Napalm guns with loads of cash. Almost near the Dino-Site. Equipped with iron fists for short range and plasma gun for high-range weapon.  Cash status: $9.000.000 and going down.  Also 150 lifehooks bought by me. |
+| ![Blue Stinger](../icons/BLUESTIN.000.GIF) | `BLUESTIN.000` | [v45198.vmi](v45198.vmi) | [v45198.VMS](v45198.VMS) | Handgun & crossbow has infinite ammo! Also includes $9.999.999 or less! Game saved from inside the market.  |
+| ![Blue Stinger](../icons/BLUESTIN.001.GIF) | `BLUESTIN.001` | [v22896.vmi](v22896.vmi) | [v22896.VMS](v22896.VMS) | Game saved inside Brain Area with loads of cash, over $9.000.000! With all weapons acquired.   |
 | ![Blue Stinger](../icons/BLUESTIN.000.GIF) | `BLUESTIN.000` | [v99300.vmi](v99300.vmi) | [v99300.VMS](v99300.VMS) | Cured , mad mode , missing key card for room inside clone-room . If you find it please let me know! Thank youu  |
 | ![Blue Stinger](../icons/BLUESTIN.001.GIF) | `BLUESTIN.001` | [v92834.vmi](v92834.vmi) | [v92834.VMS](v92834.VMS) | Infinite everything final battle. Gameshark enhanced.  |
 | ![Blue Stinger](../icons/BLUESTIN.000.GIF) | `BLUESTIN.000` | [v98744.vmi](v98744.vmi) | [v98744.VMS](v98744.VMS) | Almost transformed, mad mode, at experiment laboratory.  |

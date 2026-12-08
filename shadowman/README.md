@@ -1,11 +1,17 @@
+---
+layout: default
+title: "Shadow Man"
+parent: SEGA Dreamcast Saves
+permalink: ./shadowman/
+---
 # Shadow Man
 
 ## VMU Saves
 
 | Icon | Filename | VMI | VMS | Description |
 |------|----------|-----|-----|-------------|
-| ![Shadow Man](../icons/SHADOMAN.000.GIF) | `SHADOMAN.000` | [v1056.vmi](v1056.vmi) | [v1056.VMS](v1056.VMS) | 120 dark souls,todos cadeaux todos segredos.tudo aberto ate o book of shadows todas as armas. .   |
-| ![Shadow Man](../icons/SHADOMAN.000.GIF) | `SHADOMAN.000` | [v67545.vmi](v67545.vmi) | [v67545.VMS](v67545.VMS) | this is good save for person that start this game.man ta nimehai in bazi pish raftam vali badbakhtane rahi peida nakardam.  |
+| ![Shadow Man](../icons/SHADOMAN.000.GIF) | `SHADOMAN.000` | [v1056.vmi](v1056.vmi) | [v1056.VMS](v1056.VMS) | 120 dark souls, todos cadeaux todos segredos. tudo aberto ate o book of shadows todas as armas. .   |
+| ![Shadow Man](../icons/SHADOMAN.000.GIF) | `SHADOMAN.000` | [v67545.vmi](v67545.vmi) | [v67545.VMS](v67545.VMS) | this is good save for person that start this game. man ta nimehai in bazi pish raftam vali badbakhtane rahi peida nakardam.  |
 | ![Shadow Man](../icons/SHADOMAN.000.GIF) | `SHADOMAN.000` | [v92438.vmi](v92438.vmi) | [v92438.VMS](v92438.VMS) | The actual game file save. Everything beaten. Need to DL this one and the other one to get all levels, cheats & movies.  |
 | ![Shadow Man](../icons/SHADOMAN.SYS.GIF) | `SHADOMAN.SYS` | [v49533.vmi](v49533.vmi) | [v49533.VMS](v49533.VMS) | game beaten with everything unlocked  |
 | ![Shadow Man](../icons/SHADOMAN.SYS.GIF) | `SHADOMAN.SYS` | [v7967.vmi](v7967.vmi) | [v7967.VMS](v7967.VMS) | algunos cheats de este gran juego  |

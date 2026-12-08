@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Sega Swirl"
+parent: SEGA Dreamcast Saves
+permalink: ./sega_swirl/
+---
 # Sega Swirl
 
 ## VMU Saves
@@ -6,7 +12,7 @@
 |------|----------|-----|-----|-------------|
 | ![Sega Swirl](../icons/SWIRL_HS.SYS.GIF) | `SWIRL_HS.SYS` | [v88351.vmi](v88351.vmi) | [v88351.VMS](v88351.VMS) | Try to beat this.  |
 | ![Sega Swirl](../icons/SWIRL_HS.SYS.GIF) | `SWIRL_HS.SYS` | [v4692.vmi](v4692.vmi) | [v4692.VMS](v4692.VMS) | Try these scores out.  |
-| ![Sega Swirl](../icons/SWIRL_HS.SYS.GIF) | `SWIRL_HS.SYS` | [v30522.vmi](v30522.vmi) | [v30522.VMS](v30522.VMS) | Beat these scores me,my girlfriend,and my bud got.I got to level 9.Bring it.  |
+| ![Sega Swirl](../icons/SWIRL_HS.SYS.GIF) | `SWIRL_HS.SYS` | [v30522.vmi](v30522.vmi) | [v30522.VMS](v30522.VMS) | Beat these scores me, my girlfriend, and my bud got. I got to level 9.Bring it.  |
 | ![Sega Swirl](../icons/SWIRL_HS.SYS.GIF) | `SWIRL_HS.SYS` | [v41763.vmi](v41763.vmi) | [v41763.VMS](v41763.VMS) | My high scores they are beatable but i have some kool names for the scorers.  |
 | ![Sega Swirl](../icons/SWIRL_HS.SYS.GIF) | `SWIRL_HS.SYS` | [v4230.vmi](v4230.vmi) | [v4230.VMS](v4230.VMS) | My score is 28 thousand something  |
 | ![Sega Swirl](../icons/SWIRL_HS.SYS.GIF) | `SWIRL_HS.SYS` | [v53983.vmi](v53983.vmi) | [v53983.VMS](v53983.VMS) | Level 6 try to beat it.  |

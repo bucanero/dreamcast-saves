@@ -1,7 +1,7 @@
 v58605.vmi=esse e o save do creysson com tudo aberto seja fiel a seu pais e recuse imitacoes 
 v9149.vmi=All cool tables, new games, and beaten all opponents on hardest difficulty.  
-v65883.vmi=All unlocked games plus all tablesexcept pocker table. 
-v44026.vmi=all new games unlocked, cool tables for mad bomber,poker,and rocket, if u like drop me some mail and we cancompete on the net for virtual moneypeace  yo!!! 
+v65883.vmi=All unlocked games plus all tables except pocker table. 
+v44026.vmi=all new games unlocked, cool tables for mad bomber, poker, and rocket, if u like drop me some mail and we can compete on the net for virtual money peace  yo!!! 
 v76804.vmi=All extra games and pool tables including cool tables open. 
 v56543.vmi=5 new games unlocked plus 5 new tables. 
 MAXPOOL.VMI=All games unlocked.

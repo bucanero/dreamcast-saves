@@ -1,3 +1,9 @@
+---
+layout: default
+title: "ESPN International Track and Field"
+parent: SEGA Dreamcast Saves
+permalink: ./espntrack/
+---
 # ESPN International Track and Field
 
 ## VMU Saves
@@ -5,7 +11,7 @@
 | Icon | Filename | VMI | VMS | Description |
 |------|----------|-----|-----|-------------|
 | ![ESPN International Track and Field](../icons/ITANDF_U_000.GIF) | `ITANDF_U_000` | [v50113.vmi](v50113.vmi) | [v50113.VMS](v50113.VMS) | 100m WR-9.15 theres more crraaaazy records DL now!  |
-| ![ESPN International Track and Field](../icons/ITANDF_E_000.GIF) | `ITANDF_E_000` | [v32768.vmi](v32768.vmi) | [v32768.VMS](v32768.VMS) | todos los world records imbatibles. desde barranquilla, colombia.100 mts....... somos LA VERGA!!!!!  |
+| ![ESPN International Track and Field](../icons/ITANDF_E_000.GIF) | `ITANDF_E_000` | [v32768.vmi](v32768.vmi) | [v32768.VMS](v32768.VMS) | todos los world records imbatibles. desde barranquilla, colombia. 100 mts....... somos LA VERGA!!!!!  |
 | ![ESPN International Track and Field](../icons/ITANDF_E_000.GIF) | `ITANDF_E_000` | [v70272.vmi](v70272.vmi) | [v70272.VMS](v70272.VMS) | Este archivo tiene todas las competencias menos el maldito tiro.  |
 | ![ESPN International Track and Field](../icons/ITANDF_E_000.GIF) | `ITANDF_E_000` | [v74596.vmi](v74596.vmi) | [v74596.VMS](v74596.VMS) | All events unlocked, the best word record, made in PH brazil.  |
 | ![ESPN International Track and Field](../icons/ITANDF_E_000.GIF) | `ITANDF_E_000` | [v28269.vmi](v28269.vmi) | [v28269.VMS](v28269.VMS) | all event unlocked, the best word record, made in PH brazil.  |

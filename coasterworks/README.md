@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Coaster Works"
+parent: SEGA Dreamcast Saves
+permalink: ./coasterworks/
+---
 # Coaster Works
 
 ## VMU Saves
@@ -8,7 +14,7 @@
 | ![Coaster Works](../icons/COASTER1_001.GIF) | `COASTER1_001` | [v5473.vmi](v5473.vmi) | [v5473.VMS](v5473.VMS) | all 6 stages done. there are 2 coasters in stage 6. you can change the color of the coasters in stage 6.  |
 | ![Coaster Works](../icons/COASTER1_001.GIF) | `COASTER1_001` | [v17167.vmi](v17167.vmi) | [v17167.VMS](v17167.VMS) | game is beaten and cool coasters  |
 | ![Coaster Works](../icons/COASTER1_002.GIF) | `COASTER1_002` | [v60797.vmi](v60797.vmi) | [v60797.VMS](v60797.VMS) | All 5 stages complete+a bonus coaster, The "Pink Peril!"  |
-| ![Coaster Works](../icons/COASTER1_001.GIF) | `COASTER1_001` | [v14850.vmi](v14850.vmi) | [v14850.VMS](v14850.VMS) | Game 100% completo,com o sexto estagio,o Dream Coaster,onde voce monta sua montanha russa sem nenhuma meta a ser cumprida.  |
+| ![Coaster Works](../icons/COASTER1_001.GIF) | `COASTER1_001` | [v14850.vmi](v14850.vmi) | [v14850.VMS](v14850.VMS) | Game 100% completo, com o sexto estagio, o Dream Coaster, onde voce monta sua montanha russa sem nenhuma meta a ser cumprida.  |
 | ![Coaster Works](../icons/COASTER1_001.GIF) | `COASTER1_001` | [v75685.vmi](v75685.vmi) | [v75685.VMS](v75685.VMS) | All five levels done with some "Crazy Coasters"and killer Death Drops.+New level: DreamCoaster Land, there are noG-force limits!  |
 | ![Coaster Works](../icons/COASTER1_001.GIF) | `COASTER1_001` | [v55985.vmi](v55985.vmi) | [v55985.VMS](v55985.VMS) | All five levels completed with a custom made level 6 coaster.  |
 | ![Coaster Works](../icons/COASTER1_002.GIF) | `COASTER1_002` | [v89321.vmi](v89321.vmi) | [v89321.VMS](v89321.VMS) | All 5 levels completed each one with an original coaster also theres one in the bonus level/  |

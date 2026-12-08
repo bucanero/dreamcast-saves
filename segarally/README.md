@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Sega Rally Championship 2"
+parent: SEGA Dreamcast Saves
+permalink: ./segarally/
+---
 # Sega Rally Championship 2
 
 ## VMU Saves
@@ -5,7 +11,7 @@
 | Icon | Filename | VMI | VMS | Description |
 |------|----------|-----|-----|-------------|
 | ![Sega Rally Championship 2](../icons/SGRALLY2I0VD.GIF) | `SGRALLY2I0VD` | [v20673.vmi](v20673.vmi) | [v20673.VMS](v20673.VMS) | Todas As Pistas E Carros Nada para Fazer e So Jogar  |
-| ![Sega Rally Championship 2](../icons/SGRALLY2I0VD.GIF) | `SGRALLY2I0VD` | [v26643.vmi](v26643.vmi) | [v26643.VMS](v26643.VMS) | All seasons in first place, all cars, all tracks and all records broken.BRASIL PENTA!!!  |
+| ![Sega Rally Championship 2](../icons/SGRALLY2I0VD.GIF) | `SGRALLY2I0VD` | [v26643.vmi](v26643.vmi) | [v26643.VMS](v26643.VMS) | All seasons in first place, all cars, all tracks and all records broken. BRASIL PENTA!!!  |
 | ![Sega Rally Championship 2](../icons/SGRALLY2I0VD.GIF) | `SGRALLY2I0VD` | [v56291.vmi](v56291.vmi) | [v56291.VMS](v56291.VMS) | Lo Mejor de SEGA RALLY 2!!!! VAMOS ARGENTINA!!!!  |
 | ![Sega Rally Championship 2](../icons/SGRALLY2I0VD.GIF) | `SGRALLY2I0VD` | [v16813.vmi](v16813.vmi) | [v16813.VMS](v16813.VMS) | todas las pista, autos y lo ke mas hallas esperado de SEGA RALLY 2  |
 | ![Sega Rally Championship 2](../icons/SG_RALLY20VD.GIF) | `SG_RALLY20VD` | [v47765.vmi](v47765.vmi) | [v47765.VMS](v47765.VMS) | So tem 3 telas meia boca e aindano nivel facil !!!!!!!!!Cohad 2 Itaquera sao paulo Brasil!!!!!!!!!  |

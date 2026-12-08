@@ -1,3 +1,9 @@
+---
+layout: default
+title: "World Series Baseball 2K1"
+parent: SEGA Dreamcast Saves
+permalink: ./baseball2k1/
+---
 # World Series Baseball 2K1
 
 ## VMU Saves
@@ -6,7 +12,7 @@
 |------|----------|-----|-----|-------------|
 | ![World Series Baseball 2K1](../icons/WSBB2K1__DAT.GIF) | `WSBB2K1__DAT` | [v65822.vmi](v65822.vmi) | [v65822.VMS](v65822.VMS) | Rosters up to date as of 10/10/00.  I made a few mistakes on my last file, but this one should be as up to date as I can possibly get it.  |
 | ![World Series Baseball 2K1](../icons/WSBB2K1__DAT.GIF) | `WSBB2K1__DAT` | [v10156.vmi](v10156.vmi) | [v10156.VMS](v10156.VMS) | Updated rosters as of 9/26.  I have tried to create the most up to date rosters for every team, but I may have missed a few transactions.  Also, I have created a large number of players not in the game, like Jeff D'Amico and Pat Burrell.  |
-| ![World Series Baseball 2K1](../icons/WSBB2K1__DAT.GIF) | `WSBB2K1__DAT` | [v45014.vmi](v45014.vmi) | [v45014.VMS](v45014.VMS) | Rosters updated as of 6/5/00 3:17 amAlso includes a great season with theIndians.I'm in the mid of June with only 2 loses and its on all-star with thehandicaps OFF!  |
+| ![World Series Baseball 2K1](../icons/WSBB2K1__DAT.GIF) | `WSBB2K1__DAT` | [v45014.vmi](v45014.vmi) | [v45014.VMS](v45014.VMS) | Rosters updated as of 6/5/00 3:17 am Also includes a great season with the Indians. I'm in the mid of June with only 2 loses and its on all-star with the handicaps OFF!  |
 | ![World Series Baseball 2K1](../icons/WSBB2K1__DAT.GIF) | `WSBB2K1__DAT` | [v77383.vmi](v77383.vmi) | [v77383.VMS](v77383.VMS) | Infinite player points  |
 | ![World Series Baseball 2K1](../icons/WSBB2K1__DAT.GIF) | `WSBB2K1__DAT` | [v12541.vmi](v12541.vmi) | [v12541.VMS](v12541.VMS) | My sweet season  |
 | ![World Series Baseball 2K1](../icons/WSBB2K1__DAT.GIF) | `WSBB2K1__DAT` | [v54876.vmi](v54876.vmi) | [v54876.VMS](v54876.VMS) | 1997 Marlins, Infinite Create Points, and Hall of Famers (note: Arm & Fielding attributes are "reversed" on created players due to Sega's programming error).  |

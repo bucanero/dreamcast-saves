@@ -1,3 +1,9 @@
+---
+layout: default
+title: "House of the Dead 2"
+parent: SEGA Dreamcast Saves
+permalink: ./house_dead/
+---
 # House of the Dead 2
 
 ## VMU Saves
@@ -6,7 +12,7 @@
 |------|----------|-----|-----|-------------|
 | ![House of the Dead 2](../icons/HOD2DC_U.SYS.GIF) | `HOD2DC_U.SYS` | [v88935.vmi](v88935.vmi) | [v88935.VMS](v88935.VMS) | salvada perfecta!!!!!  |
 | ![House of the Dead 2](../icons/HOD2DC_U.SYS.GIF) | `HOD2DC_U.SYS` | [v85932.vmi](v85932.vmi) | [v85932.VMS](v85932.VMS) | This file has 99 of everything in the trunk in original mode, red star markings on all training mode and boss mode missions, freeplay mode, red blood.   |
-| ![House of the Dead 2](../icons/HOD2DC_U.SYS.GIF) | `HOD2DC_U.SYS` | [v3080.vmi](v3080.vmi) | [v3080.VMS](v3080.VMS) | All unlocked. In original game is all (Amy,Harry custumise,ufo?).PERFECT SAVE!  |
+| ![House of the Dead 2](../icons/HOD2DC_U.SYS.GIF) | `HOD2DC_U.SYS` | [v3080.vmi](v3080.vmi) | [v3080.VMS](v3080.VMS) | All unlocked. In original game is all (Amy, Harry custumise, ufo?). PERFECT SAVE!  |
 | ![House of the Dead 2](../icons/HOD2DC_U.SYS.GIF) | `HOD2DC_U.SYS` | [v77697.vmi](v77697.vmi) | [v77697.VMS](v77697.VMS) | Training mode completed.  |
 | ![House of the Dead 2](../icons/HOD2DC_U.SYS.GIF) | `HOD2DC_U.SYS` | [v47227.vmi](v47227.vmi) | [v47227.VMS](v47227.VMS) | Everything is beaten and unlocked!  |
 | ![House of the Dead 2](../icons/HOD2DC_U.SYS.GIF) | `HOD2DC_U.SYS` | [v20930.vmi](v20930.vmi) | [v20930.VMS](v20930.VMS) | Red blood, all training with 5 stars and infinite credits.  |

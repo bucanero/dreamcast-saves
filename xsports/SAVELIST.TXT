@@ -1,6 +1,6 @@
 v34612.vmi=I have all the levels and sports in this save. 
-v94008.vmi=I have  all the bonus pointsand tracks except one.  
-v37050.vmi=Game complete with all the sportsavaliable. 
+v94008.vmi=I have  all the bonus points and tracks except one.  
+v37050.vmi=Game complete with all the sports avaliable. 
 v20833.vmi=This game save is on the perfect middle. 
 exsports.VMI=Perfect Save! All Secret Open!
 EXTS1.VMI=Xtreme Sports save.
