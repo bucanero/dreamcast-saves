@@ -23,10 +23,10 @@ permalink: ./smashpack/
 | ![Sega Smash Pack Vol. 1](../icons/SP1_PHAN.001.GIF) | `SP1_PHAN.001` | [MDEMU001.VMI](MDEMU001.VMI) | [MDEMU001.VMS](MDEMU001.VMS) | Phantasy Star 2 Best Save. |
 | ![Sega Smash Pack Vol. 1](../icons/SP1_SHIN.001.GIF) | `SP1_SHIN.001` | [MDEMU002.VMI](MDEMU002.VMI) | [MDEMU002.VMS](MDEMU002.VMS) | Shining Force Last Save. |
 | ![Sega Smash Pack Vol. 1](../icons/SP1_SHIN.002.GIF) | `SP1_SHIN.002` | [00000127.VMI](00000127.VMI) | [00000127.VMS](00000127.VMS) | shining force 2 juste avant le dernier combat |
-| ![Sega Smash Pack Vol. 1](../icons/SP1_TOKI.001.GIF) | `SP1_TOKI.001` | [00000308.VMI](00000308.VMI) | [00000308.VMS](00000308.VMS) | save de phantasy star 3.J'en suis à la 3ème génération. |
+| ![Sega Smash Pack Vol. 1](../icons/SP1_TOKI.001.GIF) | `SP1_TOKI.001` | [00000308.VMI](00000308.VMI) | [00000308.VMS](00000308.VMS) | save de phantasy star 3.J'en suis Ã  la 3Ã¨me gÃ©nÃ©ration. |
 | ![Sega Smash Pack Vol. 1](../icons/SMASH_01.CFG.GIF) | `SMASH_01.CFG` | [00000621.VMI](00000621.VMI) | [00000621.VMS](00000621.VMS) | tt |
 | ![Sega Smash Pack Vol. 1](../icons/SP1_SONI.001.GIF) | `SP1_SONI.001` | [00001153.VMI](00001153.VMI) | [00001153.VMS](00001153.VMS) | SONIC 3 Complete with super sonic! |
-| ![Sega Smash Pack Vol. 1](../icons/SP1_LAND.001.GIF) | `SP1_LAND.001` | [00001190.VMI](00001190.VMI) | [00001190.VMS](00001190.VMS) | landstalker : je suis à mercator, juste avt les énigmes |
-| ![Sega Smash Pack Vol. 1](../icons/SP1_PHAN.001.GIF) | `SP1_PHAN.001` | [00001243.VMI](00001243.VMI) | [00001243.VMS](00001243.VMS) | phantasy star 4 attention, ce commentaire comente un spoiler! Save juste après la mort d'alys. Il faut aller à la forteresse de Zio. |
+| ![Sega Smash Pack Vol. 1](../icons/SP1_LAND.001.GIF) | `SP1_LAND.001` | [00001190.VMI](00001190.VMI) | [00001190.VMS](00001190.VMS) | landstalker : je suis Ã  mercator, juste avt les Ã©nigmes |
+| ![Sega Smash Pack Vol. 1](../icons/SP1_PHAN.001.GIF) | `SP1_PHAN.001` | [00001243.VMI](00001243.VMI) | [00001243.VMS](00001243.VMS) | phantasy star 4 attention, ce commentaire comente un spoiler! Save juste aprÃ¨s la mort d'alys. Il faut aller Ã  la forteresse de Zio. |
 | ![Sega Smash Pack Vol. 1](../icons/SP1_SHIN.001.GIF) | `SP1_SHIN.001` | [00002176.VMI](00002176.VMI) | [00002176.VMS](00002176.VMS) | batallafinal |
 | ![Sega Smash Pack Vol. 1](../icons/SP1_SHIN.001.GIF) | `SP1_SHIN.001` | [00002676.VMI](00002676.VMI) | [00002676.VMS](00002676.VMS) | Shining Force, um jogo otimo de RPG do console MEGA DRIVE... Voce pode jogar no emulador Sega Smash Pack 1.1 Anthony - Forum dreampower http://www.forumdreampower.net |

@@ -10,5 +10,5 @@ v21410.vmi=Beaten with one guy, 2 very close to being beaten with''2comp''I have
 v70903.vmi=This save is ok. 6 persons completed and secret character. 
 v21346.vmi=All but 1 cover with Matt, and just started a new one with somebody else. Have 13covers and one gold with him. 
 v5914.vmi=This save is ok. I beat it with one guy ,got 3 new bikes , and the secret character. 
-00001240.VMI=npougeío noë uãpû by zaero
+00001240.VMI=npougeĞ½o noĞ» uĞ³pÑ‹ by zaero
 00002177.VMI=todos abiertos byraul

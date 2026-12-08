@@ -10,4 +10,4 @@ permalink: ./gunspike/
 
 | Icon | Filename | VMI | VMS | Description |
 |------|----------|-----|-----|-------------|
-| ![Gunspike](../icons/GUNSPIKE_001.GIF) | `GUNSPIKE_001` | [00000299.VMI](00000299.VMI) | [00000299.VMS](00000299.VMS) | jeu terminé |
+| ![Gunspike](../icons/GUNSPIKE_001.GIF) | `GUNSPIKE_001` | [00000299.VMI](00000299.VMI) | [00000299.VMS](00000299.VMS) | jeu terminÃ© |

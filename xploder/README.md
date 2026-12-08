@@ -13,7 +13,7 @@ permalink: ./xploder/
 | ![Code Breaker / Xploder DC](../icons/FCDCHEATS.GIF) | `FCDCHEATS` | [XPLODER.VMI](XPLODER.VMI) | [XPLODER.VMS](XPLODER.VMS) | Code Breaker - Xploder DC code save for 30 games. |
 | ![Code Breaker / Xploder DC](../icons/FCDCHEATS.GIF) | `FCDCHEATS` | [00001203.VMI](00001203.VMI) | [00001203.VMS](00001203.VMS) | phantasy star online codes Tdc-k99 |
 | ![Code Breaker / Xploder DC](../icons/FCDCHEATS.GIF) | `FCDCHEATS` | [00001392.VMI](00001392.VMI) | [00001392.VMS](00001392.VMS) | server codes for PSO v2 EU & US SCHTHACK server DREAM ON server OXO-Legit server + enable codes |
-| ![Code Breaker / Xploder DC](../icons/FCDCHEATS.GIF) | `FCDCHEATS` | [00001422.VMI](00001422.VMI) | [00001422.VMS](00001422.VMS) | kiche team codes pso vers2:serveur privé et serveur oxo.ATTENTION : ne pas selectionner les 2 serveurs. |
+| ![Code Breaker / Xploder DC](../icons/FCDCHEATS.GIF) | `FCDCHEATS` | [00001422.VMI](00001422.VMI) | [00001422.VMS](00001422.VMS) | kiche team codes pso vers2:serveur privÃ© et serveur oxo.ATTENTION : ne pas selectionner les 2 serveurs. |
 | ![Code Breaker / Xploder DC](../icons/FCDCHEATS.GIF) | `FCDCHEATS` | [00001468.VMI](00001468.VMI) | [00001468.VMS](00001468.VMS) | Super pso codes |
 | ![Code Breaker / Xploder DC](../icons/FCDCHEATS.GIF) | `FCDCHEATS` | [00001495.VMI](00001495.VMI) | [00001495.VMS](00001495.VMS) | Phantasy Star Online Codes |
 | ![Code Breaker / Xploder DC](../icons/FCDCHEATS.GIF) | `FCDCHEATS` | [00001520.VMI](00001520.VMI) | [00001520.VMS](00001520.VMS) | cheat file |

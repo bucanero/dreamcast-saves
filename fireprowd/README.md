@@ -267,7 +267,7 @@ permalink: ./fireprowd/
 | ![Fire Pro Wrestling D](../icons/FIREPROD.W99.GIF) | `FIREPROD.W99` | [W99E.VMI](W99E.VMI) | [W99E.VMS](W99E.VMS) | Deja Vu (English renamed move) |
 | ![Fire Pro Wrestling D](../icons/FIREPROD.E02.GIF) | `FIREPROD.E02` | [00000027.VMI](00000027.VMI) | [00000027.VMS](00000027.VMS) | aucune description |
 | ![Fire Pro Wrestling D](../icons/FIREPROD.REN.GIF) | `FIREPROD.REN` | [00000268.VMI](00000268.VMI) | [00000268.VMS](00000268.VMS) | Convert Names Into English |
-| ![Fire Pro Wrestling D](../icons/FIREPROD.SYS.GIF) | `FIREPROD.SYS` | [00001505.VMI](00001505.VMI) | [00001505.VMS](00001505.VMS) | Toutes les ligues terminées :) |
+| ![Fire Pro Wrestling D](../icons/FIREPROD.SYS.GIF) | `FIREPROD.SYS` | [00001505.VMI](00001505.VMI) | [00001505.VMS](00001505.VMS) | Toutes les ligues terminÃ©es :) |
 | ![Fire Pro Wrestling D](../icons/FIREPROD.E03.GIF) | `FIREPROD.E03` | [00001973.VMI](00001973.VMI) | [00001973.VMS](00001973.VMS) | All real Spike edits plus 4 edits from FFPW |
 | ![Fire Pro Wrestling D](../icons/FIREPROD.SYS.GIF) | `FIREPROD.SYS` | [00001978.VMI](00001978.VMI) | [00001978.VMS](00001978.VMS) | Download both files. |
 | ![Fire Pro Wrestling D](../icons/FIREPROD.E03.GIF) | `FIREPROD.E03` | [00002045.VMI](00002045.VMI) | [00002045.VMS](00002045.VMS) | FPG edits |

@@ -80,7 +80,7 @@ permalink: ./arcadia/
 | ![Skies of Arcadia](../icons/S.ARCADIAD01.GIF) | `S.ARCADIAD01` | [sa_d01.vmi](sa_d01.vmi) | [sa_d01.VMS](sa_d01.VMS) | Offical Download Save (USA version) Unlocks two weapons : The Tuna Cutlass and Swirlmirang. |
 | ![Skies of Arcadia](../icons/S.ARCADIAD02.GIF) | `S.ARCADIAD02` | [sa_d02.vmi](sa_d02.vmi) | [sa_d02.VMS](sa_d02.VMS) | Offical Download Save (USA version) Unlocks Hamachou Island (Island contains the last Cham) |
 | ![Skies of Arcadia](../icons/S.ARCADIAD03.GIF) | `S.ARCADIAD03` | [sa_d03.vmi](sa_d03.vmi) | [sa_d03.VMS](sa_d03.VMS) | Offical Download Save (USA version) Unlocks Giant Looper ship battle (Reward contains Captain's Stripe) |
-| ![Skies of Arcadia](../icons/ARCADIA_E004.GIF) | `ARCADIA_E004` | [00000090.VMI](00000090.VMI) | [00000090.VMS](00000090.VMS) | Aika et Fina au port de Nasrad. Vyse échoué sur l'ile déserte |
+| ![Skies of Arcadia](../icons/ARCADIA_E004.GIF) | `ARCADIA_E004` | [00000090.VMI](00000090.VMI) | [00000090.VMS](00000090.VMS) | Aika et Fina au port de Nasrad. Vyse Ã©chouÃ© sur l'ile dÃ©serte |
 | ![Skies of Arcadia](../icons/S.ARCADIA001.GIF) | `S.ARCADIA001` | [00000226.VMI](00000226.VMI) | [00000226.VMS](00000226.VMS) | Max Stats&at end of Game |
 | ![Skies of Arcadia](../icons/ARCADIA_E002.GIF) | `ARCADIA_E002` | [00000387.VMI](00000387.VMI) | [00000387.VMS](00000387.VMS) | On draggal island             by:BrazilBoy |
 | ![Skies of Arcadia](../icons/ARCADIA_E004.GIF) | `ARCADIA_E004` | [00000597.VMI](00000597.VMI) | [00000597.VMS](00000597.VMS) | disk2 start by: h0Zt[DL] |
@@ -114,7 +114,7 @@ permalink: ./arcadia/
 | ![Skies of Arcadia](../icons/ARCADIA_E004.GIF) | `ARCADIA_E004` | [00002308.VMI](00002308.VMI) | [00002308.VMS](00002308.VMS) | Engine ship of Galcian |
 | ![Skies of Arcadia](../icons/ARCADIA_E001.GIF) | `ARCADIA_E001` | [00002320.VMI](00002320.VMI) | [00002320.VMS](00002320.VMS) | rebeka end |
 | ![Skies of Arcadia](../icons/S.ARCADIA001.GIF) | `S.ARCADIA001` | [00002396.VMI](00002396.VMI) | [00002396.VMS](00002396.VMS) | a little test upload o-o |
-| ![Skies of Arcadia](../icons/ARCADIA_E001.GIF) | `ARCADIA_E001` | [00002423.VMI](00002423.VMI) | [00002423.VMS](00002423.VMS) | First save point with De Loco Armor, Tuna Cutlass, Swirlmerang and Final Cupil in inventory (not equipped). Premier point de sauvegarde avec l'armure De Loco, le Sabre Thon, le Tourbirang et Ultime Cupil dans l'inventaire (pas équipés). |
+| ![Skies of Arcadia](../icons/ARCADIA_E001.GIF) | `ARCADIA_E001` | [00002423.VMI](00002423.VMI) | [00002423.VMS](00002423.VMS) | First save point with De Loco Armor, Tuna Cutlass, Swirlmerang and Final Cupil in inventory (not equipped). Premier point de sauvegarde avec l'armure De Loco, le Sabre Thon, le Tourbirang et Ultime Cupil dans l'inventaire (pas Ã©quipÃ©s). |
 | ![Skies of Arcadia](../icons/S.ARCADIA001.GIF) | `S.ARCADIA001` | [00002756.VMI](00002756.VMI) | [00002756.VMS](00002756.VMS) | No description |
 | ![Skies of Arcadia](../icons/ARCADIA_E001.GIF) | `ARCADIA_E001` | [00002768.VMI](00002768.VMI) | [00002768.VMS](00002768.VMS) | apres temple de lune |
 | ![Skies of Arcadia](../icons/ARCADIA_E001.GIF) | `ARCADIA_E001` | [00002916.VMI](00002916.VMI) | [00002916.VMS](00002916.VMS) | Ultima Batalha Last Batle Por Sn<L!NK>BR |

@@ -10,4 +10,4 @@ permalink: ./giant_gram/
 
 | Icon | Filename | VMI | VMS | Description |
 |------|----------|-----|-----|-------------|
-| ![Giant Gram: All Japan Pro Wrestling 2](../icons/GIANTGRAM_DC.GIF) | `GIANTGRAM_DC` | [00000317.VMI](00000317.VMI) | [00000317.VMS](00000317.VMS) | quasiment tous les persos débloqués. |
+| ![Giant Gram: All Japan Pro Wrestling 2](../icons/GIANTGRAM_DC.GIF) | `GIANTGRAM_DC` | [00000317.VMI](00000317.VMI) | [00000317.VMS](00000317.VMS) | quasiment tous les persos dÃ©bloquÃ©s. |

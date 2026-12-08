@@ -17,4 +17,4 @@ AITDC1.VMI=Carnby at end of 1st disc.
 00001230.VMI=disc 2: final boss (PAL)
 00002604.VMI=Alone in the Dark - A new nightmare.
 00002677.VMI=Aline Cedra, no final do jogo...com bastante armas e itens... At the end on the game, with a lot of weapons nd itens... http://forumdreampower.net Visite para mais duvidas sobre o dreamcast O dreamcast pode muito mais - Anthony me mande um e-mail...tony1993@oi.com.br
-00002755.VMI=С Праздничкoм!!!
+00002755.VMI=РЎ РџСЂР°Р·РґРЅРёС‡РєoРј!!!

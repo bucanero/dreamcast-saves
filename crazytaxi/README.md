@@ -36,7 +36,7 @@ permalink: ./crazytaxi/
 | ![Crazy Taxi](../icons/CRAZYTAXI_DC.GIF) | `CRAZYTAXI_DC` | [00003087.VMI](00003087.VMI) | [00003087.VMS](00003087.VMS) | No description |
 | ![Crazy Taxi](../icons/CRAZYTAXI_DC.GIF) | `CRAZYTAXI_DC` | [00000004.VMI](00000004.VMI) | [00000004.VMS](00000004.VMS) | tout est debloquer |
 | ![Crazy Taxi](../icons/CRAZYTAXI_DC.GIF) | `CRAZYTAXI_DC` | [00000018.VMI](00000018.VMI) | [00000018.VMS](00000018.VMS) | sauvegarde parfaite (scullder) |
-| ![Crazy Taxi](../icons/CRAZYTAXI_DC.GIF) | `CRAZYTAXI_DC` | [00000142.VMI](00000142.VMI) | [00000142.VMS](00000142.VMS) | tout le mode "crazy box" complété y compris les Special Stages. Nouveau vehicule disponible |
+| ![Crazy Taxi](../icons/CRAZYTAXI_DC.GIF) | `CRAZYTAXI_DC` | [00000142.VMI](00000142.VMI) | [00000142.VMS](00000142.VMS) | tout le mode "crazy box" complÃ©tÃ© y compris les Special Stages. Nouveau vehicule disponible |
 | ![Crazy Taxi](../icons/CRAZYTAXI_DC.GIF) | `CRAZYTAXI_DC` | [00000314.VMI](00000314.VMI) | [00000314.VMS](00000314.VMS) | Aucune description |
 | ![Crazy Taxi](../icons/CRAZYTAXI_DC.GIF) | `CRAZYTAXI_DC` | [00000935.VMI](00000935.VMI) | [00000935.VMS](00000935.VMS) | Aucune description |
 | ![Crazy Taxi](../icons/CRAZYTAXI_DC.GIF) | `CRAZYTAXI_DC` | [00001680.VMI](00001680.VMI) | [00001680.VMS](00001680.VMS) | Complete game of the CT. crazy box with Crazy Records(DNL). By $w_DanielCast |

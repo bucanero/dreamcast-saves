@@ -77,7 +77,7 @@ permalink: ./shenmue/
 | ![Shenmue Chapter 1: Yokosuka](../icons/SHENMUE1_000.GIF) | `SHENMUE1_000` | [v76160.vmi](v76160.vmi) | [v76160.VMS](v76160.VMS) | este esta bueno  |
 | ![Shenmue Chapter 1: Yokosuka](../icons/SHENMUE1_000.GIF) | `SHENMUE1_000` | [00000128.VMI](00000128.VMI) | [00000128.VMS](00000128.VMS) | (us) save 1: cd2 save 2: cd2 save 3: cleared game file |
 | ![Shenmue Chapter 1: Yokosuka](../icons/SHENMUE1_000.GIF) | `SHENMUE1_000` | [00000229.VMI](00000229.VMI) | [00000229.VMS](00000229.VMS) | (euro) save 1: cd2 save 2: cd2 save 3: cleared game file |
-| ![Shenmue Chapter 1: Yokosuka](../icons/SHENMUE1_000.GIF) | `SHENMUE1_000` | [00000236.VMI](00000236.VMI) | [00000236.VMS](00000236.VMS) | Sauvegarde terminée + partie en cours |
+| ![Shenmue Chapter 1: Yokosuka](../icons/SHENMUE1_000.GIF) | `SHENMUE1_000` | [00000236.VMI](00000236.VMI) | [00000236.VMS](00000236.VMS) | Sauvegarde terminÃ©e + partie en cours |
 | ![Shenmue Chapter 1: Yokosuka](../icons/SHENMUE1_000.GIF) | `SHENMUE1_000` | [00000513.VMI](00000513.VMI) | [00000513.VMS](00000513.VMS) | voldemar. |
 | ![Shenmue Chapter 1: Yokosuka](../icons/SHENMUE1_000.GIF) | `SHENMUE1_000` | [00000518.VMI](00000518.VMI) | [00000518.VMS](00000518.VMS) | This is the last save on disk 3 ready to use in the SHENMUE 2(PAL Version) for start new game. Voldemar. |
 | ![Shenmue Chapter 1: Yokosuka](../icons/SHENMUE1_000.GIF) | `SHENMUE1_000` | [00000854.VMI](00000854.VMI) | [00000854.VMS](00000854.VMS) | Game Cleared, All Items&Attacks |
@@ -129,7 +129,7 @@ permalink: ./shenmue/
 | ![Shenmue Chapter 1: Yokosuka](../icons/SHENMUE1_000.GIF) | `SHENMUE1_000` | [00002952.VMI](00002952.VMI) | [00002952.VMS](00002952.VMS) | It's a NTSC cleared file, with about 40000 yens, every scrolls, lots of toy capsules, and some stuffs... |
 | ![Shenmue Chapter 1: Yokosuka](../icons/SHENMUE1_000.GIF) | `SHENMUE1_000` | [00002979.VMI](00002979.VMI) | [00002979.VMS](00002979.VMS) | chance'sfileforconversion on teh computer |
 | ![Shenmue Chapter 1: Yokosuka](../icons/SHENMUE1_000.GIF) | `SHENMUE1_000` | [00002980.VMI](00002980.VMI) | [00002980.VMS](00002980.VMS) | garretsshenmuefileforconverting on teh computer for shenmue 2 |
-| ![Shenmue Chapter 1: Yokosuka](../icons/SHENMUE1_000.GIF) | `SHENMUE1_000` | [00002994.VMI](00002994.VMI) | [00002994.VMS](00002994.VMS) | AR53´s cleared file. max cash, all moves masteres, collection etc. Need convert to pal, but i dont know how. can anyone help me with that? |
+| ![Shenmue Chapter 1: Yokosuka](../icons/SHENMUE1_000.GIF) | `SHENMUE1_000` | [00002994.VMI](00002994.VMI) | [00002994.VMS](00002994.VMS) | AR53Â´s cleared file. max cash, all moves masteres, collection etc. Need convert to pal, but i dont know how. can anyone help me with that? |
 | ![Shenmue Chapter 1: Yokosuka](../icons/SHENMUE1_000.GIF) | `SHENMUE1_000` | [00003008.VMI](00003008.VMI) | [00003008.VMS](00003008.VMS) | My high-grade save a file (one cleared a file), all collection, all movements (certainly not all are filled completely if who knows as them to fill write in ICQ 496873484), all subjects in stock. |
 | ![Shenmue Chapter 1: Yokosuka](../icons/SHENMUE1_000.GIF) | `SHENMUE1_000` | [00003023.VMI](00003023.VMI) | [00003023.VMS](00003023.VMS) | gf save |
 | ![Shenmue Chapter 1: Yokosuka](../icons/SHENMUE1_000.GIF) | `SHENMUE1_000` | [00003047.VMI](00003047.VMI) | [00003047.VMS](00003047.VMS) | DFL - 11/08/2008 - Finished |

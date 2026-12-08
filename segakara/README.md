@@ -10,4 +10,4 @@ permalink: ./segakara/
 
 | Icon | Filename | VMI | VMS | Description |
 |------|----------|-----|-----|-------------|
-| ![Segakara](../icons/SEGAKARA_DLD.GIF) | `SEGAKARA_DLD` | [00000973.VMI](00000973.VMI) | [00000973.VMS](00000973.VMS) | ‚`@downloaded@file@for@the@DC@Segakara@accessoryD |
+| ![Segakara](../icons/SEGAKARA_DLD.GIF) | `SEGAKARA_DLD` | [00000973.VMI](00000973.VMI) | [00000973.VMS](00000973.VMS) | ï¼¡ã€€downloadedã€€fileã€€forã€€theã€€DCã€€Segakaraã€€accessoryï¼ |

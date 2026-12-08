@@ -6,4 +6,4 @@ v28269.vmi=all event unlocked, the best word record, made in PH brazil.
 v84435.vmi=All Events Unlocked & Lots Of World Records 
 v80721.vmi=all events unlocked. 
 ITANDF.VMI=All unlocked. (Euro)
-00000306.VMI=toutes les épreuves débloquées!
+00000306.VMI=toutes les Ã©preuves dÃ©bloquÃ©es!

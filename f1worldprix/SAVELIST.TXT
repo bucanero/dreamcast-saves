@@ -1,5 +1,5 @@
 v75648.vmi=5 races remaining for the end of championship and of course 1 in drivers and constructors championship 
 v97839.vmi=nivel 11 
 v6277.vmi=This save has the Williams driver with 36 points in the Canadian Grand Prix, I upload this save because is the only save in the F1 World Grand Prix index. 
-00000146.VMI=une sauvegarde pour pimenter un peu la compétition
+00000146.VMI=une sauvegarde pour pimenter un peu la compÃ©tition
 00000697.VMI=Tournament in last course.

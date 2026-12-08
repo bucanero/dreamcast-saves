@@ -35,9 +35,9 @@ permalink: ./crazytaxi2/
 | ![Crazy Taxi 2](../icons/C_TAXI02.SYS.GIF) | `C_TAXI02.SYS` | [00003086.VMI](00003086.VMI) | [00003086.VMS](00003086.VMS) | No description |
 | ![Crazy Taxi 2](../icons/C_TAXI02.R00.GIF) | `C_TAXI02.R00` | [00000001.VMI](00000001.VMI) | [00000001.VMS](00000001.VMS) | crazy jump (replay) |
 | ![Crazy Taxi 2](../icons/C_TAXI02.SYS.GIF) | `C_TAXI02.SYS` | [00000010.VMI](00000010.VMI) | [00000010.VMS](00000010.VMS) | TOUT DEBLOQUE! |
-| ![Crazy Taxi 2](../icons/C_TAXI02.SYS.GIF) | `C_TAXI02.SYS` | [00000123.VMI](00000123.VMI) | [00000123.VMS](00000123.VMS) | fini les étages 4 et 5 de la crazy pyramid |
-| ![Crazy Taxi 2](../icons/C_TAXI02.R00.GIF) | `C_TAXI02.R00` | [00001567.VMI](00001567.VMI) | [00001567.VMS](00001567.VMS) | Replay Crazy Pyramid N°1 Yoann007 |
-| ![Crazy Taxi 2](../icons/C_TAXI02.R01.GIF) | `C_TAXI02.R01` | [00001568.VMI](00001568.VMI) | [00001568.VMS](00001568.VMS) | Replay Crazy Pyramid N°2 Yoann007 |
+| ![Crazy Taxi 2](../icons/C_TAXI02.SYS.GIF) | `C_TAXI02.SYS` | [00000123.VMI](00000123.VMI) | [00000123.VMS](00000123.VMS) | fini les Ã©tages 4 et 5 de la crazy pyramid |
+| ![Crazy Taxi 2](../icons/C_TAXI02.R00.GIF) | `C_TAXI02.R00` | [00001567.VMI](00001567.VMI) | [00001567.VMS](00001567.VMS) | Replay Crazy Pyramid NÂ°1 Yoann007 |
+| ![Crazy Taxi 2](../icons/C_TAXI02.R01.GIF) | `C_TAXI02.R01` | [00001568.VMI](00001568.VMI) | [00001568.VMS](00001568.VMS) | Replay Crazy Pyramid NÂ°2 Yoann007 |
 | ![Crazy Taxi 2](../icons/C_TAXI02.SYS.GIF) | `C_TAXI02.SYS` | [00001621.VMI](00001621.VMI) | [00001621.VMS](00001621.VMS) | try beat the records half of piramid |
 | ![Crazy Taxi 2](../icons/C_TAXI02.SYS.GIF) | `C_TAXI02.SYS` | [00001682.VMI](00001682.VMI) | [00001682.VMS](00001682.VMS) | work's in all versions. All complete. By $w_DanielCast |
 | ![Crazy Taxi 2](../icons/C_TAXI02.SYS.GIF) | `C_TAXI02.SYS` | [00001798.VMI](00001798.VMI) | [00001798.VMS](00001798.VMS) | C_TAXI02.SYS |

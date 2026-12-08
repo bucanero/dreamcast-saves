@@ -25,7 +25,7 @@ permalink: ./starwars/
 | ![Star Wars Episode 1: Racer](../icons/SW_EP1_RACER.GIF) | `SW_EP1_RACER` | [v25373.vmi](v25373.vmi) | [v25373.VMS](v25373.VMS) | Everything open.  |
 | ![Star Wars Episode 1: Racer](../icons/SW_EP1_RACER.GIF) | `SW_EP1_RACER` | [00001044.vmi](00001044.vmi) | [00001044.VMS](00001044.VMS) | Fully loaded vehicle, most courses unlocked. (Hacked)  |
 | ![Star Wars Episode 1: Racer](../icons/SW_EP1_RACER.GIF) | `SW_EP1_RACER` | [00000044.VMI](00000044.VMI) | [00000044.VMS](00000044.VMS) | jeu fini a 100% |
-| ![Star Wars Episode 1: Racer](../icons/SW_EP1_RACER.GIF) | `SW_EP1_RACER` | [00000257.VMI](00000257.VMI) | [00000257.VMS](00000257.VMS) | Toutes les courses et tous les véhicules |
+| ![Star Wars Episode 1: Racer](../icons/SW_EP1_RACER.GIF) | `SW_EP1_RACER` | [00000257.VMI](00000257.VMI) | [00000257.VMS](00000257.VMS) | Toutes les courses et tous les vÃ©hicules |
 | ![Star Wars Episode 1: Racer](../icons/SW_EP1_RACER.GIF) | `SW_EP1_RACER` | [00001686.VMI](00001686.VMI) | [00001686.VMS](00001686.VMS) | Everything Complete! Great Save File. By $w_DanielCast |
 | ![Star Wars Episode 1: Racer](../icons/SW_EP1_RACER.GIF) | `SW_EP1_RACER` | [00001803.VMI](00001803.VMI) | [00001803.VMS](00001803.VMS) | Nc<CURRADOR! tudo aberto.Ass:Andinho e Raquel |
 | ![Star Wars Episode 1: Racer](../icons/SW_EP1_RACER.GIF) | `SW_EP1_RACER` | [00001948.VMI](00001948.VMI) | [00001948.VMS](00001948.VMS) | lc |

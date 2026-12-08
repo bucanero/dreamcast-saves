@@ -35,7 +35,7 @@ permalink: ./pso/
 | ![Phantasy Star Online](../icons/PSO______023.GIF) | `PSO______023` | [USFIRES2.VMI](USFIRES2.VMI) | [USFIRES2.VMS](USFIRES2.VMS) | PSO Central Dome Fire Swirl (2) |
 | ![Phantasy Star Online](../icons/PSO______032.GIF) | `PSO______032` | [USSTEEL1.VMI](USSTEEL1.VMI) | [USSTEEL1.VMS](USSTEEL1.VMS) | PSO Soul of Steel Quest (Part 1) |
 | ![Phantasy Star Online](../icons/PSO______033.GIF) | `PSO______033` | [USSTEEL2.VMI](USSTEEL2.VMI) | [USSTEEL2.VMS](USSTEEL2.VMS) | PSO Soul of Steel Quest (Part 2) |
-| ![Phantasy Star Online](../icons/¿h‡å_____SYS.GIF) | `¿h‡å_____SYS` | [00001250.VMI](00001250.VMI) | [00001250.VMS](00001250.VMS) | 25%%%%%%%%%%%%% |
+| ![Phantasy Star Online](../icons/PSO______SYS.GIF) | `PSO______SYS` | [00001250.VMI](00001250.VMI) | [00001250.VMS](00001250.VMS) | 25%%%%%%%%%%%%% |
 | ![Phantasy Star Online](../icons/PSO______008.GIF) | `PSO______008` | [00002196.VMI](00002196.VMI) | [00002196.VMS](00002196.VMS) | quest - jp |
 | ![Phantasy Star Online](../icons/PSO______009.GIF) | `PSO______009` | [00002197.VMI](00002197.VMI) | [00002197.VMS](00002197.VMS) | quest - jp02 |
 | ![Phantasy Star Online](../icons/PSO______IMG.GIF) | `PSO______IMG` | [00002198.VMI](00002198.VMI) | [00002198.VMS](00002198.VMS) | pso/lmg |

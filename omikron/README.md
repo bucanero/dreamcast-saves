@@ -22,7 +22,7 @@ permalink: ./omikron/
 | ![Omikron: The Nomad Soul](../icons/THENOMADSOUL.GIF) | `THENOMADSOUL` | [v12315.vmi](v12315.vmi) | [v12315.VMS](v12315.VMS) | start of game. descent bank and firepower  |
 | ![Omikron: The Nomad Soul](../icons/THENOMADSOUL.GIF) | `THENOMADSOUL` | [OMIKRON.VMI](OMIKRON.VMI) | [OMIKRON.VMS](OMIKRON.VMS) | Multi save, half of game. |
 | ![Omikron: The Nomad Soul](../icons/THENOMADSOUL.GIF) | `THENOMADSOUL` | [00000398.VMI](00000398.VMI) | [00000398.VMS](00000398.VMS) | juste apres le combat contre le demon sur le toit |
-| ![Omikron: The Nomad Soul](../icons/THENOMADSOUL.GIF) | `THENOMADSOUL` | [00000424.VMI](00000424.VMI) | [00000424.VMS](00000424.VMS) | save après avoir piraT l'antenne. |
+| ![Omikron: The Nomad Soul](../icons/THENOMADSOUL.GIF) | `THENOMADSOUL` | [00000424.VMI](00000424.VMI) | [00000424.VMS](00000424.VMS) | save aprÃ¨s avoir piraT l'antenne. |
 | ![Omikron: The Nomad Soul](../icons/THENOMADSOUL.GIF) | `THENOMADSOUL` | [00000999.VMI](00000999.VMI) | [00000999.VMS](00000999.VMS) | last file: before the'bomb'-mission in Jaunpur (PAL) |
 | ![Omikron: The Nomad Soul](../icons/THENOMADSOUL.GIF) | `THENOMADSOUL` | [00001196.VMI](00001196.VMI) | [00001196.VMS](00001196.VMS) | my save... is about 11 hours of play |
 | ![Omikron: The Nomad Soul](../icons/THENOMADSOUL.GIF) | `THENOMADSOUL` | [00001376.VMI](00001376.VMI) | [00001376.VMS](00001376.VMS) | Missija po zaminirovaniju zavoda,zaparilsja ne mogu projti,popadaju pod poezd.HELP!Projdite,zapishites srazu,SEreGA jrpgmaniak@yandex.ru |

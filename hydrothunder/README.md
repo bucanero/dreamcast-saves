@@ -19,5 +19,5 @@ permalink: ./hydrothunder/
 | ![Hydro Thunder](../icons/HYDRO___SYS..GIF) | `HYDRO___SYS.` | [v99749.vmi](v99749.vmi) | [v99749.VMS](v99749.VMS) | All boats & tracks unlocked! Only one stage to beat Castle Von Dandy. Also some of RAY&RTP's unbeatable times   |
 | ![Hydro Thunder](../icons/HYDRO___SYS..GIF) | `HYDRO___SYS.` | [v32436.vmi](v32436.vmi) | [v32436.VMS](v32436.VMS) | all the boats and most of the levels beat.  |
 | ![Hydro Thunder](../icons/HYDRO___SYS..GIF) | `HYDRO___SYS.` | [v68710.vmi](v68710.vmi) | [v68710.VMS](v68710.VMS) | All the boats, all the tracks. Enjoy!  |
-| ![Hydro Thunder](../icons/HYDRO___SYS..GIF) | `HYDRO___SYS.` | [00000148.VMI](00000148.VMI) | [00000148.VMS](00000148.VMS) | Tous les bateaux et toutes les courses débloqués |
+| ![Hydro Thunder](../icons/HYDRO___SYS..GIF) | `HYDRO___SYS.` | [00000148.VMI](00000148.VMI) | [00000148.VMS](00000148.VMS) | Tous les bateaux et toutes les courses dÃ©bloquÃ©s |
 | ![Hydro Thunder](../icons/HYDRO___SYS..GIF) | `HYDRO___SYS.` | [00001861.VMI](00001861.VMI) | [00001861.VMS](00001861.VMS) | All boats and courses open. Check out my great course times. Think you can beat them??!!! |

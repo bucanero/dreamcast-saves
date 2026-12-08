@@ -23,7 +23,7 @@ permalink: ./house_dead/
 | ![House of the Dead 2](../icons/HOD2DC_U.SYS.GIF) | `HOD2DC_U.SYS` | [v24750.vmi](v24750.vmi) | [v24750.VMS](v24750.VMS) | SUPER TOP SECRET PLUS  |
 | ![House of the Dead 2](../icons/HOD2DC_U.SYS.GIF) | `HOD2DC_U.SYS` | [00000095.vmi](00000095.vmi) | [00000095.VMS](00000095.VMS) | Red Blood, all items, blah blah, EVERYTHING  |
 | ![House of the Dead 2](../icons/HOD2DC__.SYS.GIF) | `HOD2DC__.SYS` | [house2.VMI](house2.VMI) | [house2.VMS](house2.VMS) | infinite Bullets! |
-| ![House of the Dead 2](../icons/HOD2DC_E.SYS.GIF) | `HOD2DC_E.SYS` | [00000147.VMI](00000147.VMI) | [00000147.VMS](00000147.VMS) | 5 étoiles à toutes les épreuves des modes "training" et "boss". Tous les objets en mode "Original". Sang rouge dans les options |
+| ![House of the Dead 2](../icons/HOD2DC_E.SYS.GIF) | `HOD2DC_E.SYS` | [00000147.VMI](00000147.VMI) | [00000147.VMS](00000147.VMS) | 5 Ã©toiles Ã  toutes les Ã©preuves des modes "training" et "boss". Tous les objets en mode "Original". Sang rouge dans les options |
 | ![House of the Dead 2](../icons/HOD2DC_U.SYS.GIF) | `HOD2DC_U.SYS` | [00000688.VMI](00000688.VMI) | [00000688.VMS](00000688.VMS) | All unlocked. |
 | ![House of the Dead 2](../icons/HOD2DC_U.SYS.GIF) | `HOD2DC_U.SYS` | [00000820.VMI](00000820.VMI) | [00000820.VMS](00000820.VMS) | unlocked red blood and a few original mode's items |
 | ![House of the Dead 2](../icons/HOD2DC_U.SYS.GIF) | `HOD2DC_U.SYS` | [00002537.VMI](00002537.VMI) | [00002537.VMS](00002537.VMS) | Training complete as well as boss mode. Lots of stuff in the car`s trunk too. |
