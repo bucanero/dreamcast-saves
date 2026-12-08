@@ -7,5 +7,5 @@ v79451.vmi=Every secret and every character with everything else.
 v72823.vmi=Perfect Save Press L to taunt Energy re-fill between battles: off 
 00000033.vmi=Everything complete, all pages opened. 
 PSTONE1.VMI=Perfect Save! All secret open!
-00000241.VMI=Toutes les arènes (ainsi que les 3 mini-jeux)
+00000241.VMI=Toutes les arÃ¨nes (ainsi que les 3 mini-jeux)
 00002526.VMI=MosMost things unlocked..EEM

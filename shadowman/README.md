@@ -21,6 +21,6 @@ permalink: ./shadowman/
 | ![Shadow Man](../icons/SHADOMAN.000.GIF) | `SHADOMAN.000` | [v94384.vmi](v94384.vmi) | [v94384.VMS](v94384.VMS) | Everything beat  |
 | ![Shadow Man](../icons/SHADOMAN.000.GIF) | `SHADOMAN.000` | [v75146.vmi](v75146.vmi) | [v75146.VMS](v75146.VMS) | This is saved right before the final battle with Legion. All abilities gained, as well as all cardeux & dark souls. Not every secret, tho', some bug ate some of them. Enjoy the ones that are there!  |
 | ![Shadow Man](../icons/ICONDATA_VMS.GIF) | `ICONDATA_VMS` | [v8737.vmi](v8737.vmi) | [v8737.VMS](v8737.VMS) | Shadowman Voodo Teddy bear VMU icon. |
-| ![Shadow Man](../icons/SHADOMAN.000.GIF) | `SHADOMAN.000` | [00000251.VMI](00000251.VMI) | [00000251.VMS](00000251.VMS) | Shadowlevel 19 110 "Dark Souls" 5 "Murder" éliminés Avant le dernier ennemi |
+| ![Shadow Man](../icons/SHADOMAN.000.GIF) | `SHADOMAN.000` | [00000251.VMI](00000251.VMI) | [00000251.VMS](00000251.VMS) | Shadowlevel 19 110 "Dark Souls" 5 "Murder" Ã©liminÃ©s Avant le dernier ennemi |
 | ![Shadow Man](../icons/SHADOMAN.001.GIF) | `SHADOMAN.001` | [00000505.VMI](00000505.VMI) | [00000505.VMS](00000505.VMS) | /// 999 /// |
 | ![Shadow Man](../icons/SHADOMAN.000.GIF) | `SHADOMAN.000` | [00001116.VMI](00001116.VMI) | [00001116.VMS](00001116.VMS) | All DarkSouls & 480 Cadeaux |

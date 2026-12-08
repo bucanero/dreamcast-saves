@@ -31,7 +31,7 @@ permalink: ./residentevil2/
 | ![Resident Evil 2](../icons/RESEVIL2.A03.GIF) | `RESEVIL2.A03` | [v82929.vmi](v82929.vmi) | [v82929.VMS](v82929.VMS) | many weapons  |
 | ![Resident Evil 2](../icons/BIOHAZRD2A06.GIF) | `BIOHAZRD2A06` | [bio20001.VMI](bio20001.VMI) | [bio20001.VMS](bio20001.VMS) | Super Save! All weapons! (Jap) |
 | ![Resident Evil 2](../icons/RESEVIL2.O01.GIF) | `RESEVIL2.O01` | [00000485.VMI](00000485.VMI) | [00000485.VMS](00000485.VMS) | :-(:-(:-(:-(:-(:-(:-(:-(:-(:-(:-(:-(:-(:-(:-(:-(:-(:-(:-(:-(:-(:-(:-(:-( |
-| ![Resident Evil 2](../icons/RESEVIL2.A01.GIF) | `RESEVIL2.A01` | [00000528.VMI](00000528.VMI) | [00000528.VMS](00000528.VMS) | juste avant piece cavalier pour ouvrir porte à trouver |
+| ![Resident Evil 2](../icons/RESEVIL2.A01.GIF) | `RESEVIL2.A01` | [00000528.VMI](00000528.VMI) | [00000528.VMS](00000528.VMS) | juste avant piece cavalier pour ouvrir porte Ã  trouver |
 | ![Resident Evil 2](../icons/RESEVIL2.O01.GIF) | `RESEVIL2.O01` | [00000695.VMI](00000695.VMI) | [00000695.VMS](00000695.VMS) | Claire in 2nd scenario. |
 | ![Resident Evil 2](../icons/RESEVIL2.O02.GIF) | `RESEVIL2.O02` | [00000696.VMI](00000696.VMI) | [00000696.VMS](00000696.VMS) | Leon in 2nd scenario. |
 | ![Resident Evil 2](../icons/RESEVIL2.O01.GIF) | `RESEVIL2.O01` | [00001268.VMI](00001268.VMI) | [00001268.VMS](00001268.VMS) | 2 SCENARIY Leon |

@@ -42,7 +42,7 @@ permalink: ./pso2/
 | ![Phantasy Star Online Version 2](../icons/PSO______GCD.GIF) | `PSO______GCD` | [00002930.VMI](00002930.VMI) | [00002930.VMS](00002930.VMS) | My PSO guild card file. |
 | ![Phantasy Star Online Version 2](../icons/PSO______099.GIF) | `PSO______099` | [00002988.VMI](00002988.VMI) | [00002988.VMS](00002988.VMS) | experimental 3/3 |
 | ![Phantasy Star Online Version 2](../icons/PSO______GCD.GIF) | `PSO______GCD` | [00003096.VMI](00003096.VMI) | [00003096.VMS](00003096.VMS) | Radkin and Hobofreak on PSO in front of the big 21 |
-| ![Phantasy Star Online Version 2](../icons/PSO______2GC.GIF) | `PSO______2GC` | [00000403.VMI](00000403.VMI) | [00000403.VMS](00000403.VMS) | Ma liste de Guild-Cards... si ça intéresse quelqu'un :-S ... |
+| ![Phantasy Star Online Version 2](../icons/PSO______2GC.GIF) | `PSO______2GC` | [00000403.VMI](00000403.VMI) | [00000403.VMS](00000403.VMS) | Ma liste de Guild-Cards... si Ã§a intÃ©resse quelqu'un :-S ... |
 | ![Phantasy Star Online Version 2](../icons/PSO______2GC.GIF) | `PSO______2GC` | [00001200.VMI](00001200.VMI) | [00001200.VMS](00001200.VMS) | vitaly/sonic:analogichno muchitel^no dolgo upgrejdivalsja:hotja vrjad li naverno pojdjot etot fail u vas......xstati moj email druzja po pristavke: dreamcast@bk.ru |
 | ![Phantasy Star Online Version 2](../icons/PSO______2GC.GIF) | `PSO______2GC` | [00001209.VMI](00001209.VMI) | [00001209.VMS](00001209.VMS) | arthur2004@mail333.com |
 | ![Phantasy Star Online Version 2](../icons/PSO______SYS.GIF) | `PSO______SYS` | [00001503.VMI](00001503.VMI) | [00001503.VMS](00001503.VMS) | PSO khm game save |
@@ -66,7 +66,7 @@ permalink: ./pso2/
 | ![Phantasy Star Online Version 2](../icons/PSO______IMG.GIF) | `PSO______IMG` | [00002162.VMI](00002162.VMI) | [00002162.VMS](00002162.VMS) | online screencap 7-2-06 |
 | ![Phantasy Star Online Version 2](../icons/PSO______2GC.GIF) | `PSO______2GC` | [00002346.VMI](00002346.VMI) | [00002346.VMS](00002346.VMS) | kanistra-gc |
 | ![Phantasy Star Online Version 2](../icons/PSO______2GC.GIF) | `PSO______2GC` | [00002349.VMI](00002349.VMI) | [00002349.VMS](00002349.VMS) | cheat codigos de code breaker p/jogar PHANTASY STAR 2 usa |
-| ![Phantasy Star Online Version 2](../icons/PSO______2GC.GIF) | `PSO______2GC` | [00002449.VMI](00002449.VMI) | [00002449.VMS](00002449.VMS) | charƒAƒCjjkhƒ“ |
+| ![Phantasy Star Online Version 2](../icons/PSO______2GC.GIF) | `PSO______2GC` | [00002449.VMI](00002449.VMI) | [00002449.VMS](00002449.VMS) | charã‚¢ã‚¤jjkhãƒ³ |
 | ![Phantasy Star Online Version 2](../icons/PSO______SYS.GIF) | `PSO______SYS` | [00002477.VMI](00002477.VMI) | [00002477.VMS](00002477.VMS) | KOLIBRY Level :152 Type  :HUmar ID    :VIRIDIA Time  :0937'08" My original and first character since the beginning of PSO europe. Forgery and contreband stuff oO |
 | ![Phantasy Star Online Version 2](../icons/PSO______2GC.GIF) | `PSO______2GC` | [00002621.VMI](00002621.VMI) | [00002621.VMS](00002621.VMS) | Otana Save PSOv2 Guild Card File |
 | ![Phantasy Star Online Version 2](../icons/PSO______SYS.GIF) | `PSO______SYS` | [00002622.VMI](00002622.VMI) | [00002622.VMS](00002622.VMS) | Otana Save PSOv2 <>tanya Lv134 |

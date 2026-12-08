@@ -22,5 +22,5 @@ permalink: ./matbmx/
 | ![Mat Hoffman's Pro BMX](../icons/MHPROBMX.G24.GIF) | `MHPROBMX.G24` | [v70903.vmi](v70903.vmi) | [v70903.VMS](v70903.VMS) | This save is ok. 6 persons completed and secret character.  |
 | ![Mat Hoffman's Pro BMX](../icons/MHPROBMX.G1T.GIF) | `MHPROBMX.G1T` | [v21346.vmi](v21346.vmi) | [v21346.VMS](v21346.VMS) | All but 1 cover with Matt, and just started a new one with somebody else. Have 13covers and one gold with him.  |
 | ![Mat Hoffman's Pro BMX](../icons/MHPROBMX.G6T.GIF) | `MHPROBMX.G6T` | [v5914.vmi](v5914.vmi) | [v5914.VMS](v5914.VMS) | This save is ok. I beat it with one guy ,got 3 new bikes , and the secret character.  |
-| ![Mat Hoffman's Pro BMX](../icons/MHPROBMX.G1T.GIF) | `MHPROBMX.G1T` | [00001240.VMI](00001240.VMI) | [00001240.VMS](00001240.VMS) | npougeío noë uãpû by zaero |
+| ![Mat Hoffman's Pro BMX](../icons/MHPROBMX.G1T.GIF) | `MHPROBMX.G1T` | [00001240.VMI](00001240.VMI) | [00001240.VMS](00001240.VMS) | npougeÐ½o noÐ» uÐ³pÑ‹ by zaero |
 | ![Mat Hoffman's Pro BMX](../icons/MHPROBMX.GGP.GIF) | `MHPROBMX.GGP` | [00002177.VMI](00002177.VMI) | [00002177.VMS](00002177.VMS) | todos abiertos byraul |

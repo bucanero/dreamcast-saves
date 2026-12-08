@@ -68,9 +68,9 @@ permalink: ./segagt/
 | ![Sega GT](../icons/SEGAGT__.R01.GIF) | `SEGAGT__.R01` | [v47207.vmi](v47207.vmi) | [v47207.VMS](v47207.VMS) | This save has alot of good cars in it so take advantage of it.  |
 | ![Sega GT](../icons/SEGAGT__.SYS.GIF) | `SEGAGT__.SYS` | [v8810.vmi](v8810.vmi) | [v8810.VMS](v8810.VMS) | IMPORT VERSION ONLY! YOU HAVE TO BE USING A GAMESHARK! All licenses, all tracks, 176 million dollars. I found the world's best Sega GT(import)save at www.newmanfamily.freeserve.co.uk/dc/This guy has EVERY car.  |
 | ![Sega GT](../icons/SEGAGT__.SYS.GIF) | `SEGAGT__.SYS` | [segagt01.VMI](segagt01.VMI) | [segagt01.VMS](segagt01.VMS) | Perfect Save |
-| ![Sega GT](../icons/SEGAGT__.SYS.GIF) | `SEGAGT__.SYS` | [00000005.VMI](00000005.VMI) | [00000005.VMS](00000005.VMS) | Save vers le debut (environ 6 courses gagnées) |
+| ![Sega GT](../icons/SEGAGT__.SYS.GIF) | `SEGAGT__.SYS` | [00000005.VMI](00000005.VMI) | [00000005.VMS](00000005.VMS) | Save vers le debut (environ 6 courses gagnÃ©es) |
 | ![Sega GT](../icons/SEGAGT__.SYS.GIF) | `SEGAGT__.SYS` | [00000495.VMI](00000495.VMI) | [00000495.VMS](00000495.VMS) | completo             divoncir@pop.com.br |
-| ![Sega GT](../icons/SEGAGT__.SYS.GIF) | `SEGAGT__.SYS` | [00000608.VMI](00000608.VMI) | [00000608.VMS](00000608.VMS) | vers le début, pas grand chose de débloqué |
+| ![Sega GT](../icons/SEGAGT__.SYS.GIF) | `SEGAGT__.SYS` | [00000608.VMI](00000608.VMI) | [00000608.VMS](00000608.VMS) | vers le dÃ©but, pas grand chose de dÃ©bloquÃ© |
 | ![Sega GT](../icons/SEGAGT__.SYS.GIF) | `SEGAGT__.SYS` | [00000694.VMI](00000694.VMI) | [00000694.VMS](00000694.VMS) | Very cars and japonese bodys. |
 | ![Sega GT](../icons/SEGAGT__.R00.GIF) | `SEGAGT__.R00` | [00000936.VMI](00000936.VMI) | [00000936.VMS](00000936.VMS) | Replay for Jap ver. See me blow it! Submitted: 26/1/04 By: Andrew B |
 | ![Sega GT](../icons/SEGAGT__.SYS.GIF) | `SEGAGT__.SYS` | [00001115.VMI](00001115.VMI) | [00001115.VMS](00001115.VMS) | All Cars, Tracks, & Movies Unlocked |

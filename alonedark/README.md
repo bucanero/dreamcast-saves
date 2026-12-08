@@ -29,4 +29,4 @@ permalink: ./alonedark/
 | ![Alone in the Dark: The New Nightmare](../icons/_Alone4_.002.GIF) | `_Alone4_.002` | [00001230.VMI](00001230.VMI) | [00001230.VMS](00001230.VMS) | disc 2: final boss (PAL) |
 | ![Alone in the Dark: The New Nightmare](../icons/_Alone4_.000.GIF) | `_Alone4_.000` | [00002604.VMI](00002604.VMI) | [00002604.VMS](00002604.VMS) | Alone in the Dark - A new nightmare. |
 | ![Alone in the Dark: The New Nightmare](../icons/_Alone4_.000.GIF) | `_Alone4_.000` | [00002677.VMI](00002677.VMI) | [00002677.VMS](00002677.VMS) | Aline Cedra, no final do jogo...com bastante armas e itens... At the end on the game, with a lot of weapons nd itens... http://forumdreampower.net Visite para mais duvidas sobre o dreamcast O dreamcast pode muito mais - Anthony me mande um e-mail...tony1993@oi.com.br |
-| ![Alone in the Dark: The New Nightmare](../icons/_Alone4_.000.GIF) | `_Alone4_.000` | [00002755.VMI](00002755.VMI) | [00002755.VMS](00002755.VMS) | Ñ Ïðàçäíè÷êoì!!! |
+| ![Alone in the Dark: The New Nightmare](../icons/_Alone4_.000.GIF) | `_Alone4_.000` | [00002755.VMI](00002755.VMI) | [00002755.VMS](00002755.VMS) | Ð¡ ÐŸÑ€Ð°Ð·Ð´Ð½Ð¸Ñ‡ÐºoÐ¼!!! |

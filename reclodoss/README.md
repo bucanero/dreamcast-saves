@@ -37,7 +37,7 @@ permalink: ./reclodoss/
 | ![Record of Lodoss War](../icons/LODOSS__.002.GIF) | `LODOSS__.002` | [00001539.VMI](00001539.VMI) | [00001539.VMS](00001539.VMS) | vll unlocked FLAME |
 | ![Record of Lodoss War](../icons/LODOSS__.001.GIF) | `LODOSS__.001` | [00001554.VMI](00001554.VMI) | [00001554.VMS](00001554.VMS) | super |
 | ![Record of Lodoss War](../icons/LODOSS__.001.GIF) | `LODOSS__.001` | [00001696.VMI](00001696.VMI) | [00001696.VMS](00001696.VMS) | tudo aberto,ja foi salvo uma vez. |
-| ![Record of Lodoss War](../icons/LODOSS__.001.GIF) | `LODOSS__.001` | [00001924.VMI](00001924.VMI) | [00001924.VMS](00001924.VMS) | Perso quasi à fond - fin du jeu + pas mal d'items Français ;) |
+| ![Record of Lodoss War](../icons/LODOSS__.001.GIF) | `LODOSS__.001` | [00001924.VMI](00001924.VMI) | [00001924.VMS](00001924.VMS) | Perso quasi Ã  fond - fin du jeu + pas mal d'items FranÃ§ais ;) |
 | ![Record of Lodoss War](../icons/LODOSS__.001.GIF) | `LODOSS__.001` | [00002219.VMI](00002219.VMI) | [00002219.VMS](00002219.VMS) | All Accessories in  Ttreasures +127, all Stuff free... all runes free to    grind. Very strong Man :) PS Just load this    file down an play it to end.  :) |
 | ![Record of Lodoss War](../icons/LODOSS__.002.GIF) | `LODOSS__.002` | [00002224.VMI](00002224.VMI) | [00002224.VMS](00002224.VMS) | All stuff Lv. 5 Hercules Demon Armor and    Windblade Full Boxes, Full      glass cupboards many Runes          engraved |
 | ![Record of Lodoss War](../icons/LODOSS__.001.GIF) | `LODOSS__.001` | [00002319.VMI](00002319.VMI) | [00002319.VMS](00002319.VMS) | rebeka |

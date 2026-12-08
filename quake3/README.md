@@ -48,7 +48,7 @@ permalink: ./quake3/
 | ![Quake 3 Arena](../icons/QUAKE3_ARENA.GIF) | `QUAKE3_ARENA` | [v75767.vmi](v75767.vmi) | [v75767.VMS](v75767.VMS) | TODOS OS MACETES LIBERAODOS (ARMOR, POWER UPS, AMMO, HEALTH, WEAPONS)  |
 | ![Quake 3 Arena](../icons/QUAKE3_ARENA.GIF) | `QUAKE3_ARENA` | [00000943.VMI](00000943.VMI) | [00000943.VMS](00000943.VMS) | cleared nightmare in single player mode |
 | ![Quake 3 Arena](../icons/QUAKE3_ARENA.GIF) | `QUAKE3_ARENA` | [00000965.VMI](00000965.VMI) | [00000965.VMS](00000965.VMS) | all single arenas    free |
-| ![Quake 3 Arena](../icons/QUAKE3_ARENA.GIF) | `QUAKE3_ARENA` | [00001029.VMI](00001029.VMI) | [00001029.VMS](00001029.VMS) | Bect ceÈ‚ for game |
+| ![Quake 3 Arena](../icons/QUAKE3_ARENA.GIF) | `QUAKE3_ARENA` | [00001029.VMI](00001029.VMI) | [00001029.VMS](00001029.VMS) | Bect ce–π–≤ for game |
 | ![Quake 3 Arena](../icons/QUAKE3_ARENA.GIF) | `QUAKE3_ARENA` | [00001102.VMI](00001102.VMI) | [00001102.VMS](00001102.VMS) | All Levels & Cheat Mode Unlocked |
 | ![Quake 3 Arena](../icons/QUAKE3_ARENA.GIF) | `QUAKE3_ARENA` | [00001133.VMI](00001133.VMI) | [00001133.VMS](00001133.VMS) | Auteur: Alex Niveau: 5 Map_20 (Hell's gate)Boss: Xaero Level: battez-vous |
 | ![Quake 3 Arena](../icons/QUAKE3_APEHA.GIF) | `QUAKE3_APEHA` | [00001134.VMI](00001134.VMI) | [00001134.VMS](00001134.VMS) | Russian save for q3a.3 levels completed,passwords are not allawed.My e-mail:valentine_v@mail.ru |

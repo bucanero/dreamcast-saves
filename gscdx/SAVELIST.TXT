@@ -1,7 +1,7 @@
 gscdx1.VMI=Good save for GameShark CDX with many codes loaded!
 GSHARK.VMI=Game Shark VMU icon.
 GSCDX.vmi=A lot of codes for GameShark CDX!
-00000130.VMI=codes pour doa2 L.E kasumi court nue costumes spÈciaux pour helena et tina
+00000130.VMI=codes pour doa2 L.E kasumi court nue costumes sp√©ciaux pour helena et tina
 00000131.VMI=settings
 00000133.VMI=code pour phantasy star online ver.1    save1.0 by KOLIBRY le ZOIZEAU
 00000382.VMI=Tons of GS cdx codes
@@ -11,7 +11,7 @@ GSCDX.vmi=A lot of codes for GameShark CDX!
 00000908.VMI=settings file
 00001142.VMI=cassio n
 00001742.VMI=No description
-00002070.VMI=ÇWÇXÇáÇÅÇçÇ Å@Å@
+00002070.VMI=ÔºòÔºôÔΩáÔΩÅÔΩç „ÄÄ„ÄÄ
 00002218.VMI=code for PSO ver.1 by kolibry 1.1
 00002875.VMI=3
 00002876.VMI=4

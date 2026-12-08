@@ -38,7 +38,7 @@ permalink: ./marvelcapcom2/
 | ![Marvel vs Capcom 2](../icons/MVLVS.C2_SYS.GIF) | `MVLVS.C2_SYS` | [v45779.vmi](v45779.vmi) | [v45779.VMS](v45779.VMS) | [Japanese] All Secrets  |
 | ![Marvel vs Capcom 2](../icons/MVLVSCP2_SYS.GIF) | `MVLVSCP2_SYS` | [v38806.vmi](v38806.vmi) | [v38806.VMS](v38806.VMS) | Everything is unlocked. Beat my high score.  |
 | ![Marvel vs Capcom 2](../icons/MVLVSCP2_SYS.GIF) | `MVLVSCP2_SYS` | [v65991.vmi](v65991.vmi) | [v65991.VMS](v65991.VMS) | Everything unlocked, all characters, modes, costumes, and arenas. and some of my high scores.  |
-| ![Marvel vs Capcom 2](../icons/MVLVSCP2_SYS.GIF) | `MVLVSCP2_SYS` | [00000150.VMI](00000150.VMI) | [00000150.VMS](00000150.VMS) | tous les persos débloqués! |
+| ![Marvel vs Capcom 2](../icons/MVLVSCP2_SYS.GIF) | `MVLVSCP2_SYS` | [00000150.VMI](00000150.VMI) | [00000150.VMS](00000150.VMS) | tous les persos dÃ©bloquÃ©s! |
 | ![Marvel vs Capcom 2](../icons/MVLVSCP2_SYS.GIF) | `MVLVSCP2_SYS` | [00000384.VMI](00000384.VMI) | [00000384.VMS](00000384.VMS) | all caracters and stages unlocked               by:BrazilBoy |
 | ![Marvel vs Capcom 2](../icons/MVLVSCP2_SYS.GIF) | `MVLVSCP2_SYS` | [00000522.VMI](00000522.VMI) | [00000522.VMS](00000522.VMS) | absolument tout est debloquer (nouveaux perso,nouveaux stages,nouvelles tenues)!!!!! all unlock(caracters,clothes,stages) @+ by ramza |
 | ![Marvel vs Capcom 2](../icons/MVLVSCP2_SYS.GIF) | `MVLVSCP2_SYS` | [00001088.VMI](00001088.VMI) | [00001088.VMS](00001088.VMS) | U.S.) EVERYTHING UNLOCKED |

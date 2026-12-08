@@ -11,4 +11,4 @@ v27776.vmi=[Japanese] New colors, new characters and new voices.
 v40444.vmi=[Japanese] New colors, characters, voices and GG Mode opened. A great hi-score. 
 v66277.vmi=[Japanese] New colors. Dizzy and Testament avaliable. 
 guiltyx.VMI=Perfect save! all secret open!
-00000455.VMI=Testament et Dizzy débloqués.
+00000455.VMI=Testament et Dizzy dÃ©bloquÃ©s.

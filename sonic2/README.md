@@ -104,9 +104,9 @@ permalink: ./sonic2/
 | ![Sonic Adventure 2](../icons/SONIC2___T02.GIF) | `SONIC2___T02` | [00006203.VMI](00006203.VMI) | [00006203.VMS](00006203.VMS) | Tails Theme File |
 | ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00003085.VMI](00003085.VMI) | [00003085.VMS](00003085.VMS) | No description |
 | ![Sonic Adventure 2](../icons/SONIC2___S02.GIF) | `SONIC2___S02` | [00003088.VMI](00003088.VMI) | [00003088.VMS](00003088.VMS) | No description |
-| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00000092.VMI](00000092.VMI) | [00000092.VMS](00000092.VMS) | vers la fin avec l'Èquipe de sonic au dÈbut avec l'Èquipe de shadow |
-| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00000112.VMI](00000112.VMI) | [00000112.VMS](00000112.VMS) | Save 3 ou 4 niveauxaprËs le dÈbut du jeu. |
-| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00000269.VMI](00000269.VMI) | [00000269.VMS](00000269.VMS) | THE save qui tue. Tout les emblemes au rang A, et le clin d'oeil ultime au fans : Green Hill Zone modÈlisÈ en 3D TwT |
+| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00000092.VMI](00000092.VMI) | [00000092.VMS](00000092.VMS) | vers la fin avec l'√©quipe de sonic au d√©but avec l'√©quipe de shadow |
+| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00000112.VMI](00000112.VMI) | [00000112.VMS](00000112.VMS) | Save 3 ou 4 niveauxapr√®s le d√©but du jeu. |
+| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00000269.VMI](00000269.VMI) | [00000269.VMS](00000269.VMS) | THE save qui tue. Tout les emblemes au rang A, et le clin d'oeil ultime au fans : Green Hill Zone mod√©lis√© en 3D TwT |
 | ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00000432.VMI](00000432.VMI) | [00000432.VMS](00000432.VMS) | sauvegarde de jeux |
 | ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00000817.VMI](00000817.VMI) | [00000817.VMS](00000817.VMS) | Aucune description |
 | ![Sonic Adventure 2](../icons/SONIC2___ALF.GIF) | `SONIC2___ALF` | [00000840.VMI](00000840.VMI) | [00000840.VMS](00000840.VMS) | Aucune description |
@@ -121,9 +121,9 @@ permalink: ./sonic2/
 | ![Sonic Adventure 2](../icons/SONIC2____VM.GIF) | `SONIC2____VM` | [00002103.VMI](00002103.VMI) | [00002103.VMS](00002103.VMS) | Super Sonic Chao/Max Stats/Fast runner. By rafraf www.konsolenportal.de |
 | ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00002104.VMI](00002104.VMI) | [00002104.VMS](00002104.VMS) | bom save |
 | ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00002156.VMI](00002156.VMI) | [00002156.VMS](00002156.VMS) | all episodes avaliable |
-| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00002238.VMI](00002238.VMI) | [00002238.VMS](00002238.VMS) | Schl‰gt irgendjemand die Punkte und zeit auf City Escape? Ansonsten alles A und alle Embleme. |
+| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00002238.VMI](00002238.VMI) | [00002238.VMS](00002238.VMS) | Schl√§gt irgendjemand die Punkte und zeit auf City Escape? Ansonsten alles A und alle Embleme. |
 | ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00002298.VMI](00002298.VMI) | [00002298.VMS](00002298.VMS) | finished, unlocked all levels |
-| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00002343.VMI](00002343.VMI) | [00002343.VMS](00002343.VMS) | 180 emblËmes, tous les nvx dÈbloquÈs (green hill aussi), rangs A. jeu fini ‡ 100% sinon plus ;) |
+| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00002343.VMI](00002343.VMI) | [00002343.VMS](00002343.VMS) | 180 embl√®mes, tous les nvx d√©bloqu√©s (green hill aussi), rangs A. jeu fini √† 100% sinon plus ;) |
 | ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00002351.VMI](00002351.VMI) | [00002351.VMS](00002351.VMS) | Everything but not super sonic |
 | ![Sonic Adventure 2](../icons/SONIC2___ALF.GIF) | `SONIC2___ALF` | [00002424.VMI](00002424.VMI) | [00002424.VMS](00002424.VMS) | Otimo save... Criados por mim, esses chaos sao o maximos e sao lindos de morrer .... Melhor save ja habilitado sem game shar ou code breaker.... pegue esse save e estara contente... qualquer coisa conta-te me anthony.sales@imtv.com.br MSN:valkyrie_anthony@hotmail.com Orkut:anthony rafael sales Tel: 0xx21 27086224 anthony |
 | ![Sonic Adventure 2](../icons/SONIC2___ALF.GIF) | `SONIC2___ALF` | [00002427.VMI](00002427.VMI) | [00002427.VMS](00002427.VMS) | save com um sonic um knuckles e um seff chao.... |

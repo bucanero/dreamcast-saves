@@ -57,6 +57,9 @@ void save_main(char* path, char* title)
 		readFile(line, vmi);
 		char *tmp = strchr(vmi+88, 0x20);
 		if (tmp) *tmp = 0;
+		// a damaged name can hold any byte: keep the page valid UTF-8
+		for (tmp = vmi+88; *tmp; tmp++)
+			if ((unsigned char)*tmp > 0x7E) *tmp = '_';
         fprintf(out, "| ![%s](../icons/%s.GIF) | `%s` | [%s](%s) ", title, vmi+88, vmi+88, line, line);
         *strrchr(line, '.') = 0;
         fprintf(out, "| [%s.VMS](%s.VMS) | %s |\n", line, line, ++pos);

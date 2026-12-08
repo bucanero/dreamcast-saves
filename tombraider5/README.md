@@ -29,7 +29,7 @@ permalink: ./tombraider5/
 | ![Tomb Raider: Chronicles](../icons/TOMBCHRN.000.GIF) | `TOMBCHRN.000` | [v89369.vmi](v89369.vmi) | [v89369.VMS](v89369.VMS) | Here is the 2nd to 7th level. Try my favorites so far=The Colosseum and The submarine. Check out my site to allsega.com/ Thanks!  |
 | ![Tomb Raider: Chronicles](../icons/TOMBCHRN.000.GIF) | `TOMBCHRN.000` | [TOMBR5.VMI](TOMBR5.VMI) | [TOMBR5.VMS](TOMBR5.VMS) | Unlimited Uzi, Large Med packs. |
 | ![Tomb Raider: Chronicles](../icons/TOMBCHRN.001.GIF) | `TOMBCHRN.001` | [v60748.vmi](v60748.vmi) | [v60748.VMS](v60748.VMS) | 3rd stage almost completed  |
-| ![Tomb Raider: Chronicles](../icons/TOMBCHRN.000.GIF) | `TOMBCHRN.000` | [00000136.VMI](00000136.VMI) | [00000136.VMS](00000136.VMS) | l'étage maudit (dernier chapitre) |
-| ![Tomb Raider: Chronicles](../icons/TOMBCHRN.SYS.GIF) | `TOMBCHRN.SYS` | [00000137.VMI](00000137.VMI) | [00000137.VMS](00000137.VMS) | system data pour utiliser la sauvegarde de l'étage maudit |
+| ![Tomb Raider: Chronicles](../icons/TOMBCHRN.000.GIF) | `TOMBCHRN.000` | [00000136.VMI](00000136.VMI) | [00000136.VMS](00000136.VMS) | l'Ã©tage maudit (dernier chapitre) |
+| ![Tomb Raider: Chronicles](../icons/TOMBCHRN.SYS.GIF) | `TOMBCHRN.SYS` | [00000137.VMI](00000137.VMI) | [00000137.VMS](00000137.VMS) | system data pour utiliser la sauvegarde de l'Ã©tage maudit |
 | ![Tomb Raider: Chronicles](../icons/TOMBCHRN.000.GIF) | `TOMBCHRN.000` | [00001224.VMI](00001224.VMI) | [00001224.VMS](00001224.VMS) | good ok |
 | ![Tomb Raider: Chronicles](../icons/TOMBCHRN.001.GIF) | `TOMBCHRN.001` | [00001257.VMI](00001257.VMI) | [00001257.VMS](00001257.VMS) | begin to the old mill!!!good save!!! PeDePaToBRASIL |

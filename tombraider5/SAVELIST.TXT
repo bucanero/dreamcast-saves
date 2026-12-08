@@ -17,7 +17,7 @@ v92152.vmi=All secrets opened, and start on level, Streets of Rome.
 v89369.vmi=Here is the 2nd to 7th level. Try my favorites so far=The Colosseum and The submarine. Check out my site to allsega.com/ Thanks! 
 TOMBR5.VMI=Unlimited Uzi, Large Med packs.
 v60748.vmi=3rd stage almost completed 
-00000136.VMI=l'étage maudit (dernier chapitre)
-00000137.VMI=system data pour utiliser la sauvegarde de l'étage maudit
+00000136.VMI=l'Ã©tage maudit (dernier chapitre)
+00000137.VMI=system data pour utiliser la sauvegarde de l'Ã©tage maudit
 00001224.VMI=good ok
 00001257.VMI=begin to the old mill!!!good save!!! PeDePaToBRASIL

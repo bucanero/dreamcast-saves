@@ -21,4 +21,4 @@ permalink: ./vigilante8/
 | ![Vigilante 8: 2nd Offense](../icons/V8SECOND.000.GIF) | `V8SECOND.000` | [v50580.vmi](v50580.vmi) | [v50580.VMS](v50580.VMS) | all cars at max., old levels, all quests done  |
 | ![Vigilante 8: 2nd Offense](../icons/V8SECOND.000.GIF) | `V8SECOND.000` | [v22250.vmi](v22250.vmi) | [v22250.VMS](v22250.VMS) | Every quest beat, every car with good upgrades and all the levels from the original!  |
 | ![Vigilante 8: 2nd Offense](../icons/V8SECOND.000.GIF) | `V8SECOND.000` | [00000307.vmi](00000307.vmi) | [00000307.VMS](00000307.VMS) | Lots of cars upgraded , all coyotes quests beat!!  |
-| ![Vigilante 8: 2nd Offense](../icons/V8SECOND.001.GIF) | `V8SECOND.001` | [00001194.VMI](00001194.VMI) | [00001194.VMS](00001194.VMS) | npougeÌ˚ g‚‡ k‚Âcma |
+| ![Vigilante 8: 2nd Offense](../icons/V8SECOND.001.GIF) | `V8SECOND.001` | [00001194.VMI](00001194.VMI) | [00001194.VMS](00001194.VMS) | npouge–Ω—ã g–≤–∞ k–≤–µcma |

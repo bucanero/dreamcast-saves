@@ -22,6 +22,6 @@ permalink: ./segarally/
 | ![Sega Rally Championship 2](../icons/SGRALLY2I0VD.GIF) | `SGRALLY2I0VD` | [SGRALLY2.VMI](SGRALLY2.VMI) | [SGRALLY2.VMS](SGRALLY2.VMS) | All unlocked. (USA) |
 | ![Sega Rally Championship 2](../icons/SGRALLY2I0VD.GIF) | `SGRALLY2I0VD` | [00000254.VMI](00000254.VMI) | [00000254.VMS](00000254.VMS) | Toutes les voitures et tous les circuits |
 | ![Sega Rally Championship 2](../icons/SGRALLY2I000.GIF) | `SGRALLY2I000` | [00000367.VMI](00000367.VMI) | [00000367.VMS](00000367.VMS) | Sega rally 2 replay Peugeot 306/riviera time trial/diegolivo |
-| ![Sega Rally Championship 2](../icons/SGRALLY2I0VD.GIF) | `SGRALLY2I0VD` | [00000459.VMI](00000459.VMI) | [00000459.VMS](00000459.VMS) | Fini à fond. J'avais eu cette sauvegarde sur vmucenter.co.uk à l'époque, Je l'ai améliorée de mes records :-D |
+| ![Sega Rally Championship 2](../icons/SGRALLY2I0VD.GIF) | `SGRALLY2I0VD` | [00000459.VMI](00000459.VMI) | [00000459.VMS](00000459.VMS) | Fini Ã  fond. J'avais eu cette sauvegarde sur vmucenter.co.uk Ã  l'Ã©poque, Je l'ai amÃ©liorÃ©e de mes records :-D |
 | ![Sega Rally Championship 2](../icons/SG_RALLY2001.GIF) | `SG_RALLY2001` | [00000968.VMI](00000968.VMI) | [00000968.VMS](00000968.VMS) | Arcade Replay, this time got me into 400th on JapRankingSubmitted: 26/2/04 By: Andrew B |
 | ![Sega Rally Championship 2](../icons/SGRALLY2I0VD.GIF) | `SGRALLY2I0VD` | [00002075.VMI](00002075.VMI) | [00002075.VMS](00002075.VMS) | about 30% |

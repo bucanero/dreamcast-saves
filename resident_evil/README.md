@@ -44,7 +44,7 @@ permalink: ./resident_evil/
 | ![Resident Evil: Code Veronica](../icons/VERONICA.SYS.GIF) | `VERONICA.SYS` | [biocsys1.VMI](biocsys1.VMI) | [biocsys1.VMS](biocsys1.VMS) | System Save! All secrets open! |
 | ![Resident Evil: Code Veronica](../icons/VERONICA.004.GIF) | `VERONICA.004` | [bioc001.VMI](bioc001.VMI) | [bioc001.VMS](bioc001.VMS) | Last Save! |
 | ![Resident Evil: Code Veronica](../icons/RE_CV000.SYS.GIF) | `RE_CV000.SYS` | [v12022.vmi](v12022.vmi) | [v12022.VMS](v12022.VMS) | Save for start of game. You have special gun and infinite ammo.  |
-| ![Resident Evil: Code Veronica](../icons/RE_CV001.SYS.GIF) | `RE_CV001.SYS` | [00000245.VMI](00000245.VMI) | [00000245.VMS](00000245.VMS) | Au début du jeu avec tous les objets dans la malle ainsi que toutes les armes avec munitions infinies et des herbes qu'on peut utiliser à l'infini |
+| ![Resident Evil: Code Veronica](../icons/RE_CV001.SYS.GIF) | `RE_CV001.SYS` | [00000245.VMI](00000245.VMI) | [00000245.VMS](00000245.VMS) | Au dÃ©but du jeu avec tous les objets dans la malle ainsi que toutes les armes avec munitions infinies et des herbes qu'on peut utiliser Ã  l'infini |
 | ![Resident Evil: Code Veronica](../icons/RE_CV000.001.GIF) | `RE_CV000.001` | [00000457.VMI](00000457.VMI) | [00000457.VMS](00000457.VMS) | RE_CV/CLAIRE/N/DISC2 Starting |
 | ![Resident Evil: Code Veronica](../icons/RE_CV000.001.GIF) | `RE_CV000.001` | [00000487.VMI](00000487.VMI) | [00000487.VMS](00000487.VMS) | :-(aaaaa |
 | ![Resident Evil: Code Veronica](../icons/RE_CV000.SYS.GIF) | `RE_CV000.SYS` | [00000806.VMI](00000806.VMI) | [00000806.VMS](00000806.VMS) | Aucune description |

@@ -10,6 +10,6 @@ rally2jp.VMI=All cars
 SGRALLY2.VMI=All unlocked. (USA)
 00000254.VMI=Toutes les voitures et tous les circuits
 00000367.VMI=Sega rally 2 replay Peugeot 306/riviera time trial/diegolivo
-00000459.VMI=Fini à fond. J'avais eu cette sauvegarde sur vmucenter.co.uk à l'époque, Je l'ai améliorée de mes records :-D
+00000459.VMI=Fini Ã  fond. J'avais eu cette sauvegarde sur vmucenter.co.uk Ã  l'Ã©poque, Je l'ai amÃ©liorÃ©e de mes records :-D
 00000968.VMI=Arcade Replay, this time got me into 400th on JapRankingSubmitted: 26/2/04 By: Andrew B
 00002075.VMI=about 30%
