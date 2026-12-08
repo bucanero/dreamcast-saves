@@ -21,3 +21,5 @@ permalink: ./demolitionrace/
 | ![Demolition Racer: No Exit](../icons/DEMORACER_00.GIF) | `DEMORACER_00` | [v33584.vmi](v33584.vmi) | [v33584.VMS](v33584.VMS) | 50% done with gun game unlocked good for ray  |
 | ![Demolition Racer: No Exit](../icons/DEMORACER_00.GIF) | `DEMORACER_00` | [v97306.vmi](v97306.vmi) | [v97306.VMS](v97306.VMS) | 100% complete all cars and tracks and hidden modes #1 save.  |
 | ![Demolition Racer: No Exit](../icons/DEMORACER_00.GIF) | `DEMORACER_00` | [v91658.vmi](v91658.vmi) | [v91658.VMS](v91658.VMS) | Everything unlocked. Dr tennis uncompleted.  |
+| ![Demolition Racer: No Exit](../icons/DEMORACER_00.GIF) | `DEMORACER_00` | [00001643.VMI](00001643.VMI) | [00001643.VMS](00001643.VMS) | all! |
+| ![Demolition Racer: No Exit](../icons/DEMORACER_00.GIF) | `DEMORACER_00` | [00003001.VMI](00003001.VMI) | [00003001.VMS](00003001.VMS) | 100% [Dmitry] @}-}}--- |

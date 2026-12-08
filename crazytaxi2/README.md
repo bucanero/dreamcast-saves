@@ -31,3 +31,23 @@ permalink: ./crazytaxi2/
 | ![Crazy Taxi 2](../icons/C_TAXI02.SYS.GIF) | `C_TAXI02.SYS` | [v72153.vmi](v72153.vmi) | [v72153.VMS](v72153.VMS) | Crazy pyramid completed and 4 characters unlocked.  |
 | ![Crazy Taxi 2](../icons/C_TAXI02.SYS.GIF) | `C_TAXI02.SYS` | [v13458.vmi](v13458.vmi) | [v13458.VMS](v13458.VMS) | Crazy Pyramid completed. Bike, baby Stroller, both maps, and old cabbies open. Records beat on bottom row of Pyramid. Best license so far is only Son Around Apple, but that will change, soon.  |
 | ![Crazy Taxi 2](../icons/C_TAXI02.SYS.GIF) | `C_TAXI02.SYS` | [c_taxi2.VMI](c_taxi2.VMI) | [c_taxi2.VMS](c_taxi2.VMS) | Perfect save! Everything unlocked! |
+| ![Crazy Taxi 2](../icons/C_TAXI02.R00.GIF) | `C_TAXI02.R00` | [00003084.VMI](00003084.VMI) | [00003084.VMS](00003084.VMS) | No description |
+| ![Crazy Taxi 2](../icons/C_TAXI02.SYS.GIF) | `C_TAXI02.SYS` | [00003086.VMI](00003086.VMI) | [00003086.VMS](00003086.VMS) | No description |
+| ![Crazy Taxi 2](../icons/C_TAXI02.R00.GIF) | `C_TAXI02.R00` | [00000001.VMI](00000001.VMI) | [00000001.VMS](00000001.VMS) | crazy jump (replay) |
+| ![Crazy Taxi 2](../icons/C_TAXI02.SYS.GIF) | `C_TAXI02.SYS` | [00000010.VMI](00000010.VMI) | [00000010.VMS](00000010.VMS) | TOUT DEBLOQUE! |
+| ![Crazy Taxi 2](../icons/C_TAXI02.SYS.GIF) | `C_TAXI02.SYS` | [00000123.VMI](00000123.VMI) | [00000123.VMS](00000123.VMS) | fini les étages 4 et 5 de la crazy pyramid |
+| ![Crazy Taxi 2](../icons/C_TAXI02.R00.GIF) | `C_TAXI02.R00` | [00001567.VMI](00001567.VMI) | [00001567.VMS](00001567.VMS) | Replay Crazy Pyramid N°1 Yoann007 |
+| ![Crazy Taxi 2](../icons/C_TAXI02.R01.GIF) | `C_TAXI02.R01` | [00001568.VMI](00001568.VMI) | [00001568.VMS](00001568.VMS) | Replay Crazy Pyramid N°2 Yoann007 |
+| ![Crazy Taxi 2](../icons/C_TAXI02.SYS.GIF) | `C_TAXI02.SYS` | [00001621.VMI](00001621.VMI) | [00001621.VMS](00001621.VMS) | try beat the records half of piramid |
+| ![Crazy Taxi 2](../icons/C_TAXI02.SYS.GIF) | `C_TAXI02.SYS` | [00001682.VMI](00001682.VMI) | [00001682.VMS](00001682.VMS) | work's in all versions. All complete. By $w_DanielCast |
+| ![Crazy Taxi 2](../icons/C_TAXI02.SYS.GIF) | `C_TAXI02.SYS` | [00001798.VMI](00001798.VMI) | [00001798.VMS](00001798.VMS) | C_TAXI02.SYS |
+| ![Crazy Taxi 2](../icons/C_TAXI02.SYS.GIF) | `C_TAXI02.SYS` | [00002076.VMI](00002076.VMI) | [00002076.VMS](00002076.VMS) | almost done |
+| ![Crazy Taxi 2](../icons/C_TAXI02.SYS.GIF) | `C_TAXI02.SYS` | [00002077.VMI](00002077.VMI) | [00002077.VMS](00002077.VMS) | done |
+| ![Crazy Taxi 2](../icons/C_TAXI02.SYS.GIF) | `C_TAXI02.SYS` | [00002181.VMI](00002181.VMI) | [00002181.VMS](00002181.VMS) | all byraul |
+| ![Crazy Taxi 2](../icons/C_TAXI02.SYS.GIF) | `C_TAXI02.SYS` | [00002366.VMI](00002366.VMI) | [00002366.VMS](00002366.VMS) | somaken saves |
+| ![Crazy Taxi 2](../icons/C_TAXI02.SYS.GIF) | `C_TAXI02.SYS` | [00002490.VMI](00002490.VMI) | [00002490.VMS](00002490.VMS) | Completed game (all stuffs unlocked). By SiZiOUS (http://sbibuilder.dc-france.com/) |
+| ![Crazy Taxi 2](../icons/C_TAXI02.R00.GIF) | `C_TAXI02.R00` | [00002496.VMI](00002496.VMI) | [00002496.VMS](00002496.VMS) | ai em the best (DJ DEVIL) |
+| ![Crazy Taxi 2](../icons/C_TAXI02.C00.GIF) | `C_TAXI02.C00` | [00002794.VMI](00002794.VMI) | [00002794.VMS](00002794.VMS) | another day 1 |
+| ![Crazy Taxi 2](../icons/C_TAXI02.C01.GIF) | `C_TAXI02.C01` | [00002795.VMI](00002795.VMI) | [00002795.VMS](00002795.VMS) | another day 2 |
+| ![Crazy Taxi 2](../icons/C_TAXI02.SYS.GIF) | `C_TAXI02.SYS` | [00002963.VMI](00002963.VMI) | [00002963.VMS](00002963.VMS) | Crazy Taxi 2 |
+| ![Crazy Taxi 2](../icons/C_TAXI02.SYS.GIF) | `C_TAXI02.SYS` | [00002974.VMI](00002974.VMI) | [00002974.VMS](00002974.VMS) | Crazy Taxi 2 Save 2 (blue MC) |

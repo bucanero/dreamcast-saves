@@ -80,3 +80,44 @@ permalink: ./arcadia/
 | ![Skies of Arcadia](../icons/S.ARCADIAD01.GIF) | `S.ARCADIAD01` | [sa_d01.vmi](sa_d01.vmi) | [sa_d01.VMS](sa_d01.VMS) | Offical Download Save (USA version) Unlocks two weapons : The Tuna Cutlass and Swirlmirang. |
 | ![Skies of Arcadia](../icons/S.ARCADIAD02.GIF) | `S.ARCADIAD02` | [sa_d02.vmi](sa_d02.vmi) | [sa_d02.VMS](sa_d02.VMS) | Offical Download Save (USA version) Unlocks Hamachou Island (Island contains the last Cham) |
 | ![Skies of Arcadia](../icons/S.ARCADIAD03.GIF) | `S.ARCADIAD03` | [sa_d03.vmi](sa_d03.vmi) | [sa_d03.VMS](sa_d03.VMS) | Offical Download Save (USA version) Unlocks Giant Looper ship battle (Reward contains Captain's Stripe) |
+| ![Skies of Arcadia](../icons/ARCADIA_E004.GIF) | `ARCADIA_E004` | [00000090.VMI](00000090.VMI) | [00000090.VMS](00000090.VMS) | Aika et Fina au port de Nasrad. Vyse échoué sur l'ile déserte |
+| ![Skies of Arcadia](../icons/S.ARCADIA001.GIF) | `S.ARCADIA001` | [00000226.VMI](00000226.VMI) | [00000226.VMS](00000226.VMS) | Max Stats&at end of Game |
+| ![Skies of Arcadia](../icons/ARCADIA_E002.GIF) | `ARCADIA_E002` | [00000387.VMI](00000387.VMI) | [00000387.VMS](00000387.VMS) | On draggal island             by:BrazilBoy |
+| ![Skies of Arcadia](../icons/ARCADIA_E004.GIF) | `ARCADIA_E004` | [00000597.VMI](00000597.VMI) | [00000597.VMS](00000597.VMS) | disk2 start by: h0Zt[DL] |
+| ![Skies of Arcadia](../icons/ARCADIA_E004.GIF) | `ARCADIA_E004` | [00000671.VMI](00000671.VMI) | [00000671.VMS](00000671.VMS) | vot i vse, dalee moj disk zavisaet. |
+| ![Skies of Arcadia](../icons/ARCADIA_E004.GIF) | `ARCADIA_E004` | [00000941.VMI](00000941.VMI) | [00000941.VMS](00000941.VMS) | The end of the game (russian version) |
+| ![Skies of Arcadia](../icons/ARCADIA_E001.GIF) | `ARCADIA_E001` | [00001020.VMI](00001020.VMI) | [00001020.VMS](00001020.VMS) | Inferno game |
+| ![Skies of Arcadia](../icons/S.ARCADIA001.GIF) | `S.ARCADIA001` | [00001119.VMI](00001119.VMI) | [00001119.VMS](00001119.VMS) | Saved At Last Battle At End Of Game |
+| ![Skies of Arcadia](../icons/ARCADIA_E001.GIF) | `ARCADIA_E001` | [00001201.VMI](00001201.VMI) | [00001201.VMS](00001201.VMS) | vitaly/sonic:hotja proshol igru vsju,ne sohranjaet konets!!! nanerno s diskom problemy... |
+| ![Skies of Arcadia](../icons/ARCADIA_E001.GIF) | `ARCADIA_E001` | [00001259.VMI](00001259.VMI) | [00001259.VMS](00001259.VMS) | LUDI POMOGITE!!!!!!!!U MENJA DISK ZAVISAET ETO VHOD V UTROBU TARTASA |
+| ![Skies of Arcadia](../icons/ARCADIA_E001.GIF) | `ARCADIA_E001` | [00001371.VMI](00001371.VMI) | [00001371.VMS](00001371.VMS) | 2cd_posle Utr.Tartosa_dlja_teh _u_kogo vislo_pered_nej_ENJOY!!! SEreGA jrpgmaniak@yandex.ru |
+| ![Skies of Arcadia](../icons/ARCADIA_E001.GIF) | `ARCADIA_E001` | [00001442.VMI](00001442.VMI) | [00001442.VMS](00001442.VMS) | na4alo igri na korable |
+| ![Skies of Arcadia](../icons/ARCADIA_E001.GIF) | `ARCADIA_E001` | [00001475.VMI](00001475.VMI) | [00001475.VMS](00001475.VMS) | START GAME WITH MAX GOLD AND POINTS |
+| ![Skies of Arcadia](../icons/ARCADIA_E001.GIF) | `ARCADIA_E001` | [00001476.VMI](00001476.VMI) | [00001476.VMS](00001476.VMS) | START DISC 2 WITH  MAX GOLD AND POINTS |
+| ![Skies of Arcadia](../icons/ARCADIA_E001.GIF) | `ARCADIA_E001` | [00001725.VMI](00001725.VMI) | [00001725.VMS](00001725.VMS) | JUST FIGHT THE FINAL BOSS |
+| ![Skies of Arcadia](../icons/S.ARCADIA006.GIF) | `S.ARCADIA006` | [00001733.VMI](00001733.VMI) | [00001733.VMS](00001733.VMS) | Last area |
+| ![Skies of Arcadia](../icons/S.ARCADIA001.GIF) | `S.ARCADIA001` | [00001734.VMI](00001734.VMI) | [00001734.VMS](00001734.VMS) | Just before first boss |
+| ![Skies of Arcadia](../icons/S.ARCADIA002.GIF) | `S.ARCADIA002` | [00001735.VMI](00001735.VMI) | [00001735.VMS](00001735.VMS) | Maramba port |
+| ![Skies of Arcadia](../icons/S.ARCADIA003.GIF) | `S.ARCADIA003` | [00001736.VMI](00001736.VMI) | [00001736.VMS](00001736.VMS) | Deserted Island |
+| ![Skies of Arcadia](../icons/S.ARCADIA004.GIF) | `S.ARCADIA004` | [00001737.VMI](00001737.VMI) | [00001737.VMS](00001737.VMS) | The World is Round |
+| ![Skies of Arcadia](../icons/S.ARCADIA005.GIF) | `S.ARCADIA005` | [00001738.VMI](00001738.VMI) | [00001738.VMS](00001738.VMS) | Just before Great Silver Shrine |
+| ![Skies of Arcadia](../icons/ARCADIA_E001.GIF) | `ARCADIA_E001` | [00001820.VMI](00001820.VMI) | [00001820.VMS](00001820.VMS) | tripulacao completa dark_mavq3@yahoo.com.br |
+| ![Skies of Arcadia](../icons/ARCADIA_E001.GIF) | `ARCADIA_E001` | [00002095.VMI](00002095.VMI) | [00002095.VMS](00002095.VMS) | Dovol'no horoshij sejv.Okolo Soltisa |
+| ![Skies of Arcadia](../icons/ARCADIA_E001.GIF) | `ARCADIA_E001` | [00002132.VMI](00002132.VMI) | [00002132.VMS](00002132.VMS) | Final do GD 1- Vyse/Aika lv 42-  Fina lv 40... Inicie com GD2 EU. Start with GD2 EU. By. VoN. |
+| ![Skies of Arcadia](../icons/ARCADIA_E001.GIF) | `ARCADIA_E001` | [00002133.VMI](00002133.VMI) | [00002133.VMS](00002133.VMS) | Final do GD2. Vyse lv48... Enfrente Ramires, mas resolva a ultima dungeon do game. Fight Ramires, but solve the last dungeon of the game first.By. VoN. BR-Sao Paulo. |
+| ![Skies of Arcadia](../icons/ARCADIA_E003.GIF) | `ARCADIA_E003` | [00002170.VMI](00002170.VMI) | [00002170.VMS](00002170.VMS) | save before grand battle against the Armada,after findingBlue moon crustal by alexDC (Privet vsem!!!) |
+| ![Skies of Arcadia](../icons/ARCADIA_E002.GIF) | `ARCADIA_E002` | [00002185.VMI](00002185.VMI) | [00002185.VMS](00002185.VMS) | test... 1st save point |
+| ![Skies of Arcadia](../icons/ARCADIA_E001.GIF) | `ARCADIA_E001` | [00002294.VMI](00002294.VMI) | [00002294.VMS](00002294.VMS) | =>kolibry<= 27 hours of game |
+| ![Skies of Arcadia](../icons/ARCADIA_E003.GIF) | `ARCADIA_E003` | [00002300.VMI](00002300.VMI) | [00002300.VMS](00002300.VMS) | Above the Vortex |
+| ![Skies of Arcadia](../icons/ARCADIA_E001.GIF) | `ARCADIA_E001` | [00002306.VMI](00002306.VMI) | [00002306.VMS](00002306.VMS) | Croissant Island's base |
+| ![Skies of Arcadia](../icons/ARCADIA_E002.GIF) | `ARCADIA_E002` | [00002307.VMI](00002307.VMI) | [00002307.VMS](00002307.VMS) | Soltis |
+| ![Skies of Arcadia](../icons/ARCADIA_E004.GIF) | `ARCADIA_E004` | [00002308.VMI](00002308.VMI) | [00002308.VMS](00002308.VMS) | Engine ship of Galcian |
+| ![Skies of Arcadia](../icons/ARCADIA_E001.GIF) | `ARCADIA_E001` | [00002320.VMI](00002320.VMI) | [00002320.VMS](00002320.VMS) | rebeka end |
+| ![Skies of Arcadia](../icons/S.ARCADIA001.GIF) | `S.ARCADIA001` | [00002396.VMI](00002396.VMI) | [00002396.VMS](00002396.VMS) | a little test upload o-o |
+| ![Skies of Arcadia](../icons/ARCADIA_E001.GIF) | `ARCADIA_E001` | [00002423.VMI](00002423.VMI) | [00002423.VMS](00002423.VMS) | First save point with De Loco Armor, Tuna Cutlass, Swirlmerang and Final Cupil in inventory (not equipped). Premier point de sauvegarde avec l'armure De Loco, le Sabre Thon, le Tourbirang et Ultime Cupil dans l'inventaire (pas équipés). |
+| ![Skies of Arcadia](../icons/S.ARCADIA001.GIF) | `S.ARCADIA001` | [00002756.VMI](00002756.VMI) | [00002756.VMS](00002756.VMS) | No description |
+| ![Skies of Arcadia](../icons/ARCADIA_E001.GIF) | `ARCADIA_E001` | [00002768.VMI](00002768.VMI) | [00002768.VMS](00002768.VMS) | apres temple de lune |
+| ![Skies of Arcadia](../icons/ARCADIA_E001.GIF) | `ARCADIA_E001` | [00002916.VMI](00002916.VMI) | [00002916.VMS](00002916.VMS) | Ultima Batalha Last Batle Por Sn<L!NK>BR |
+| ![Skies of Arcadia](../icons/ARCADIA_E001.GIF) | `ARCADIA_E001` | [00002959.VMI](00002959.VMI) | [00002959.VMS](00002959.VMS) | Skies of Arcadia file |
+| ![Skies of Arcadia](../icons/ARCADIA_E002.GIF) | `ARCADIA_E002` | [00002962.VMI](00002962.VMI) | [00002962.VMS](00002962.VMS) | Skies of Arcadia Save 2 |
+| ![Skies of Arcadia](../icons/ARCADIA_E001.GIF) | `ARCADIA_E001` | [00003133.VMI](00003133.VMI) | [00003133.VMS](00003133.VMS) | Last batle by Sn<L!NK>BR |

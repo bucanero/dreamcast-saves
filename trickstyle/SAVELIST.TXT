@@ -3,3 +3,5 @@ v75229.vmi=All levelz open
 v87808.vmi=Perfect save, everything is open and unlocked. 
 v38795.vmi=PLAY AS SEPHEROTH 
 00000168.vmi=Game completed, All boards and tricks and all tracks unlocked. 
+00000259.VMI=Toutes les planches et tous les cheats
+00001384.VMI=Pochti vse proydeno! Inferno

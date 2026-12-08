@@ -29,3 +29,18 @@ permalink: ./d2/
 | ![D2](../icons/D2_______001.GIF) | `D2_______001` | [D2EXPMAX.VMI](D2EXPMAX.VMI) | [D2EXPMAX.VMS](D2EXPMAX.VMS) | EXP Max at the beginning! |
 | ![D2](../icons/D2_______002.GIF) | `D2_______002` | [d2jp0001.VMI](d2jp0001.VMI) | [d2jp0001.VMS](d2jp0001.VMS) | Good save for D2! (Jap) |
 | ![D2](../icons/D2_______001.GIF) | `D2_______001` | [D2END1.VMI](D2END1.VMI) | [D2END1.VMS](D2END1.VMS) | End of disc 1. |
+| ![D2](../icons/D2SYSTEM____.GIF) | `D2SYSTEM____` | [00000370.VMI](00000370.VMI) | [00000370.VMS](00000370.VMS) | Infinite money |
+| ![D2](../icons/D2_______001.GIF) | `D2_______001` | [00001057.VMI](00001057.VMI) | [00001057.VMS](00001057.VMS) | Save At Cinema Before Nude Boss  * Female Boss Is COMPLETELY TOPLESS!  Walk in and go to the door on your left! |
+| ![D2](../icons/D2_______002.GIF) | `D2_______002` | [00001138.VMI](00001138.VMI) | [00001138.VMS](00001138.VMS) | just before the final battle (JAP) |
+| ![D2](../icons/D2_______001.GIF) | `D2_______001` | [00001139.VMI](00001139.VMI) | [00001139.VMS](00001139.VMS) | end of disc 3: leave the house and a longer movie sequence will start (JAP) |
+| ![D2](../icons/D2_______003.GIF) | `D2_______003` | [00001140.VMI](00001140.VMI) | [00001140.VMS](00001140.VMS) | Disc 1: enter the plane... (JAP) |
+| ![D2](../icons/D2SYSTEM____.GIF) | `D2SYSTEM____` | [00001496.VMI](00001496.VMI) | [00001496.VMS](00001496.VMS) | system save |
+| ![D2](../icons/D2_______001.GIF) | `D2_______001` | [00001497.VMI](00001497.VMI) | [00001497.VMS](00001497.VMS) | d2 game save |
+| ![D2](../icons/D2_______001.GIF) | `D2_______001` | [00002173.VMI](00002173.VMI) | [00002173.VMS](00002173.VMS) | START GAME WITH   99 FIRST-AID SPRAY |
+| ![D2](../icons/D2_PHOTO_005.GIF) | `D2_PHOTO_005` | [00002802.VMI](00002802.VMI) | [00002802.VMS](00002802.VMS) | Game photo no.1 from D2. [Rolly - www.sega.prv.pl] |
+| ![D2](../icons/D2_PHOTO_003.GIF) | `D2_PHOTO_003` | [00002803.VMI](00002803.VMI) | [00002803.VMS](00002803.VMS) | Game photo no.2 from D2. [Rolly - www.sega.prv.pl] |
+| ![D2](../icons/D2_PHOTO_004.GIF) | `D2_PHOTO_004` | [00002804.VMI](00002804.VMI) | [00002804.VMS](00002804.VMS) | Game photo no.3 from D2. [Rolly - www.sega.prv.pl] |
+| ![D2](../icons/D2_PHOTO_006.GIF) | `D2_PHOTO_006` | [00002805.VMI](00002805.VMI) | [00002805.VMS](00002805.VMS) | Game photo no.4 from D2. [Rolly - www.sega.prv.pl] |
+| ![D2](../icons/D2_PHOTO_002.GIF) | `D2_PHOTO_002` | [00002864.VMI](00002864.VMI) | [00002864.VMS](00002864.VMS) | Jannie |
+| ![D2](../icons/D2_PHOTO_004.GIF) | `D2_PHOTO_004` | [00002865.VMI](00002865.VMI) | [00002865.VMS](00002865.VMS) | the truck |
+| ![D2](../icons/D2_PHOTO_002.GIF) | `D2_PHOTO_002` | [00002866.VMI](00002866.VMI) | [00002866.VMS](00002866.VMS) | One more photo from D2 (last location in game). [Rolly - www.sega.prv.pl] |

@@ -58,3 +58,32 @@ permalink: ./grandia2/
 | ![Grandia 2](../icons/GRANDIA2_000.GIF) | `GRANDIA2_000` | [gran2jp2.VMI](gran2jp2.VMI) | [gran2jp2.VMS](gran2jp2.VMS) | Money Max and Exp Max! (Jap) |
 | ![Grandia 2](../icons/GRANDIA2_000.GIF) | `GRANDIA2_000` | [gran2jp1.VMI](gran2jp1.VMI) | [gran2jp1.VMS](gran2jp1.VMS) | Last Save at Boss! |
 | ![Grandia 2](../icons/GRANDIA2_000.GIF) | `GRANDIA2_000` | [gran2jp3.VMI](gran2jp3.VMI) | [gran2jp3.VMS](gran2jp3.VMS) | Debug mode open! |
+| ![Grandia 2](../icons/GRANDIA2_000.GIF) | `GRANDIA2_000` | [00000000.VMI](00000000.VMI) | [00000000.VMS](00000000.VMS) | save de grandia 2 (fin) |
+| ![Grandia 2](../icons/GRANDIA2_001.GIF) | `GRANDIA2_001` | [00000931.VMI](00000931.VMI) | [00000931.VMS](00000931.VMS) | beggining of game with all books magic and credits all chatercters at lvl 100. |
+| ![Grandia 2](../icons/GRANDIA2_000.GIF) | `GRANDIA2_000` | [00001315.VMI](00001315.VMI) | [00001315.VMS](00001315.VMS) | START GAME WITH MAXIMUM POINTS. |
+| ![Grandia 2](../icons/GRANDIA2_001.GIF) | `GRANDIA2_001` | [00001387.VMI](00001387.VMI) | [00001387.VMS](00001387.VMS) | Neplohoj sejv, nachinajte igrat i v igre budut novye predmety. http://dreamnet.ru |
+| ![Grandia 2](../icons/GRANDIA2_000.GIF) | `GRANDIA2_000` | [00002168.VMI](00002168.VMI) | [00002168.VMS](00002168.VMS) | RUSSIA.ver.kydos after 1 stop save! |
+| ![Grandia 2](../icons/GRANDIA2_002.GIF) | `GRANDIA2_002` | [00002169.VMI](00002169.VMI) | [00002169.VMS](00002169.VMS) | RUSSIA.ver.kydos. after 2 stop. |
+| ![Grandia 2](../icons/GRANDIA2_000.GIF) | `GRANDIA2_000` | [00002235.VMI](00002235.VMI) | [00002235.VMS](00002235.VMS) | DEBUG menu open|Mishleni |
+| ![Grandia 2](../icons/GRANDIA2_000.GIF) | `GRANDIA2_000` | [00002295.VMI](00002295.VMI) | [00002295.VMS](00002295.VMS) | =>kolibry<= 14 hours of game |
+| ![Grandia 2](../icons/GRANDIA2_000.GIF) | `GRANDIA2_000` | [00002299.VMI](00002299.VMI) | [00002299.VMS](00002299.VMS) | nanan inn |
+| ![Grandia 2](../icons/GRANDIA2_008.GIF) | `GRANDIA2_008` | [00002302.VMI](00002302.VMI) | [00002302.VMS](00002302.VMS) | bithplace of the gods |
+| ![Grandia 2](../icons/GRANDIA2_001.GIF) | `GRANDIA2_001` | [00002303.VMI](00002303.VMI) | [00002303.VMS](00002303.VMS) | liligue cave 3 |
+| ![Grandia 2](../icons/GRANDIA2_009.GIF) | `GRANDIA2_009` | [00002304.VMI](00002304.VMI) | [00002304.VMS](00002304.VMS) | new Valmar 3 |
+| ![Grandia 2](../icons/GRANDIA2_007.GIF) | `GRANDIA2_007` | [00002305.VMI](00002305.VMI) | [00002305.VMS](00002305.VMS) | new Valmar, room of chaos |
+| ![Grandia 2](../icons/GRANDIA2_002.GIF) | `GRANDIA2_002` | [00002309.VMI](00002309.VMI) | [00002309.VMS](00002309.VMS) | St Heim inn |
+| ![Grandia 2](../icons/GRANDIA2_003.GIF) | `GRANDIA2_003` | [00002310.VMI](00002310.VMI) | [00002310.VMS](00002310.VMS) | new Valmar room of chaos |
+| ![Grandia 2](../icons/GRANDIA2_006.GIF) | `GRANDIA2_006` | [00002311.VMI](00002311.VMI) | [00002311.VMS](00002311.VMS) | Cyrum inn |
+| ![Grandia 2](../icons/GRANDIA2_000.GIF) | `GRANDIA2_000` | [00002432.VMI](00002432.VMI) | [00002432.VMS](00002432.VMS) | Ultimo ponto em q pude salvar, antes da batalha fina. Por Sn<L!NK> |
+| ![Grandia 2](../icons/GRANDIA2_000.GIF) | `GRANDIA2_000` | [00002546.VMI](00002546.VMI) | [00002546.VMS](00002546.VMS) | Carbo Inn...EEM |
+| ![Grandia 2](../icons/GRANDIA2_001.GIF) | `GRANDIA2_001` | [00002547.VMI](00002547.VMI) | [00002547.VMS](00002547.VMS) | Agear Inn...EEM |
+| ![Grandia 2](../icons/GRANDIA2_002.GIF) | `GRANDIA2_002` | [00002548.VMI](00002548.VMI) | [00002548.VMS](00002548.VMS) | Lilgue Inn...EEM |
+| ![Grandia 2](../icons/GRANDIA2_003.GIF) | `GRANDIA2_003` | [00002549.VMI](00002549.VMI) | [00002549.VMS](00002549.VMS) | Mirumu Inn...EEM |
+| ![Grandia 2](../icons/GRANDIA2_004.GIF) | `GRANDIA2_004` | [00002550.VMI](00002550.VMI) | [00002550.VMS](00002550.VMS) | St. Heim Inn...EEM |
+| ![Grandia 2](../icons/GRANDIA2_005.GIF) | `GRANDIA2_005` | [00002551.VMI](00002551.VMI) | [00002551.VMS](00002551.VMS) | Cyrum Inn...EEM |
+| ![Grandia 2](../icons/GRANDIA2_006.GIF) | `GRANDIA2_006` | [00002552.VMI](00002552.VMI) | [00002552.VMS](00002552.VMS) | Ceceile Reef...EEM |
+| ![Grandia 2](../icons/GRANDIA2_007.GIF) | `GRANDIA2_007` | [00002553.VMI](00002553.VMI) | [00002553.VMS](00002553.VMS) | Garlan Inn...EEM |
+| ![Grandia 2](../icons/GRANDIA2_008.GIF) | `GRANDIA2_008` | [00002554.VMI](00002554.VMI) | [00002554.VMS](00002554.VMS) | Nanan Inn...EEM |
+| ![Grandia 2](../icons/GRANDIA2_009.GIF) | `GRANDIA2_009` | [00002555.VMI](00002555.VMI) | [00002555.VMS](00002555.VMS) | Demon's Law...EEM |
+| ![Grandia 2](../icons/GRANDIA2_002.GIF) | `GRANDIA2_002` | [00002596.VMI](00002596.VMI) | [00002596.VMS](00002596.VMS) | Disco1 na catedral otimo save!!! by;Monge |
+| ![Grandia 2](../icons/GRANDIA2_000.GIF) | `GRANDIA2_000` | [00003035.VMI](00003035.VMI) | [00003035.VMS](00003035.VMS) | DFL - Last Save Game |

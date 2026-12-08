@@ -1,2 +1,8 @@
 sw1_sys.VMI=Perfect Save! Everything Unlocked!
 sw1_007.VMI=Last Save!
+00000980.VMI=Game completed with all characters; all minigames, movies and attacks are unlocked.
+00001285.VMI=Iris ending Otaking <mog_san@tin.it>
+00001286.VMI=Kanna ending Otaking <mog_san@tin.it>
+00001287.VMI=Kouran ending Otaking <mog_san@tin.it>
+00001288.VMI=Maria ending Otaking <mog_san@tin.it>
+00001290.VMI=Sumire ending Otaking <mog_san@tin.it>

@@ -26,3 +26,7 @@ permalink: ./streetfight3rd/
 | ![Street Fighter 3rd Strike](../icons/STF3_3RD.SYS.GIF) | `STF3_3RD.SYS` | [v37955.vmi](v37955.vmi) | [v37955.VMS](v37955.VMS) | ALL SECRETS OPEN & CHARACTERS. THIS FILE ONLY FOR U.S.A.  |
 | ![Street Fighter 3rd Strike](../icons/STF3_3RD.SYS.GIF) | `STF3_3RD.SYS` | [v30505.vmi](v30505.vmi) | [v30505.VMS](v30505.VMS) | ALL SECRETS & BEST SCORE. Extra option(L or R for next page), Secrets Fighters: GILL(Jun + Up), AKUMA EX(Start & L). New Color (Hold Start and Any Botton in your Fighters Favorite). More Animation in SF3 (Level 8 & Damage 4).  |
 | ![Street Fighter 3rd Strike](../icons/STF3_3RD.SYS.GIF) | `STF3_3RD.SYS` | [sf33rd.VMI](sf33rd.VMI) | [sf33rd.VMS](sf33rd.VMS) | Cool save for SF3 3rd Strike! |
+| ![Street Fighter 3rd Strike](../icons/STF3_3RD.SYS.GIF) | `STF3_3RD.SYS` | [00000679.VMI](00000679.VMI) | [00000679.VMS](00000679.VMS) | GILL unlocked. |
+| ![Street Fighter 3rd Strike](../icons/STF3_3RD.SYS.GIF) | `STF3_3RD.SYS` | [00002005.VMI](00002005.VMI) | [00002005.VMS](00002005.VMS) | No description |
+| ![Street Fighter 3rd Strike](../icons/STF3_3RD.SYS.GIF) | `STF3_3RD.SYS` | [00002165.VMI](00002165.VMI) | [00002165.VMS](00002165.VMS) | All unlocked : GILL (boss), extra option and color wear. By ALGERIAN. |
+| ![Street Fighter 3rd Strike](../icons/STF3_3RD.SYS.GIF) | `STF3_3RD.SYS` | [00002630.VMI](00002630.VMI) | [00002630.VMS](00002630.VMS) | Otana Save SF3 System |

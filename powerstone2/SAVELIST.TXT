@@ -15,3 +15,4 @@ v67990.vmi=Every single thing unlocked all three extra boards all characters all
 v59109.vmi=Everything unlocked except for one item. 
 v56529.vmi=All characters, all stages, and alot of items 
 PSTONE2.VMI=Perfect Save! All secret open!
+00000691.VMI=All itens.

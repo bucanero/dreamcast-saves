@@ -9,3 +9,7 @@ v43802.vmi=COMPLETE PRIZEBOX.
 v78570.vmi=OPENING ALL PRIZE BOX 
 00000933.vmi=Everything unlocked. Missing a couple pictures, just play the bosses in battle mode to get em'. Japanese subtitles unlocked. All these things unlocked by hacking(don't ask how!) 
 berserk.VMI=Perfect Save! Everything Unlocked!
+00000002.VMI=aucune description
+00002012.VMI=Aaaaaaeeeeeeee Ta na final ass:SubZero Aaaaaaeeeeeeee
+00002818.VMI=Game finished 6 times. All secret modes unlocked. 90% CG. [Rolly - www.sega.prv.pl]
+00003166.VMI=Bastante coisa aberta. Por Sn<L!NK>BR

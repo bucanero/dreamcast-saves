@@ -1,0 +1,3 @@
+00001242.VMI=selecao brasileira modificada (time base do pentacampeonato) By Pierobon.
+00001273.VMI=FC Lokomotiv (Mos)
+00001435.VMI=Russia: sbornaja 2004                              by: Rudolf

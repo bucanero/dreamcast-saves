@@ -16,3 +16,4 @@ permalink: ./toystory/
 | ![Toy Story 2](../icons/TOYS2DAT.001.GIF) | `TOYS2DAT.001` | [v38204.vmi](v38204.vmi) | [v38204.VMS](v38204.VMS) | 100% Complete - todo completo en este juego de mierda.  |
 | ![Toy Story 2](../icons/TOYS2DAT.001.GIF) | `TOYS2DAT.001` | [v82334.vmi](v82334.vmi) | [v82334.VMS](v82334.VMS) | 31 token pizza , last level brazil - riopreto  |
 | ![Toy Story 2](../icons/TOYS2DAT.020.GIF) | `TOYS2DAT.020` | [v82035.vmi](v82035.vmi) | [v82035.VMS](v82035.VMS) | 23 tokens level 11  |
+| ![Toy Story 2](../icons/TOYS2DAT.001.GIF) | `TOYS2DAT.001` | [00001993.VMI](00001993.VMI) | [00001993.VMS](00001993.VMS) | Game com 45 Tokensby AndyLee-X |

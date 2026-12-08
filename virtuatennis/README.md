@@ -27,3 +27,8 @@ permalink: ./virtuatennis/
 | ![Virtua Tennis](../icons/POWER_SMASH..GIF) | `POWER_SMASH.` | [psmash1.VMI](psmash1.VMI) | [psmash1.VMS](psmash1.VMS) | Perfect Save |
 | ![Virtua Tennis](../icons/VIRTUATENNIS.GIF) | `VIRTUATENNIS` | [v38485.vmi](v38485.vmi) | [v38485.VMS](v38485.VMS) | Everything available.  |
 | ![Virtua Tennis](../icons/POWER_SMASH..GIF) | `POWER_SMASH.` | [v1927.vmi](v1927.vmi) | [v1927.VMS](v1927.VMS) | circuito mundial, completo.  |
+| ![Virtua Tennis](../icons/VIRTUATENNIS.GIF) | `VIRTUATENNIS` | [00000036.VMI](00000036.VMI) | [00000036.VMS](00000036.VMS) | tout disponible persos et stages |
+| ![Virtua Tennis](../icons/VIRTUATENNIS.GIF) | `VIRTUATENNIS` | [00000261.VMI](00000261.VMI) | [00000261.VMS](00000261.VMS) | Numéro 1 dans le classement mondial. Tous les stages. Tous les joueurs y compris Master et King |
+| ![Virtua Tennis](../icons/VIRTUATENNIS.GIF) | `VIRTUATENNIS` | [00000831.VMI](00000831.VMI) | [00000831.VMS](00000831.VMS) | VVV |
+| ![Virtua Tennis](../icons/VIRTUATENNIS.GIF) | `VIRTUATENNIS` | [00001660.VMI](00001660.VMI) | [00001660.VMS](00001660.VMS) | sauvegarde complet ;) |
+| ![Virtua Tennis](../icons/VIRTUATENNIS.GIF) | `VIRTUATENNIS` | [00001692.VMI](00001692.VMI) | [00001692.VMS](00001692.VMS) | essa porra ralei muito pra bota todos os bonecos. ta ai |

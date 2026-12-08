@@ -7,3 +7,5 @@ v11693.vmi=3 levels partily done
 v47052.vmi=Have all weapons 
 v5903.vmi=Have all tokens 
 v28135.vmi=Infinite Health 
+00001073.VMI=Game Complete With Most Secrets Open
+00002289.VMI=all cheats unlocked/2005 tokens

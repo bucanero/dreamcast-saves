@@ -27,3 +27,5 @@ permalink: ./spiderman/
 | ![Spiderman](../icons/SPIDRMAN.DAT.GIF) | `SPIDRMAN.DAT` | [v84527.vmi](v84527.vmi) | [v84527.VMS](v84527.VMS) | This is a fully completed gamesave for Spiderman. It took me12 1/2 hours to beat it see if you can do better than me. After loading my Spiderman file goto the stage that says "get to the bank" you'll see it when you have the game in and goto load s |
 | ![Spiderman](../icons/SPIDRMAN.DAT.GIF) | `SPIDRMAN.DAT` | [v78232.vmi](v78232.vmi) | [v78232.VMS](v78232.VMS) | Beat on Easy, 3 costumes unlocked. Including the symbiont costume.  |
 | ![Spiderman](../icons/SPIDRMAN.DAT.GIF) | `SPIDRMAN.DAT` | [SPIDER01.VMI](SPIDER01.VMI) | [SPIDER01.VMS](SPIDER01.VMS) | Perfect Save! All Secret Open! |
+| ![Spiderman](../icons/SPIDRMAN.DAT.GIF) | `SPIDRMAN.DAT` | [00000309.VMI](00000309.VMI) | [00000309.VMS](00000309.VMS) | jeu fini! |
+| ![Spiderman](../icons/SPIDRMAN.DAT.GIF) | `SPIDRMAN.DAT` | [00001126.VMI](00001126.VMI) | [00001126.VMS](00001126.VMS) | All Unlocked |

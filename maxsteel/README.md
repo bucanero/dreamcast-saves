@@ -18,3 +18,5 @@ permalink: ./maxsteel/
 | ![Max Steel](../icons/MAXSTEEL.002.GIF) | `MAXSTEEL.002` | [v34812.vmi](v34812.vmi) | [v34812.VMS](v34812.VMS) | Check out my favourite part of the game!  |
 | ![Max Steel](../icons/MAXSTEEL.001.GIF) | `MAXSTEEL.001` | [v18431.vmi](v18431.vmi) | [v18431.VMS](v18431.VMS) | level protox B  |
 | ![Max Steel](../icons/MAXSTEEL.002.GIF) | `MAXSTEEL.002` | [v33878.vmi](v33878.vmi) | [v33878.VMS](v33878.VMS) | preparate para pelear con tu ultimo enemigo  |
+| ![Max Steel](../icons/MAXSTEEL.001.GIF) | `MAXSTEEL.001` | [00001800.VMI](00001800.VMI) | [00001800.VMS](00001800.VMS) | Nc<CURRADOR! esse save e o ultimo estagio do game.Ass.Andinho e Raquel |
+| ![Max Steel](../icons/MAXSTEEL.OPT.GIF) | `MAXSTEEL.OPT` | [00001801.VMI](00001801.VMI) | [00001801.VMS](00001801.VMS) | Nc<CURRADOR! save opcoes. Ass:Ander e Kel |

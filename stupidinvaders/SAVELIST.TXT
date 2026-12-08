@@ -1,3 +1,17 @@
 v78852.vmi=HERE ARE SEVERAL SAVE POINTS FOR DISKS 1&2 >HOPEFULLY THEY HELP SOME OF U GUYS OUT!!  
 v1814.vmi=Game in the rocket (final) 
 v66999.vmi=I only got this game today and Im stuck on the Spaceship room. I keep getting zapped by Bolok, if you can get passed him email me plz. But anywho heres your save game file =) 
+00001345.VMI=nachalo doma
+00001346.VMI=nachalo  {eugen}
+00001347.VMI=kuhnja  {eugen}
+00001348.VMI=komnata korablja
+00001349.VMI=tv (nado vzjat udlinnitel ot tv)
+00001350.VMI=podlodka (nado rybku dat povaru)
+00002538.VMI=Spaceship Room...EEM
+00002539.VMI=Secret lab...EEM
+00002540.VMI=Air Duct...EEM
+00002541.VMI=The Cave...EEM
+00002542.VMI=Near Exit...EEM
+00002543.VMI=Maze...EEM
+00002544.VMI=The Rocket...EEM
+00002545.VMI=Completed System File...EEM

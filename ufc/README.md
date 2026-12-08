@@ -29,3 +29,5 @@ permalink: ./ufc/
 | ![Ultimate Fighting Championship](../icons/ULTIMATE.SYS.GIF) | `ULTIMATE.SYS` | [v91240.vmi](v91240.vmi) | [v91240.VMS](v91240.VMS) | All fighters with silver belts and unlocked Card Girl fighter  |
 | ![Ultimate Fighting Championship](../icons/ULTIMATE.EDT.GIF) | `ULTIMATE.EDT` | [v53483.vmi](v53483.vmi) | [v53483.VMS](v53483.VMS) | Unlocked Card Girl, Bruce Buffer and john Mcarthy. Everybody has silver belt. A few created fighters maxed out  |
 | ![Ultimate Fighting Championship](../icons/ULTIMATE.SYS.GIF) | `ULTIMATE.SYS` | [v22247.vmi](v22247.vmi) | [v22247.VMS](v22247.VMS) | 4 people with the silver belts and a couple of the fightig styles open.  |
+| ![Ultimate Fighting Championship](../icons/ULTIMATE.SYS.GIF) | `ULTIMATE.SYS` | [00000685.VMI](00000685.VMI) | [00000685.VMS](00000685.VMS) | All belts. |
+| ![Ultimate Fighting Championship](../icons/ULTIMATE.EDT.GIF) | `ULTIMATE.EDT` | [00000686.VMI](00000686.VMI) | [00000686.VMS](00000686.VMS) | Edit characters. |

@@ -1,1 +1,4 @@
 PARENA.VMI=Propeller Arena, all unlocked.
+00001237.VMI=1 new pilot and arena
+00002472.VMI=Complete save.All hidden pilots and locations available. by.rafraf 2006
+00003040.VMI=DFL - All characters and stages Unlocked

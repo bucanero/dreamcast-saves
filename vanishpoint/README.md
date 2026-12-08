@@ -37,3 +37,11 @@ permalink: ./vanishpoint/
 | ![Vanishing Point](../icons/VNISHNPT.SYS.GIF) | `VNISHNPT.SYS` | [v97007.vmi](v97007.vmi) | [v97007.VMS](v97007.VMS) | First six stunt modes open.  Audi TT, BMW 351 and two secret cars are available.  |
 | ![Vanishing Point](../icons/VNISHNPT.SYS.GIF) | `VNISHNPT.SYS` | [v44910.vmi](v44910.vmi) | [v44910.VMS](v44910.VMS) | All stunt tracks finished. All tracks unlocked and a few cars.  |
 | ![Vanishing Point](../icons/VNISHNPT.SYS.GIF) | `VNISHNPT.SYS` | [v87231.vmi](v87231.vmi) | [v87231.VMS](v87231.VMS) | first 5 stunt unlock  |
+| ![Vanishing Point](../icons/VNISHNPT.SYS.GIF) | `VNISHNPT.SYS` | [00000006.VMI](00000006.VMI) | [00000006.VMS](00000006.VMS) | De nouvelles voitures (environ 30% du jeu) |
+| ![Vanishing Point](../icons/VNISHNPT.SYS.GIF) | `VNISHNPT.SYS` | [00000692.VMI](00000692.VMI) | [00000692.VMS](00000692.VMS) | All cars unlocked. |
+| ![Vanishing Point](../icons/VNISHNPT.SYS.GIF) | `VNISHNPT.SYS` | [00001577.VMI](00001577.VMI) | [00001577.VMS](00001577.VMS) | todos os carros todas as pistas |
+| ![Vanishing Point](../icons/VNISHNPT.SYS.GIF) | `VNISHNPT.SYS` | [00001619.VMI](00001619.VMI) | [00001619.VMS](00001619.VMS) | quase 25% do jogo completo brasil |
+| ![Vanishing Point](../icons/VNISHNPT.SYS.GIF) | `VNISHNPT.SYS` | [00002566.VMI](00002566.VMI) | [00002566.VMS](00002566.VMS) | Muito bom!!! |
+| ![Vanishing Point](../icons/VNISHNPT.SYS.GIF) | `VNISHNPT.SYS` | [00002607.VMI](00002607.VMI) | [00002607.VMS](00002607.VMS) | felipe; pasei metade tem 20 carros |
+| ![Vanishing Point](../icons/VNISHNPT.SYS.GIF) | `VNISHNPT.SYS` | [00002640.VMI](00002640.VMI) | [00002640.VMS](00002640.VMS) | shelb cobra aberto felipe9876543 |
+| ![Vanishing Point](../icons/VNISHNPT.SYS.GIF) | `VNISHNPT.SYS` | [00002652.VMI](00002652.VMI) | [00002652.VMS](00002652.VMS) | felipe cobra 3 |

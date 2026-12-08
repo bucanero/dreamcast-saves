@@ -28,3 +28,8 @@ permalink: ./soldierfortune/
 | ![Soldier of Fortune](../icons/SFORTUNE.000.GIF) | `SFORTUNE.000` | [v32174.vmi](v32174.vmi) | [v32174.VMS](v32174.VMS) | I got to the Tokyo level, and cannot get any further, let me know if you anyone gets past it or has trouble downloading.  |
 | ![Soldier of Fortune](../icons/SFORTUNE.DAT.GIF) | `SFORTUNE.DAT` | [v50094.vmi](v50094.vmi) | [v50094.VMS](v50094.VMS) | This is the best save you'll get for this game on last boss with very great weapons.  |
 | ![Soldier of Fortune](../icons/SFORTUNE.000.GIF) | `SFORTUNE.000` | [v53207.vmi](v53207.vmi) | [v53207.VMS](v53207.VMS) | last mission easy level  |
+| ![Soldier of Fortune](../icons/SFORTUNE.000.GIF) | `SFORTUNE.000` | [00000030.VMI](00000030.VMI) | [00000030.VMS](00000030.VMS) | THE END. Completed game save. |
+| ![Soldier of Fortune](../icons/SFORTUNE.000.GIF) | `SFORTUNE.000` | [00001036.VMI](00001036.VMI) | [00001036.VMS](00001036.VMS) | new game vmu |
+| ![Soldier of Fortune](../icons/SFORTUNE.000.GIF) | `SFORTUNE.000` | [00001585.VMI](00001585.VMI) | [00001585.VMS](00001585.VMS) | START DISC 2. |
+| ![Soldier of Fortune](../icons/SFORTUNE.000.GIF) | `SFORTUNE.000` | [00001676.VMI](00001676.VMI) | [00001676.VMS](00001676.VMS) | Gemani 4-1 (2cd) |
+| ![Soldier of Fortune](../icons/SFORTUNE.000.GIF) | `SFORTUNE.000` | [00002967.VMI](00002967.VMI) | [00002967.VMS](00002967.VMS) | Soldier of Fortune save |

@@ -21,3 +21,7 @@ permalink: ./kof99evo/
 | ![The King Of Fighters 99 Evolution](../icons/KOF99EVO.SYS.GIF) | `KOF99EVO.SYS` | [v70036.vmi](v70036.vmi) | [v70036.VMS](v70036.VMS) | A score up to 800 and all strikers in justice and dark versions(also with gai and syo)!!!  |
 | ![The King Of Fighters 99 Evolution](../icons/KOF_EVOL.SYS.GIF) | `KOF_EVOL.SYS` | [v62523.vmi](v62523.vmi) | [v62523.VMS](v62523.VMS) | You'll have verything you can get in this game (all straikers, characters, and full straikers levels).  |
 | ![The King Of Fighters 99 Evolution](../icons/KOF99EVO.SYS.GIF) | `KOF99EVO.SYS` | [v75278.vmi](v75278.vmi) | [v75278.VMS](v75278.VMS) | [Japanese] ALL SECRETS OPEN & SECRETS ENDING   |
+| ![The King Of Fighters 99 Evolution](../icons/KOF99EVO.SYS.GIF) | `KOF99EVO.SYS` | [00000675.VMI](00000675.VMI) | [00000675.VMS](00000675.VMS) | All strikers. |
+| ![The King Of Fighters 99 Evolution](../icons/KOF_EVOL.SYS.GIF) | `KOF_EVOL.SYS` | [00001159.VMI](00001159.VMI) | [00001159.VMS](00001159.VMS) | By:HADES -All strikers -SYO and GUY |
+| ![The King Of Fighters 99 Evolution](../icons/KOF99EVO.SYS.GIF) | `KOF99EVO.SYS` | [00002380.VMI](00002380.VMI) | [00002380.VMS](00002380.VMS) | dc |
+| ![The King Of Fighters 99 Evolution](../icons/KOF_EVOL.SYS.GIF) | `KOF_EVOL.SYS` | [00002793.VMI](00002793.VMI) | [00002793.VMS](00002793.VMS) | More than 80 hours of play. Lots of fights. Extra and hidden Strikers open (LV.3 and Dark). [Rolly - www.sega.prv.pl] |

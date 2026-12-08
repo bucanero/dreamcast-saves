@@ -1,1 +1,7 @@
 rez9999.VMI=Best Save! Everything Unlocked
+00000110.VMI=Aucune description
+00000230.VMI=area 1, area 2, area 3 & area 4
+00000940.VMI=Levels 1-5 playable, level 5 not beaten
+00000946.VMI=Saigoyume REZ file
+00001311.VMI=Game complete
+00003041.VMI=DFL - Almost Extras Unlocked

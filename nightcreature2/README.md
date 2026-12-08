@@ -16,3 +16,5 @@ permalink: ./nightcreature2/
 | ![Nightmare Creatures 2](../icons/NCREATURESII.GIF) | `NCREATURESII` | [v95301.vmi](v95301.vmi) | [v95301.VMS](v95301.VMS) | Na terceira fase e a minha preferida, ai pessoal do Brasil me mandem email sou de Assu/RN.  |
 | ![Nightmare Creatures 2](../icons/NCREATURESII.GIF) | `NCREATURESII` | [v22798.vmi](v22798.vmi) | [v22798.VMS](v22798.VMS) | Right before final. Battle-some weapons-29 spaces  |
 | ![Nightmare Creatures 2](../icons/NCREATURESII.GIF) | `NCREATURESII` | [v84442.vmi](v84442.vmi) | [v84442.VMS](v84442.VMS) | nothing much, but e-mail for codes.  |
+| ![Nightmare Creatures 2](../icons/NCREATURESII.GIF) | `NCREATURESII` | [00001093.VMI](00001093.VMI) | [00001093.VMS](00001093.VMS) | Start At First Save Point With 99 Continues! |
+| ![Nightmare Creatures 2](../icons/NCREATURESII.GIF) | `NCREATURESII` | [00001094.VMI](00001094.VMI) | [00001094.VMS](00001094.VMS) | Save Right Before End Of Game |

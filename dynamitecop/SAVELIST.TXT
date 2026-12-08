@@ -9,3 +9,4 @@ v26274.vmi=Combat File & Missions 1 & 3 are completed.
 00000728.vmi=Dynamite Cop "Combat File" with detonator pack and mission #1 completed. 
 kuaida2.VMI=Perfect Save! Everything Unlocked!
 DET_PACK.VMI=Dynamite Cop Detonator Pack.
+00000144.VMI=jusqu'au niveau "showdown"

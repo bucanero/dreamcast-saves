@@ -5,3 +5,6 @@ v8042.vmi=All cars, tracks and modes unlocked. Including "Clockwork Carnage" mod
 v54542.vmi=All cars, tracks, and hidden game features have been unlocked (or most of them)  
 00000588.vmi=All the cars and tracks 
 v63092.vmi=100% done
+00001111.VMI=All Unlocked
+00001651.VMI=90% unlocked (san)>>
+00001875.VMI=a self made Track. more will come :) greetz _terror

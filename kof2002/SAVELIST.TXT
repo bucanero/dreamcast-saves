@@ -1,1 +1,5 @@
 KOF_2002.VMI=Everything Unlocked
+00000678.VMI=All secret characters unlocked.
+00000871.VMI=e fera
+00001657.VMI=RUGAL, KING, SHINGO and KUSANAGI ready to play. Eu sofri mas ta ae essa merda!
+00002247.VMI=kof 2002 com tudo habilitado{kof 2002 with all abilited

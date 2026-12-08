@@ -31,3 +31,9 @@ permalink: ./tokyo/
 | ![Tokyo Xtreme Racer](../icons/SHUTOKOUB000.GIF) | `SHUTOKOUB000` | [00000598.vmi](00000598.vmi) | [00000598.VMS](00000598.VMS) | All rivals beaten, including devils and devas. 4 cars, Civic SiR, Nissan GT-R, s2000, Porsche 911.  |
 | ![Tokyo Xtreme Racer](../icons/SHUTOKOUB000.GIF) | `SHUTOKOUB000` | [00000015.vmi](00000015.vmi) | [00000015.VMS](00000015.VMS) | Jap Perfect Save! All Open! |
 | ![Tokyo Xtreme Racer](../icons/SHUTOKOUB000.GIF) | `SHUTOKOUB000` | [v49511.vmi](v49511.vmi) | [v49511.VMS](v49511.VMS) | 100% FECHADO VALEU! |
+| ![Tokyo Xtreme Racer](../icons/SHUTOKOUB001.GIF) | `SHUTOKOUB001` | [00000920.VMI](00000920.VMI) | [00000920.VMS](00000920.VMS) | Replay of me finally beating last driver/ car. Action-packed! Submitted on: 9/1/04by: Andrew B |
+| ![Tokyo Xtreme Racer](../icons/SHUTOKOUB002.GIF) | `SHUTOKOUB002` | [00002799.VMI](00002799.VMI) | [00002799.VMS](00002799.VMS) | Bonus save with Extra cars. [Rolly - www.sega.prv.pl] |
+| ![Tokyo Xtreme Racer](../icons/SHUTOKOUB001.GIF) | `SHUTOKOUB001` | [00003124.VMI](00003124.VMI) | [00003124.VMS](00003124.VMS) | Y33 super long wild drift smooth |
+| ![Tokyo Xtreme Racer](../icons/SHUTOKOUB000.GIF) | `SHUTOKOUB000` | [00000255.VMI](00000255.VMI) | [00000255.VMS](00000255.VMS) | Toutes les voitures |
+| ![Tokyo Xtreme Racer](../icons/SHUTOKOUB000.GIF) | `SHUTOKOUB000` | [00000681.VMI](00000681.VMI) | [00000681.VMS](00000681.VMS) | All cars unlocked. |
+| ![Tokyo Xtreme Racer](../icons/SHUTOKOUB002.GIF) | `SHUTOKOUB002` | [00003122.VMI](00003122.VMI) | [00003122.VMS](00003122.VMS) | patch |

@@ -7,3 +7,5 @@ v56261.vmi=All characters unlocked plus over 2 million dollars in championship m
 v92796.vmi=10 fights away from beating the entire game. 
 00000013.vmi=All characters at champ mode. All characters unlocked. 
 R2RUMBLE.VMI=All unlocked. (Euro)
+00000242.VMI=Mode "Championship" complété avec tous les personnages sauf Damien Black. Tous les personnages à 100% dans tous les domaines. Tous les personnages jusqu'à Jimmy Blood disponibles en mode "Arcade"
+00000307.VMI=tout débloqué!

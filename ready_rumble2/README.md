@@ -34,3 +34,4 @@ permalink: ./ready_rumble2/
 | ![Ready to Rumble Boxing 2](../icons/RUMBLER2.SYS.GIF) | `RUMBLER2.SYS` | [v65923.vmi](v65923.vmi) | [v65923.VMS](v65923.VMS) | This is for Ready 2 Rumble Round 2.Six left to beat. Another great save from the great one!  |
 | ![Ready to Rumble Boxing 2](../icons/RUMBLER2.SYS.GIF) | `RUMBLER2.SYS` | [v70918.vmi](v70918.vmi) | [v70918.VMS](v70918.VMS) | This save is actually for Ready to Rumble Round2.Michael, Shaq, Mr. and Mrs. Clinton unlocked.  |
 | ![Ready to Rumble Boxing 2](../icons/RUMBLER2.SYS.GIF) | `RUMBLER2.SYS` | [v38890.vmi](v38890.vmi) | [v38890.VMS](v38890.VMS) | This save is for READY 2 RUMBLE 2 ONLY. It has 4 hidden characters unlocked. Two of them are Freak E. Deke and Michael Jackson.   |
+| ![Ready to Rumble Boxing 2](../icons/RUMBLER2.SYS.GIF) | `RUMBLER2.SYS` | [00000040.VMI](00000040.VMI) | [00000040.VMS](00000040.VMS) | aucune description |

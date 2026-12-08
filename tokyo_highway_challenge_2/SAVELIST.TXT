@@ -1,0 +1,6 @@
+00001546.VMI=130 rivals beaten; over 50 new cars available;no new track.
+00001562.VMI=all cars & tracks unlocked
+00001655.VMI=All Tracks open. 258 rivals beaten. (J.B.)
+00002699.VMI=cheat - drive in all courses (not in Quest mode)
+00002704.VMI=Quick Race SP recovery
+00002713.VMI=cheat - unlock 10 rare cars

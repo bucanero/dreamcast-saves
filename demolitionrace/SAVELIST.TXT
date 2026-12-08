@@ -9,3 +9,5 @@ v39167.vmi=OOh!! It's so good. Everthimg unlocked.
 v33584.vmi=50% done with gun game unlocked good for ray 
 v97306.vmi=100% complete all cars and tracks and hidden modes #1 save. 
 v91658.vmi=Everything unlocked. Dr tennis uncompleted. 
+00001643.VMI=all!
+00003001.VMI=100% [Dmitry] @}-}}---

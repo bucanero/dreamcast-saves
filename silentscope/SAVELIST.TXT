@@ -8,3 +8,5 @@ v17758.vmi=[Japanese] Real time aiming + continues, and many extra options.
 v91000.vmi=[USA] Game solved on difficultlty level 4Real time aiming unlocked The realtime aime makes the game so much better to play See if you can beat my scores. Have fun 
 v47063.vmi=3 outdoor training stages unlocked. 
 sscopejp.VMI=time 999, continue 999
+00000021.VMI=sauvegarde normale
+00002957.VMI=Silent Scope Save

@@ -10,3 +10,9 @@ v48733.vmi=One car won in championship, the unicorn car stats: grip=35,accel+spe
 v13379.vmi=[Japanese] ALL UNLOCKED. 
 v77273.vmi=[Japanese] Two news cars and a high score. 
 dusa2001.VMI=Perfect Save
+00000345.VMI=All Cars Unlocked
+00000462.VMI=Dinosaur cannion replay 4 laps. manual falcom
+00000606.VMI=All secret cars by:BrazilBoy
+00001058.VMI=1st & 2nd Championship completed & 1 Extra Car Unlocked
+00001881.VMI=all cars and good scores by rafraf
+00002057.VMI=daytona

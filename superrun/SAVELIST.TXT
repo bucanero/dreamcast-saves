@@ -9,3 +9,7 @@ v62262.vmi=All vehicles all courses unlocked including the BIM car!
 v58936.vmi=Everything unlocked. 
 SUPERRBT.VMI=All unlocked. (Jap/USA)
 v41776.vmi=All missions open and secret emblem found in normal mode. 
+00000995.VMI=normal mode: all     missions+tank (PAL)
+00001335.VMI=vse otkryto tank,f1.svinya,avtobus!!!
+00002784.VMI=Mini game for VMU - Runabout. [Rolly - www.sega.prv.pl]
+00003108.VMI=hard mode: all missions

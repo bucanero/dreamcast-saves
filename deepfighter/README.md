@@ -15,3 +15,4 @@ permalink: ./deepfighter/
 | ![Deep Fighter](../icons/DEEPFITE.000.GIF) | `DEEPFITE.000` | [v2644.vmi](v2644.vmi) | [v2644.VMS](v2644.VMS) | Beat game not sure if it saved after defeating the final boss.  |
 | ![Deep Fighter](../icons/DEEPFITE.000.GIF) | `DEEPFITE.000` | [v28538.vmi](v28538.vmi) | [v28538.VMS](v28538.VMS) | First few levels done, three subs, and at second boss. Second Boss is Hard to beat.  |
 | ![Deep Fighter](../icons/DEEPFITE.000.GIF) | `DEEPFITE.000` | [v81336.vmi](v81336.vmi) | [v81336.VMS](v81336.VMS) | this is the first few levels with 3 of the subs  |
+| ![Deep Fighter](../icons/DEEPFITE.000.GIF) | `DEEPFITE.000` | [00001646.VMI](00001646.VMI) | [00001646.VMS](00001646.VMS) | right before the final boss. |

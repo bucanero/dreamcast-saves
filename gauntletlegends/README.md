@@ -37,3 +37,19 @@ permalink: ./gauntletlegends/
 | ![Gauntlet Legends](../icons/GAUNTLET.001.GIF) | `GAUNTLET.001` | [v61508.vmi](v61508.vmi) | [v61508.VMS](v61508.VMS) | Somewhat advanced game file. Exact status unknown however it does start or leave you off in the blue realm. A good mystery save for those interested.   |
 | ![Gauntlet Legends](../icons/GAUNTLET.002.GIF) | `GAUNTLET.002` | [v22810.vmi](v22810.vmi) | [v22810.VMS](v22810.VMS) | Reasonably advanced Blue Knight @level 60. Skorn's Alter is left to complete. 83     Health3000+  Gold700+   Armor and Strength500+   Speed   |
 | ![Gauntlet Legends](../icons/GAUNTLET.001.GIF) | `GAUNTLET.001` | [v58132.vmi](v58132.vmi) | [v58132.VMS](v58132.VMS) | Blue Wizard with all stats maxed out, Level 71, Has beaten game, all rune stones and oblisques have been found, also has the upgraded staff and flying dragon!  |
+| ![Gauntlet Legends](../icons/GAUNTLET.001.GIF) | `GAUNTLET.001` | [00000014.VMI](00000014.VMI) | [00000014.VMS](00000014.VMS) | tous les niveaux sont dévérouilles avec le guerrier il ne reste que le dernier stage a finir bon jeu ciao gagoune |
+| ![Gauntlet Legends](../icons/GAUNTLET.002.GIF) | `GAUNTLET.002` | [00002437.VMI](00002437.VMI) | [00002437.VMS](00002437.VMS) | Mago lvl 80 e nem sei quanto huahuahahu por Sn<L!NK> |
+| ![Gauntlet Legends](../icons/GAUNTLET.005.GIF) | `GAUNTLET.005` | [00002438.VMI](00002438.VMI) | [00002438.VMS](00002438.VMS) | Arqueira lvl 50 e alguma coisa por IVY-Br |
+| ![Gauntlet Legends](../icons/GAUNTLET.001.GIF) | `GAUNTLET.001` | [00002524.VMI](00002524.VMI) | [00002524.VMS](00002524.VMS) | High level character.  EEM |
+| ![Gauntlet Legends](../icons/GAUNTLET.002.GIF) | `GAUNTLET.002` | [00002667.VMI](00002667.VMI) | [00002667.VMS](00002667.VMS) | Meu mago vermelho lvl 86 Por Sn<L!NK>BR |
+| ![Gauntlet Legends](../icons/GAUNTLET.004.GIF) | `GAUNTLET.004` | [00002668.VMI](00002668.VMI) | [00002668.VMS](00002668.VMS) | Guerreiro do Henrique, no lvl 21. Por Sn<L!NK>BR |
+| ![Gauntlet Legends](../icons/GAUNTLET.007.GIF) | `GAUNTLET.007` | [00002669.VMI](00002669.VMI) | [00002669.VMS](00002669.VMS) | Arqueira da Ivy no lvl 66. Por Sn<L!NK>BR |
+| ![Gauntlet Legends](../icons/GAUNTLET.001.GIF) | `GAUNTLET.001` | [00002670.VMI](00002670.VMI) | [00002670.VMS](00002670.VMS) | Meu  bobo da corte no lvl 40 e poucos. Por Sn<L!NK>BR |
+| ![Gauntlet Legends](../icons/GAUNTLET.001.GIF) | `GAUNTLET.001` | [00002671.VMI](00002671.VMI) | [00002671.VMS](00002671.VMS) | Maga da Ivy no lvl 30 e poucos. Por Sn<L!NK>BR |
+| ![Gauntlet Legends](../icons/GAUNTLET.002.GIF) | `GAUNTLET.002` | [00002672.VMI](00002672.VMI) | [00002672.VMS](00002672.VMS) | Arqueira do Sn<BL!NK> no lvl 50 e poucos. Por Sn<L!NK>BR |
+| ![Gauntlet Legends](../icons/GAUNTLET.001.GIF) | `GAUNTLET.001` | [00002917.VMI](00002917.VMI) | [00002917.VMS](00002917.VMS) | Meu Anao nem lembro o lvl lol Sn<L!NK>BR |
+| ![Gauntlet Legends](../icons/GAUNTLET.002.GIF) | `GAUNTLET.002` | [00002918.VMI](00002918.VMI) | [00002918.VMS](00002918.VMS) | Meu mago lvl 94 Por Sn<L!NK> |
+| ![Gauntlet Legends](../icons/GAUNTLET.003.GIF) | `GAUNTLET.003` | [00002919.VMI](00002919.VMI) | [00002919.VMS](00002919.VMS) | Arqueira da Debora lvl 60 Por Sn<L!NK>BR |
+| ![Gauntlet Legends](../icons/GAUNTLET.006.GIF) | `GAUNTLET.006` | [00002920.VMI](00002920.VMI) | [00002920.VMS](00002920.VMS) | Trigress Personagem especial aberto usando a arqueira. lvl 1 |
+| ![Gauntlet Legends](../icons/GAUNTLET.007.GIF) | `GAUNTLET.007` | [00002921.VMI](00002921.VMI) | [00002921.VMS](00002921.VMS) | Vakiria lvl 30 da Sn<IVY>BR |
+| ![Gauntlet Legends](../icons/GAUNTLET.001.GIF) | `GAUNTLET.001` | [00003007.VMI](00003007.VMI) | [00003007.VMS](00003007.VMS) | Mago vermelho LVL99 Por Sn<L!NK> |

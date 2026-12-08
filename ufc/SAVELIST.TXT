@@ -17,3 +17,5 @@ v93461.vmi=Almost all the players except one, and everyone has a silver belt.  S
 v91240.vmi=All fighters with silver belts and unlocked Card Girl fighter 
 v53483.vmi=Unlocked Card Girl, Bruce Buffer and john Mcarthy. Everybody has silver belt. A few created fighters maxed out 
 v22247.vmi=4 people with the silver belts and a couple of the fightig styles open. 
+00000685.VMI=All belts.
+00000686.VMI=Edit characters.

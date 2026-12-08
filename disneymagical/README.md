@@ -17,3 +17,4 @@ permalink: ./disneymagical/
 | ![Disney World Magical Racing Tour](../icons/WDWORLDQ_MRT.GIF) | `WDWORLDQ_MRT` | [v80612.vmi](v80612.vmi) | [v80612.VMS](v80612.VMS) | All three hidden characters, bonus track. Good times on time trials.  |
 | ![Disney World Magical Racing Tour](../icons/WDWORLDQ_MRT.GIF) | `WDWORLDQ_MRT` | [v34869.vmi](v34869.vmi) | [v34869.VMS](v34869.VMS) | Everything open, bonus track, all characters. At 139%  |
 | ![Disney World Magical Racing Tour](../icons/WDWORLDQ_MRT.GIF) | `WDWORLDQ_MRT` | [v53567.vmi](v53567.vmi) | [v53567.VMS](v53567.VMS) | Everything including extra characters and tracks.  |
+| ![Disney World Magical Racing Tour](../icons/WDWORLDQ_MRT.GIF) | `WDWORLDQ_MRT` | [00000521.VMI](00000521.VMI) | [00000521.VMS](00000521.VMS) | jeu terminer a 103% ciao ramza |

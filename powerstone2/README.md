@@ -27,3 +27,4 @@ permalink: ./powerstone2/
 | ![Power Stone 2](../icons/P_STONE2_DAT.GIF) | `P_STONE2_DAT` | [v59109.vmi](v59109.vmi) | [v59109.VMS](v59109.VMS) | Everything unlocked except for one item.  |
 | ![Power Stone 2](../icons/P_STONE2_DAT.GIF) | `P_STONE2_DAT` | [v56529.vmi](v56529.vmi) | [v56529.VMS](v56529.VMS) | All characters, all stages, and alot of items  |
 | ![Power Stone 2](../icons/P_STONE2_DAT.GIF) | `P_STONE2_DAT` | [PSTONE2.VMI](PSTONE2.VMI) | [PSTONE2.VMS](PSTONE2.VMS) | Perfect Save! All secret open! |
+| ![Power Stone 2](../icons/P_STONE2_DAT.GIF) | `P_STONE2_DAT` | [00000691.VMI](00000691.VMI) | [00000691.VMS](00000691.VMS) | All itens. |

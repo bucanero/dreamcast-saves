@@ -19,3 +19,5 @@ permalink: ./ready_rumble/
 | ![Ready 2 Rumble Boxing](../icons/R2RUMBLE.001.GIF) | `R2RUMBLE.001` | [v92796.vmi](v92796.vmi) | [v92796.VMS](v92796.VMS) | 10 fights away from beating the entire game.  |
 | ![Ready 2 Rumble Boxing](../icons/R2RUMBLE.SYS.GIF) | `R2RUMBLE.SYS` | [00000013.vmi](00000013.vmi) | [00000013.VMS](00000013.VMS) | All characters at champ mode. All characters unlocked.  |
 | ![Ready 2 Rumble Boxing](../icons/R2RUMBLE.001.GIF) | `R2RUMBLE.001` | [R2RUMBLE.VMI](R2RUMBLE.VMI) | [R2RUMBLE.VMS](R2RUMBLE.VMS) | All unlocked. (Euro) |
+| ![Ready 2 Rumble Boxing](../icons/R2RUMBLE.010.GIF) | `R2RUMBLE.010` | [00000242.VMI](00000242.VMI) | [00000242.VMS](00000242.VMS) | Mode "Championship" complété avec tous les personnages sauf Damien Black. Tous les personnages à 100% dans tous les domaines. Tous les personnages jusqu'à Jimmy Blood disponibles en mode "Arcade" |
+| ![Ready 2 Rumble Boxing](../icons/R2RUMBLE.010.GIF) | `R2RUMBLE.010` | [00000307.VMI](00000307.VMI) | [00000307.VMS](00000307.VMS) | tout débloqué! |

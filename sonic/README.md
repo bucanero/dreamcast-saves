@@ -60,3 +60,21 @@ permalink: ./sonic/
 | ![Sonic Adventure](../icons/SONICADV_V11.GIF) | `SONICADV_V11` | [00001417.VMI](00001417.VMI) | [00001417.VMS](00001417.VMS) | Sonic Theme |
 | ![Sonic Adventure](../icons/SONICADV_V12.GIF) | `SONICADV_V12` | [SA1_V12.VMI](SA1_V12.VMI) | [SA1_V12.VMS](SA1_V12.VMS) | Tails Theme |
 | ![Sonic Adventure](../icons/SONICADV_V18.GIF) | `SONICADV_V18` | [00001295.VMI](00001295.VMI) | [00001295.VMS](00001295.VMS) | Tikal Theme |
+| ![Sonic Adventure](../icons/SONICADV_INT.GIF) | `SONICADV_INT` | [00000233.VMI](00000233.VMI) | [00000233.VMS](00000233.VMS) | sonic complete 100%diegolivo |
+| ![Sonic Adventure](../icons/SONICADV_INT.GIF) | `SONICADV_INT` | [00000418.VMI](00000418.VMI) | [00000418.VMS](00000418.VMS) | 100% complete with all characters. Super Sonic unlocked. |
+| ![Sonic Adventure](../icons/SONICADV_INT.GIF) | `SONICADV_INT` | [00001254.VMI](00001254.VMI) | [00001254.VMS](00001254.VMS) | created by TERMIT Game ended, super sonic unlocked! _____________________ Igra projdena, super sonik otkryt! _ _ _ _ _ _ _ _ _ _ write me to: artwings@list.ru |
+| ![Sonic Adventure](../icons/SONICADV_INT.GIF) | `SONICADV_INT` | [00001313.VMI](00001313.VMI) | [00001313.VMS](00001313.VMS) | cristian formulou o melhor save |
+| ![Sonic Adventure](../icons/SONICADV_SYS.GIF) | `SONICADV_SYS` | [00001683.VMI](00001683.VMI) | [00001683.VMS](00001683.VMS) | Game save file for JAPAN version only!! Game incomplete.. Complete with SONIC. Good Save. By $w_DanielCast |
+| ![Sonic Adventure](../icons/SONICADV_INT.GIF) | `SONICADV_INT` | [00001684.VMI](00001684.VMI) | [00001684.VMS](00001684.VMS) | Game complete. All characters unlocked including Super Sonic. All 130 Emblems. By $w_DanielCast Br |
+| ![Sonic Adventure](../icons/SONICADV_INT.GIF) | `SONICADV_INT` | [00001723.VMI](00001723.VMI) | [00001723.VMS](00001723.VMS) | 80% GAME |
+| ![Sonic Adventure](../icons/SONICADV_INT.GIF) | `SONICADV_INT` | [00001943.VMI](00001943.VMI) | [00001943.VMS](00001943.VMS) | Polnoe prohozhdenie ! |
+| ![Sonic Adventure](../icons/SONICADV_INT.GIF) | `SONICADV_INT` | [00002025.VMI](00002025.VMI) | [00002025.VMS](00002025.VMS) | all game completed |
+| ![Sonic Adventure](../icons/SONICADV_INT.GIF) | `SONICADV_INT` | [00002364.VMI](00002364.VMI) | [00002364.VMS](00002364.VMS) | somaken |
+| ![Sonic Adventure](../icons/SONICADV_H04.GIF) | `SONICADV_H04` | [00002674.VMI](00002674.VMI) | [00002674.VMS](00002674.VMS) | testing ranking data |
+| ![Sonic Adventure](../icons/SONICADV_INT.GIF) | `SONICADV_INT` | [00002723.VMI](00002723.VMI) | [00002723.VMS](00002723.VMS) | 200607, Just an ordinay save, nothing very usefull. |
+| ![Sonic Adventure](../icons/SONICADV_507.GIF) | `SONICADV_507` | [00002910.VMI](00002910.VMI) | [00002910.VMS](00002910.VMS) | Reebok DMX / Emerald Coast |
+| ![Sonic Adventure](../icons/SONICADV_INT.GIF) | `SONICADV_INT` | [00002948.VMI](00002948.VMI) | [00002948.VMS](00002948.VMS) | No description |
+| ![Sonic Adventure](../icons/SONICADV_INT.GIF) | `SONICADV_INT` | [00002972.VMI](00002972.VMI) | [00002972.VMS](00002972.VMS) | Sonic Adventure Save |
+| ![Sonic Adventure](../icons/SONICADV_INT.GIF) | `SONICADV_INT` | [00003021.VMI](00003021.VMI) | [00003021.VMS](00003021.VMS) | No description |
+| ![Sonic Adventure](../icons/SONICADV_INT.GIF) | `SONICADV_INT` | [00003033.VMI](00003033.VMI) | [00003033.VMS](00003033.VMS) | sonic adventure rachkmar |
+| ![Sonic Adventure](../icons/SAMP_LCD.GIF) | `SAMP_LCD` | [00003067.VMI](00003067.VMI) | [00003067.VMS](00003067.VMS) | Chao Adventure E3 Beta. This has a uber Sonic Chao. |

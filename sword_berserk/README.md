@@ -21,3 +21,7 @@ permalink: ./sword_berserk/
 | ![Sword of the Berserk: Guts' Rage](../icons/BERSERK_DATA.GIF) | `BERSERK_DATA` | [v78570.vmi](v78570.vmi) | [v78570.VMS](v78570.VMS) | OPENING ALL PRIZE BOX  |
 | ![Sword of the Berserk: Guts' Rage](../icons/BERSERK_DATA.GIF) | `BERSERK_DATA` | [00000933.vmi](00000933.vmi) | [00000933.VMS](00000933.VMS) | Everything unlocked. Missing a couple pictures, just play the bosses in battle mode to get em'. Japanese subtitles unlocked. All these things unlocked by hacking(don't ask how!)  |
 | ![Sword of the Berserk: Guts' Rage](../icons/BERSERK_DATA.GIF) | `BERSERK_DATA` | [berserk.VMI](berserk.VMI) | [berserk.VMS](berserk.VMS) | Perfect Save! Everything Unlocked! |
+| ![Sword of the Berserk: Guts' Rage](../icons/BERSERK_DATA.GIF) | `BERSERK_DATA` | [00000002.VMI](00000002.VMI) | [00000002.VMS](00000002.VMS) | aucune description |
+| ![Sword of the Berserk: Guts' Rage](../icons/BERSERK_DATA.GIF) | `BERSERK_DATA` | [00002012.VMI](00002012.VMI) | [00002012.VMS](00002012.VMS) | Aaaaaaeeeeeeee Ta na final ass:SubZero Aaaaaaeeeeeeee |
+| ![Sword of the Berserk: Guts' Rage](../icons/BERSERK_DATA.GIF) | `BERSERK_DATA` | [00002818.VMI](00002818.VMI) | [00002818.VMS](00002818.VMS) | Game finished 6 times. All secret modes unlocked. 90% CG. [Rolly - www.sega.prv.pl] |
+| ![Sword of the Berserk: Guts' Rage](../icons/BERSERK_DATA.GIF) | `BERSERK_DATA` | [00003166.VMI](00003166.VMI) | [00003166.VMS](00003166.VMS) | Bastante coisa aberta. Por Sn<L!NK>BR |

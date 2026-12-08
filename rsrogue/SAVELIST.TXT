@@ -11,3 +11,6 @@ v96528.vmi=Mission  2
 v43123.vmi=Aztec Palace : ALL OPERATIVES 
 v32645.vmi=high level. all characters still alive 
 v38922.vmi=Mission 4 
+00001104.VMI=All Missions Including Urban Ops Completed
+00001275.VMI=all unlocked
+00001671.VMI=rock roll o leandro de oliveira e o cara hevy metal

@@ -77,3 +77,18 @@ permalink: ./minigames/
 | ![VMU Mini Games](../icons/S.ARCADIA_VM.GIF) | `S.ARCADIA_VM` | [PQ_NTSC.VMI](PQ_NTSC.VMI) | [PQ_NTSC.VMS](PQ_NTSC.VMS) | Skies of Arcadia Pinta's Quest (NTSC). Map 100% open, level 1. |
 | ![VMU Mini Games](../icons/S.ARCADIA_VM.GIF) | `S.ARCADIA_VM` | [PQ_PAL.VMI](PQ_PAL.VMI) | [PQ_PAL.VMS](PQ_PAL.VMS) | Skies of Arcadia Pinta's Quest (PAL). Map 20% open, level 1. |
 | ![VMU Mini Games](../icons/S.ARCADIA_VM.GIF) | `S.ARCADIA_VM` | [SOAMINI.VMI](SOAMINI.VMI) | [SOAMINI.VMS](SOAMINI.VMS) | Skies of Arcadia mini game Pinta's Quest by SEGA |
+| ![VMU Mini Games](../icons/VMUVPLAY__VM.GIF) | `VMUVPLAY__VM` | [00000366.VMI](00000366.VMI) | [00000366.VMS](00000366.VMS) | PSO VM Animation, Submitted by Andrew B |
+| ![VMU Mini Games](../icons/DC_ANIM.EXE.GIF) | `DC_ANIM.EXE` | [00002579.VMI](00002579.VMI) | [00002579.VMS](00002579.VMS) | Computer has an error. Guy shoots computer. |
+| ![VMU Mini Games](../icons/DC_ANIM.EXE.GIF) | `DC_ANIM.EXE` | [00002580.VMI](00002580.VMI) | [00002580.VMS](00002580.VMS) | Skaterboard kickflip 50-50 then ran into wall and gets killed. |
+| ![VMU Mini Games](../icons/DC_ANIM.EXE.GIF) | `DC_ANIM.EXE` | [00002779.VMI](00002779.VMI) | [00002779.VMS](00002779.VMS) | VMU Animation from Sega Saturn game - Nights into Dreams. Maked by Rolly - www.sega.prv.p |
+| ![VMU Mini Games](../icons/DC_ANIM.EXE.GIF) | `DC_ANIM.EXE` | [00002782.VMI](00002782.VMI) | [00002782.VMS](00002782.VMS) | Ulala - VMU Animation from Space Channel 5. [Rolly - www.sega.prv.pl] |
+| ![VMU Mini Games](../icons/Susan.GIF) | `Susan` | [00002812.VMI](00002812.VMI) | [00002812.VMS](00002812.VMS) | Vmu LCD animaion - Susan Ward. [Rolly - www.sega.prv.pl] |
+| ![VMU Mini Games](../icons/K_KREUK.GIF) | `K_KREUK` | [00002909.VMI](00002909.VMI) | [00002909.VMS](00002909.VMS) | Vmu LCD animation - K. Kreuk from Smallville. [Rolly - www.sega.prv.pl] |
+| ![VMU Mini Games](../icons/DC_ANIM.EXE.GIF) | `DC_ANIM.EXE` | [00002809.VMI](00002809.VMI) | [00002809.VMS](00002809.VMS) | Play the time crisis mini-game |
+| ![VMU Mini Games](../icons/ASONDEKID_VM.GIF) | `ASONDEKID_VM` | [00002506.VMI](00002506.VMI) | [00002506.VMS](00002506.VMS) | Kanipan VMU Game (lim. Edition VMU), Language: Japanese , lo |
+| ![VMU Mini Games](../icons/VMU_ALLSTARS.GIF) | `VMU_ALLSTARS` | [00002578.VMI](00002578.VMI) | [00002578.VMS](00002578.VMS) | All Star have 13 games i do u do, sketch, snaky, minesweep, vision, vmu gong, Swampy, slidepuzzl, logic, 4wins, fatrain, tetris, paper, spacerinvader |
+| ![VMU Mini Games](../icons/GIANT_VM.GIF) | `GIANT_VM` | [00002821.VMI](00002821.VMI) | [00002821.VMS](00002821.VMS) | Mini Vmu game from great Dreamcast wrestling Giant Gram. [Rolly - www.sega.prv.pl] |
+| ![VMU Mini Games](../icons/PATAPIES__VM.GIF) | `PATAPIES__VM` | [00002858.VMI](00002858.VMI) | [00002858.VMS](00002858.VMS) | VMU mini game from Pata Pies. [Rolly - www.sega.prv.pl] |
+| ![VMU Mini Games](../icons/ONSEN_URA_VM.GIF) | `ONSEN_URA_VM` | [00002860.VMI](00002860.VMI) | [00002860.VMS](00002860.VMS) | Mini VMU game from Guru Guru Onsen. [Rolly - www.sega.prv.pl] |
+| ![VMU Mini Games](../icons/BASSRUSH._VM.GIF) | `BASSRUSH._VM` | [00002871.VMI](00002871.VMI) | [00002871.VMS](00002871.VMS) | One of best Vmu mini game! Bass Rush Mini - is a nice fishing game, you can also upload your points to the game. [Rolly - www.sega.prv.pl] |
+| ![VMU Mini Games](../icons/MARICOMP__VM.GIF) | `MARICOMP__VM` | [00002879.VMI](00002879.VMI) | [00002879.VMS](00002879.VMS) | Mini VMU game from Marionette Company. [Rolly - www.sega.prv.pl] |

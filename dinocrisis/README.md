@@ -21,3 +21,4 @@ permalink: ./dinocrisis/
 | ![Dino Crisis](../icons/DINO____.001.GIF) | `DINO____.001` | [v18718.vmi](v18718.vmi) | [v18718.VMS](v18718.VMS) | At the end of the game. All you have to do is to find out how are you going to scape. Try to solve this last challenge.  |
 | ![Dino Crisis](../icons/DINO____.001.GIF) | `DINO____.001` | [DINO1.VMI](DINO1.VMI) | [DINO1.VMS](DINO1.VMS) | Perfect Save! All Secret Open! |
 | ![Dino Crisis](../icons/DINO____.002.GIF) | `DINO____.002` | [DINOCR.VMI](DINOCR.VMI) | [DINOCR.VMS](DINOCR.VMS) | Operation Wipeout unlocked. |
+| ![Dino Crisis](../icons/DINO____.001.GIF) | `DINO____.001` | [00000396.VMI](00000396.VMI) | [00000396.VMS](00000396.VMS) | all games |

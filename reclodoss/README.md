@@ -30,3 +30,17 @@ permalink: ./reclodoss/
 | ![Record of Lodoss War](../icons/LODOSS__.001.GIF) | `LODOSS__.001` | [v4477.vmi](v4477.vmi) | [v4477.VMS](v4477.VMS) | I hope u enjoy my character "phraust" i have juz beaaten gatekeeper in underground canyon have deedlit and parn as partners and my weaps have great upgrades not a gameshark hack!!!!  |
 | ![Record of Lodoss War](../icons/LODOSS__.002.GIF) | `LODOSS__.002` | [lodoss.VMI](lodoss.VMI) | [lodoss.VMS](lodoss.VMS) | money max.exp max |
 | ![Record of Lodoss War](../icons/LODOSS__.001.GIF) | `LODOSS__.001` | [lodoss2.VMI](lodoss2.VMI) | [lodoss2.VMS](lodoss2.VMS) | Status Max |
+| ![Record of Lodoss War](../icons/LODOSS__.001.GIF) | `LODOSS__.001` | [00000389.VMI](00000389.VMI) | [00000389.VMS](00000389.VMS) | Before the final battle.                             by:BrazilBoy |
+| ![Record of Lodoss War](../icons/LODOSS__.001.GIF) | `LODOSS__.001` | [00000749.VMI](00000749.VMI) | [00000749.VMS](00000749.VMS) | kill green and black dragon. kill cardis.  more good team. by: SHILTON[FvG] |
+| ![Record of Lodoss War](../icons/LODOSS__.001.GIF) | `LODOSS__.001` | [00001317.VMI](00001317.VMI) | [00001317.VMS](00001317.VMS) | Zamochite vseh chuvakov v piramide!!! <GUR>/TARUSA/ |
+| ![Record of Lodoss War](../icons/LODOSS__.002.GIF) | `LODOSS__.002` | [00001522.VMI](00001522.VMI) | [00001522.VMS](00001522.VMS) | omIlina |
+| ![Record of Lodoss War](../icons/LODOSS__.002.GIF) | `LODOSS__.002` | [00001539.VMI](00001539.VMI) | [00001539.VMS](00001539.VMS) | vll unlocked FLAME |
+| ![Record of Lodoss War](../icons/LODOSS__.001.GIF) | `LODOSS__.001` | [00001554.VMI](00001554.VMI) | [00001554.VMS](00001554.VMS) | super |
+| ![Record of Lodoss War](../icons/LODOSS__.001.GIF) | `LODOSS__.001` | [00001696.VMI](00001696.VMI) | [00001696.VMS](00001696.VMS) | tudo aberto,ja foi salvo uma vez. |
+| ![Record of Lodoss War](../icons/LODOSS__.001.GIF) | `LODOSS__.001` | [00001924.VMI](00001924.VMI) | [00001924.VMS](00001924.VMS) | Perso quasi à fond - fin du jeu + pas mal d'items Français ;) |
+| ![Record of Lodoss War](../icons/LODOSS__.001.GIF) | `LODOSS__.001` | [00002219.VMI](00002219.VMI) | [00002219.VMS](00002219.VMS) | All Accessories in  Ttreasures +127, all Stuff free... all runes free to    grind. Very strong Man :) PS Just load this    file down an play it to end.  :) |
+| ![Record of Lodoss War](../icons/LODOSS__.002.GIF) | `LODOSS__.002` | [00002224.VMI](00002224.VMI) | [00002224.VMS](00002224.VMS) | All stuff Lv. 5 Hercules Demon Armor and    Windblade Full Boxes, Full      glass cupboards many Runes          engraved |
+| ![Record of Lodoss War](../icons/LODOSS__.001.GIF) | `LODOSS__.001` | [00002319.VMI](00002319.VMI) | [00002319.VMS](00002319.VMS) | rebeka |
+| ![Record of Lodoss War](../icons/LODOSS__.002.GIF) | `LODOSS__.002` | [00002714.VMI](00002714.VMI) | [00002714.VMS](00002714.VMS) | guck in die kisten des waffenschmieds. |
+| ![Record of Lodoss War](../icons/LODOSS__.001.GIF) | `LODOSS__.001` | [00002932.VMI](00002932.VMI) | [00002932.VMS](00002932.VMS) | advanced save defeated kardis (Eric) |
+| ![Record of Lodoss War](../icons/LODOSS__.003.GIF) | `LODOSS__.003` | [00002933.VMI](00002933.VMI) | [00002933.VMS](00002933.VMS) | na metade do jogo (Icaro) half game completed! |

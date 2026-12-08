@@ -30,3 +30,6 @@ permalink: ./virtuastriker/
 | ![Virtua Striker 2](../icons/VS2_DATA_R01.GIF) | `VS2_DATA_R01` | [v6391.vmi](v6391.vmi) | [v6391.VMS](v6391.VMS) | quite nice goal for soccer lovers   |
 | ![Virtua Striker 2](../icons/VS2_DATA_CNF.GIF) | `VS2_DATA_CNF` | [VS2_SYS1.VMI](VS2_SYS1.VMI) | [VS2_SYS1.VMS](VS2_SYS1.VMS) | All Secret team Unlocked! |
 | ![Virtua Striker 2](../icons/VS2_DATA_R05.GIF) | `VS2_DATA_R05` | [VS2_REP1.VMI](VS2_REP1.VMI) | [VS2_REP1.VMS](VS2_REP1.VMS) | Direct Free Kick! |
+| ![Virtua Striker 2](../icons/VS2_DATA_CNF.GIF) | `VS2_DATA_CNF` | [00000932.VMI](00000932.VMI) | [00000932.VMS](00000932.VMS) | for RUSSIA! |
+| ![Virtua Striker 2](../icons/VS2_DATA_R00.GIF) | `VS2_DATA_R00` | [00002065.VMI](00002065.VMI) | [00002065.VMS](00002065.VMS) | replay USA vs nigeria |
+| ![Virtua Striker 2](../icons/VS2_DATA_CNF.GIF) | `VS2_DATA_CNF` | [00002608.VMI](00002608.VMI) | [00002608.VMS](00002608.VMS) | felipe; times especiais abertos |

@@ -31,3 +31,15 @@ permalink: ./jetgrindradio/
 | ![Jet Grind Radio](../icons/JETGRIND_SYS.GIF) | `JETGRIND_SYS` | [JETGR.VMI](JETGR.VMI) | [JETGR.VMS](JETGR.VMS) | All unlocked. |
 | ![Jet Grind Radio](../icons/JETGRIND_LAR.GIF) | `JETGRIND_LAR` | [v44495.vmi](v44495.vmi) | [v44495.VMS](v44495.VMS) | Large Graffiti for Jet Grind Radio   |
 | ![Jet Grind Radio](../icons/JETGRIND_SYS.GIF) | `JETGRIND_SYS` | [v64016.vmi](v64016.vmi) | [v64016.VMS](v64016.VMS) | Just beat the tank on HARD  |
+| ![Jet Grind Radio](../icons/JETGRIND_SMA.GIF) | `JETGRIND_SMA` | [00000026.VMI](00000026.VMI) | [00000026.VMS](00000026.VMS) | test graff small bidon |
+| ![Jet Grind Radio](../icons/JETGRIND_SYS.GIF) | `JETGRIND_SYS` | [00000094.VMI](00000094.VMI) | [00000094.VMS](00000094.VMS) | "final groove" boss de fin |
+| ![Jet Grind Radio](../icons/JETGRIND_XLA.GIF) | `JETGRIND_XLA` | [00000104.VMI](00000104.VMI) | [00000104.VMS](00000104.VMS) | graff extra large |
+| ![Jet Grind Radio](../icons/JETGRIND_SYS.GIF) | `JETGRIND_SYS` | [00000108.VMI](00000108.VMI) | [00000108.VMS](00000108.VMS) | chapitre 2 |
+| ![Jet Grind Radio](../icons/JETGRIND_SYS.GIF) | `JETGRIND_SYS` | [00000109.VMI](00000109.VMI) | [00000109.VMS](00000109.VMS) | retour a tokyo apres le chapitre 2, stage contre les mecs volants (dur) |
+| ![Jet Grind Radio](../icons/JETGRIND_SYS.GIF) | `JETGRIND_SYS` | [00000132.VMI](00000132.VMI) | [00000132.VMS](00000132.VMS) | challenge contre Mew |
+| ![Jet Grind Radio](../icons/JETGRIND_SYS.GIF) | `JETGRIND_SYS` | [00001149.VMI](00001149.VMI) | [00001149.VMS](00001149.VMS) | Vector compatible version!!! All graffiti, all charters...game starts on Chapter3! __________________ Submitted by TERMIT artwings@list.ru |
+| ![Jet Grind Radio](../icons/JETGRIND_LAR.GIF) | `JETGRIND_LAR` | [00002237.VMI](00002237.VMI) | [00002237.VMS](00002237.VMS) | Graffiti GG |
+| ![Jet Grind Radio](../icons/JETGRIND_LAR.GIF) | `JETGRIND_LAR` | [00002516.VMI](00002516.VMI) | [00002516.VMS](00002516.VMS) | petit graphe que j'ai fait (gnom) |
+| ![Jet Grind Radio](../icons/JETGRIND_SYS.GIF) | `JETGRIND_SYS` | [00003025.VMI](00003025.VMI) | [00003025.VMS](00003025.VMS) | 100% all caracters --dog 100% todos personagens  --cachorro DIEGO SHADOW BRASIL |
+| ![Jet Grind Radio](../icons/JETGRIND_SYS.GIF) | `JETGRIND_SYS` | [00003128.VMI](00003128.VMI) | [00003128.VMS](00003128.VMS) | All characters and tags unlocked. |
+| ![Jet Grind Radio](../icons/JETGRIND_SYS.GIF) | `JETGRIND_SYS` | [00001724.VMI](00001724.VMI) | [00001724.VMS](00001724.VMS) | ALL UNLOCK |

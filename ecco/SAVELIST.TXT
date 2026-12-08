@@ -12,3 +12,5 @@ v86933.vmi=4th world good save
 v21143.vmi=4th level with 5 songs 2 gifs 
 v45125.vmi=finished game with all vitalities 
 ecco.VMI=Perfect Save
+00002301.VMI=100% complete
+00002820.VMI=At Octopus level

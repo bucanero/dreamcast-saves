@@ -24,3 +24,5 @@ permalink: ./ecco/
 | ![Ecco the Dolphin: Defender of the Future](../icons/ECCODOTF.NOT.GIF) | `ECCODOTF.NOT` | [v21143.vmi](v21143.vmi) | [v21143.VMS](v21143.VMS) | 4th level with 5 songs 2 gifs  |
 | ![Ecco the Dolphin: Defender of the Future](../icons/ECCODOTF.JUL.GIF) | `ECCODOTF.JUL` | [v45125.vmi](v45125.vmi) | [v45125.VMS](v45125.VMS) | finished game with all vitalities  |
 | ![Ecco the Dolphin: Defender of the Future](../icons/ECCODOTF.JEF.GIF) | `ECCODOTF.JEF` | [ecco.VMI](ecco.VMI) | [ecco.VMS](ecco.VMS) | Perfect Save |
+| ![Ecco the Dolphin: Defender of the Future](../icons/ECCODOTF.ANG.GIF) | `ECCODOTF.ANG` | [00002301.VMI](00002301.VMI) | [00002301.VMS](00002301.VMS) | 100% complete |
+| ![Ecco the Dolphin: Defender of the Future](../icons/ECCODOTF.CPT.GIF) | `ECCODOTF.CPT` | [00002820.VMI](00002820.VMI) | [00002820.VMS](00002820.VMS) | At Octopus level |

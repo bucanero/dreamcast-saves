@@ -1,2 +1,7 @@
 space5p2.VMI=Best Save! Everything Unlocked
 v38568.vmi=space channel 5 part 2, 100%
+00000877.VMI=report 5
+00000939.VMI=jeu fini 2 fois. pas mal de costumes débloqués! :)
+00002448.VMI=todas as fases abertas
+00003037.VMI=DFL - Almost costumes unlocked
+00003131.VMI=Empacado na quarta fase   Sn<L!NK>BR

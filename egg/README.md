@@ -18,3 +18,4 @@ permalink: ./egg/
 | ![EGG: Elemental Gimmick Gear](../icons/EGG_DATA.001.GIF) | `EGG_DATA.001` | [00000003.vmi](00000003.vmi) | [00000003.VMS](00000003.VMS) | JP save! at Last boss! |
 | ![EGG: Elemental Gimmick Gear](../icons/EGG_DATA.001.GIF) | `EGG_DATA.001` | [00000021.vmi](00000021.vmi) | [00000021.VMS](00000021.VMS) | US save! at Last boss! |
 | ![EGG: Elemental Gimmick Gear](../icons/EGG_DATA.001.GIF) | `EGG_DATA.001` | [eggjp001.VMI](eggjp001.VMI) | [eggjp001.VMS](eggjp001.VMS) | Good save for E.G.G.! (Jap) |
+| ![EGG: Elemental Gimmick Gear](../icons/EGG_DATA.001.GIF) | `EGG_DATA.001` | [00001068.VMI](00001068.VMI) | [00001068.VMS](00001068.VMS) | Eco Spinner, Four Metamo & All Of Sub Tank |

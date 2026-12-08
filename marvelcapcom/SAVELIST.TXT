@@ -7,3 +7,4 @@ v30334.vmi=everything unlocked.
 v55825.vmi=OPENING ALL SECRETS 
 00000007.vmi=Perfect Save. Onslaught Mode. 
 00000008.vmi=JP Perfect Save! All Open!
+00001087.VMI=All hidden characters, Onslaught mode enabled

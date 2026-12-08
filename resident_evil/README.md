@@ -44,3 +44,32 @@ permalink: ./resident_evil/
 | ![Resident Evil: Code Veronica](../icons/VERONICA.SYS.GIF) | `VERONICA.SYS` | [biocsys1.VMI](biocsys1.VMI) | [biocsys1.VMS](biocsys1.VMS) | System Save! All secrets open! |
 | ![Resident Evil: Code Veronica](../icons/VERONICA.004.GIF) | `VERONICA.004` | [bioc001.VMI](bioc001.VMI) | [bioc001.VMS](bioc001.VMS) | Last Save! |
 | ![Resident Evil: Code Veronica](../icons/RE_CV000.SYS.GIF) | `RE_CV000.SYS` | [v12022.vmi](v12022.vmi) | [v12022.VMS](v12022.VMS) | Save for start of game. You have special gun and infinite ammo.  |
+| ![Resident Evil: Code Veronica](../icons/RE_CV001.SYS.GIF) | `RE_CV001.SYS` | [00000245.VMI](00000245.VMI) | [00000245.VMS](00000245.VMS) | Au début du jeu avec tous les objets dans la malle ainsi que toutes les armes avec munitions infinies et des herbes qu'on peut utiliser à l'infini |
+| ![Resident Evil: Code Veronica](../icons/RE_CV000.001.GIF) | `RE_CV000.001` | [00000457.VMI](00000457.VMI) | [00000457.VMS](00000457.VMS) | RE_CV/CLAIRE/N/DISC2 Starting |
+| ![Resident Evil: Code Veronica](../icons/RE_CV000.001.GIF) | `RE_CV000.001` | [00000487.VMI](00000487.VMI) | [00000487.VMS](00000487.VMS) | :-(aaaaa |
+| ![Resident Evil: Code Veronica](../icons/RE_CV000.SYS.GIF) | `RE_CV000.SYS` | [00000806.VMI](00000806.VMI) | [00000806.VMS](00000806.VMS) | Aucune description |
+| ![Resident Evil: Code Veronica](../icons/RE_CV000.006.GIF) | `RE_CV000.006` | [00001451.VMI](00001451.VMI) | [00001451.VMS](00001451.VMS) | start disc 2 |
+| ![Resident Evil: Code Veronica](../icons/RE_CV001.015.GIF) | `RE_CV001.015` | [00001551.VMI](00001551.VMI) | [00001551.VMS](00001551.VMS) | UK VERSION : disc1/ beginning/palace >allweapons,items & herbs - unlimited ammo |
+| ![Resident Evil: Code Veronica](../icons/RE_CV005.001.GIF) | `RE_CV005.001` | [00001559.VMI](00001559.VMI) | [00001559.VMS](00001559.VMS) | GERMAN VERSION.START DISC 1 WITH MAGNUM+255 CARTRIGDE |
+| ![Resident Evil: Code Veronica](../icons/RE_CV005.001.GIF) | `RE_CV005.001` | [00001560.VMI](00001560.VMI) | [00001560.VMS](00001560.VMS) | GERMAN VERSION.START DISC 2 WITH ROCKETLAUNCHER+MANY ITEMS. |
+| ![Resident Evil: Code Veronica](../icons/RE_CV000.001.GIF) | `RE_CV000.001` | [00001722.VMI](00001722.VMI) | [00001722.VMS](00001722.VMS) | BEGINING |
+| ![Resident Evil: Code Veronica](../icons/RE_CV000.004.GIF) | `RE_CV000.004` | [00001726.VMI](00001726.VMI) | [00001726.VMS](00001726.VMS) | 2cd |
+| ![Resident Evil: Code Veronica](../icons/RE_CV000.006.GIF) | `RE_CV000.006` | [00001727.VMI](00001727.VMI) | [00001727.VMS](00001727.VMS) | near end |
+| ![Resident Evil: Code Veronica](../icons/RE_CV000.001.GIF) | `RE_CV000.001` | [00001740.VMI](00001740.VMI) | [00001740.VMS](00001740.VMS) | Meu game ja na entrada do DISCO 2 com minha arma favorita MAGNUN com 999 balas |
+| ![Resident Evil: Code Veronica](../icons/RE_CV000.SYS.GIF) | `RE_CV000.SYS` | [00001928.VMI](00001928.VMI) | [00001928.VMS](00001928.VMS) | Battlemode unlocked    all A classes     secret gun in battlemode unlocked              Zaptos. |
+| ![Resident Evil: Code Veronica](../icons/RE_CV000.002.GIF) | `RE_CV000.002` | [00002004.VMI](00002004.VMI) | [00002004.VMS](00002004.VMS) | comeco disco 2 |
+| ![Resident Evil: Code Veronica](../icons/RE_CV000.001.GIF) | `RE_CV000.001` | [00002048.VMI](00002048.VMI) | [00002048.VMS](00002048.VMS) | NAXEP.p |
+| ![Resident Evil: Code Veronica](../icons/RE_CV000.005.GIF) | `RE_CV000.005` | [00002157.VMI](00002157.VMI) | [00002157.VMS](00002157.VMS) | after the"lion head"riddle,a Chris game |
+| ![Resident Evil: Code Veronica](../icons/RE_CV000.006.GIF) | `RE_CV000.006` | [00002158.VMI](00002158.VMI) | [00002158.VMS](00002158.VMS) | norm seiv s ku4ei orujiya,pered bitvoiKler s super mutantom |
+| ![Resident Evil: Code Veronica](../icons/RE_CV000.004.GIF) | `RE_CV000.004` | [00002159.VMI](00002159.VMI) | [00002159.VMS](00002159.VMS) | toje norm seiv(poslel'va opyat je) |
+| ![Resident Evil: Code Veronica](../icons/RE_CV000.003.GIF) | `RE_CV000.003` | [00002167.VMI](00002167.VMI) | [00002167.VMS](00002167.VMS) | reslkajklfjkla;f ;lh;ahklha;kljhk;l |
+| ![Resident Evil: Code Veronica](../icons/RE_CV000.003.GIF) | `RE_CV000.003` | [00002226.VMI](00002226.VMI) | [00002226.VMS](00002226.VMS) | No description |
+| ![Resident Evil: Code Veronica](../icons/RE_CV000.001.GIF) | `RE_CV000.001` | [00002230.VMI](00002230.VMI) | [00002230.VMS](00002230.VMS) | No description |
+| ![Resident Evil: Code Veronica](../icons/RE_CV000.006.GIF) | `RE_CV000.006` | [00002317.VMI](00002317.VMI) | [00002317.VMS](00002317.VMS) | scsc |
+| ![Resident Evil: Code Veronica](../icons/RE_CV002.001.GIF) | `RE_CV002.001` | [00002367.VMI](00002367.VMI) | [00002367.VMS](00002367.VMS) | somaken saves |
+| ![Resident Evil: Code Veronica](../icons/RE_CV001.SYS.GIF) | `RE_CV001.SYS` | [00002450.VMI](00002450.VMI) | [00002450.VMS](00002450.VMS) | UK VERSION : battlemode unlockedgrenade+linear launcher;infin.ammo |
+| ![Resident Evil: Code Veronica](../icons/RE_CV001.001.GIF) | `RE_CV001.001` | [00002451.VMI](00002451.VMI) | [00002451.VMS](00002451.VMS) | UK VERSION . start disc2;linear launcher,much ammo,many items |
+| ![Resident Evil: Code Veronica](../icons/RE_CV001.002.GIF) | `RE_CV001.002` | [00002453.VMI](00002453.VMI) | [00002453.VMS](00002453.VMS) | UK VERSION: disc 2/ Chris at the end: grenade launcher/ infinite ammo/ tons of items. |
+| ![Resident Evil: Code Veronica](../icons/RE_CV000.001.GIF) | `RE_CV000.001` | [00002885.VMI](00002885.VMI) | [00002885.VMS](00002885.VMS) | angelo fim do disco 1 |
+| ![Resident Evil: Code Veronica](../icons/RE_CV000.002.GIF) | `RE_CV000.002` | [00002886.VMI](00002886.VMI) | [00002886.VMS](00002886.VMS) | angelo comeco do cris disc 2 |
+| ![Resident Evil: Code Veronica](../icons/RE_CV004.001.GIF) | `RE_CV004.001` | [00002947.VMI](00002947.VMI) | [00002947.VMS](00002947.VMS) | RE_CV004.001 |

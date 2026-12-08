@@ -5,3 +5,4 @@ v59123.vmi=Last level with superpowerful cynric as conquerer tons of spells.
 v55336.vmi=You have to play 5 levels for the end of the game. 
 v86050.vmi=Last stage with Cynric as Conquerer. He's VERY strong and with adequetly powerful magic. Have fun... 
 v83380.vmi=Last stage with sorceress. Powerful and cool magic. 
+00002915.VMI=Save basico, pra q todos conhecam o game... panda XD

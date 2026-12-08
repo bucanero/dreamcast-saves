@@ -4,3 +4,5 @@ v65683.vmi=All characters unlocked & playable. Enjoy!!!
 v1608.vmi=Complete game 
 pb4jp.VMI=JP Perfect Save! All Open!
 pb4us.VMI=US Perfect Save! All Open!
+00001231.VMI=4 new charas+tarot reading unlocked (PAL)
+00002129.VMI=all characters + tarot reading available

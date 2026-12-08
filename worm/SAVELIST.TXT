@@ -6,3 +6,4 @@ v43076.vmi=At about level 28, have seceret bonus scheme 1, and I am also have a 
 v77302.vmi=I am at a very high level with most training compleated. Use the name FREAKS 
 v58500.vmi=Up to bonus 6, mission 30, deathmatch 20.GREAT SAVE!!! 
 00000585.vmi=up to level 6, i think 
+00002968.VMI=Worms Armageddon

@@ -9,3 +9,6 @@ v32544.vmi=I guess that its a good save. Its a start on the game with the novice
 v4846.vmi=All missions complete, all characters unlocked, and all weapons available. 
 OUT_EURO.VMI=Cool save for Outtrigger!
 OUTTRIGR.VMI=All unlocked.
+00000949.VMI=all mission mode     free
+00002859.VMI=All characters unlocked, all extra costume, stages and weapons also. [Rolly - www.sega.prv.pl]
+00002958.VMI=Outtrigger save

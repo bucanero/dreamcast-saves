@@ -3,3 +3,6 @@ v61627.vmi=All hidden characters in VS Mode
 v98575.vmi= All characters unlocked. 
 v20598.vmi=ALL the goodies open 
 SONICEX.VMI=Sonic Shuffle Best Save
+00003129.VMI=ultimate save file, all 8 characters unlocked, all plushie dolls unlocked, Soundtest and Laptop unlocked, Toy Box unlocked with all 49/49 mini-games, 30/31 mini-events
+00003164.VMI=Complete Sonic Shuffle save with an edited save icon, Dreamcast logo.
+00003165.VMI=Complete Sonic Shuffle save with an edited save icon, SA2 Kart.

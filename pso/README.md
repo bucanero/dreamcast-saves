@@ -35,3 +35,12 @@ permalink: ./pso/
 | ![Phantasy Star Online](../icons/PSO______023.GIF) | `PSO______023` | [USFIRES2.VMI](USFIRES2.VMI) | [USFIRES2.VMS](USFIRES2.VMS) | PSO Central Dome Fire Swirl (2) |
 | ![Phantasy Star Online](../icons/PSO______032.GIF) | `PSO______032` | [USSTEEL1.VMI](USSTEEL1.VMI) | [USSTEEL1.VMS](USSTEEL1.VMS) | PSO Soul of Steel Quest (Part 1) |
 | ![Phantasy Star Online](../icons/PSO______033.GIF) | `PSO______033` | [USSTEEL2.VMI](USSTEEL2.VMI) | [USSTEEL2.VMS](USSTEEL2.VMS) | PSO Soul of Steel Quest (Part 2) |
+| ![Phantasy Star Online](../icons/¿h‡å_____SYS.GIF) | `¿h‡å_____SYS` | [00001250.VMI](00001250.VMI) | [00001250.VMS](00001250.VMS) | 25%%%%%%%%%%%%% |
+| ![Phantasy Star Online](../icons/PSO______008.GIF) | `PSO______008` | [00002196.VMI](00002196.VMI) | [00002196.VMS](00002196.VMS) | quest - jp |
+| ![Phantasy Star Online](../icons/PSO______009.GIF) | `PSO______009` | [00002197.VMI](00002197.VMI) | [00002197.VMS](00002197.VMS) | quest - jp02 |
+| ![Phantasy Star Online](../icons/PSO______IMG.GIF) | `PSO______IMG` | [00002198.VMI](00002198.VMI) | [00002198.VMS](00002198.VMS) | pso/lmg |
+| ![Phantasy Star Online](../icons/PSO______IMG.GIF) | `PSO______IMG` | [00002330.VMI](00002330.VMI) | [00002330.VMS](00002330.VMS) | kanistra kanistra-dc.by.ru |
+| ![Phantasy Star Online](../icons/PSO______SYS.GIF) | `PSO______SYS` | [00002535.VMI](00002535.VMI) | [00002535.VMS](00002535.VMS) | My game data. It sucks tough. Made by RickBB aka Dash Iros. |
+| ![Phantasy Star Online](../icons/PSO______SYS.GIF) | `PSO______SYS` | [00002929.VMI](00002929.VMI) | [00002929.VMS](00002929.VMS) | My PSO file. |
+| ![Phantasy Star Online](../icons/PSO______004.GIF) | `PSO______004` | [00002986.VMI](00002986.VMI) | [00002986.VMS](00002986.VMS) | experimental 1/3 |
+| ![Phantasy Star Online](../icons/PSO______005.GIF) | `PSO______005` | [00002987.VMI](00002987.VMI) | [00002987.VMS](00002987.VMS) | experimental 2/3 |

@@ -27,3 +27,7 @@ permalink: ./streetfighter3/
 | ![Street Fighter Alpha 3](../icons/SFALPHA3.WTR.GIF) | `SFALPHA3.WTR` | [v56085.vmi](v56085.vmi) | [v56085.VMS](v56085.VMS) | Strong characters and a gold. Evil Ryu too!  |
 | ![Street Fighter Alpha 3](../icons/SFALPHA3.SYS.GIF) | `SFALPHA3.SYS` | [v27946.vmi](v27946.vmi) | [v27946.VMS](v27946.VMS) | This Save have a ken ism lv32 with 6GDand Ryu ism lv31 with 3GD  |
 | ![Street Fighter Alpha 3](../icons/STFZERO3.SYS.GIF) | `STFZERO3.SYS` | [sfz3best.VMI](sfz3best.VMI) | [sfz3best.VMS](sfz3best.VMS) | Perfect Save! All Secret Open! |
+| ![Street Fighter Alpha 3](../icons/SFALPHA3.SYS.GIF) | `SFALPHA3.SYS` | [00000683.VMI](00000683.VMI) | [00000683.VMS](00000683.VMS) | All unlocked. |
+| ![Street Fighter Alpha 3](../icons/SFALPHA3.WTR.GIF) | `SFALPHA3.WTR` | [00000684.VMI](00000684.VMI) | [00000684.VMS](00000684.VMS) | World tour save. |
+| ![Street Fighter Alpha 3](../icons/SFALPHA3.SYS.GIF) | `SFALPHA3.SYS` | [00002629.VMI](00002629.VMI) | [00002629.VMS](00002629.VMS) | Otana Save SFA3 System |
+| ![Street Fighter Alpha 3](../icons/SFALPHA3.WTR.GIF) | `SFALPHA3.WTR` | [00002632.VMI](00002632.VMI) | [00002632.VMS](00002632.VMS) | Otana Save SFA3 World Tour |

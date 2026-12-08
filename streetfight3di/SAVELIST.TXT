@@ -4,3 +4,5 @@ v68968.vmi=play as shin akuma and play as gill
 v75558.vmi=everything unlocked. shin Akuma: at selection screen go to Akuma and hold start and press any kick or punch buttons.  
 v88846.vmi=OPENING ALL SECRETS & CHARACTERS 
 v33370.vmi=OPTION EXTRA ALL CLEAR
+00000680.VMI=GILL unlocked.
+00002631.VMI=Otana Save SF3 DI System

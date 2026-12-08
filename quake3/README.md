@@ -46,3 +46,24 @@ permalink: ./quake3/
 | ![Quake 3 Arena](../icons/QUAKE3_ARENA.GIF) | `QUAKE3_ARENA` | [quake301.VMI](quake301.VMI) | [quake301.VMS](quake301.VMS) | Perfect Save! All secret unlocked! |
 | ![Quake 3 Arena](../icons/QUAKE3_ARENA.GIF) | `QUAKE3_ARENA` | [QUAKE3.VMI](QUAKE3.VMI) | [QUAKE3.VMS](QUAKE3.VMS) | All unlocked. (USA) |
 | ![Quake 3 Arena](../icons/QUAKE3_ARENA.GIF) | `QUAKE3_ARENA` | [v75767.vmi](v75767.vmi) | [v75767.VMS](v75767.VMS) | TODOS OS MACETES LIBERAODOS (ARMOR, POWER UPS, AMMO, HEALTH, WEAPONS)  |
+| ![Quake 3 Arena](../icons/QUAKE3_ARENA.GIF) | `QUAKE3_ARENA` | [00000943.VMI](00000943.VMI) | [00000943.VMS](00000943.VMS) | cleared nightmare in single player mode |
+| ![Quake 3 Arena](../icons/QUAKE3_ARENA.GIF) | `QUAKE3_ARENA` | [00000965.VMI](00000965.VMI) | [00000965.VMS](00000965.VMS) | all single arenas    free |
+| ![Quake 3 Arena](../icons/QUAKE3_ARENA.GIF) | `QUAKE3_ARENA` | [00001029.VMI](00001029.VMI) | [00001029.VMS](00001029.VMS) | Bect ceéâ for game |
+| ![Quake 3 Arena](../icons/QUAKE3_ARENA.GIF) | `QUAKE3_ARENA` | [00001102.VMI](00001102.VMI) | [00001102.VMS](00001102.VMS) | All Levels & Cheat Mode Unlocked |
+| ![Quake 3 Arena](../icons/QUAKE3_ARENA.GIF) | `QUAKE3_ARENA` | [00001133.VMI](00001133.VMI) | [00001133.VMS](00001133.VMS) | Auteur: Alex Niveau: 5 Map_20 (Hell's gate)Boss: Xaero Level: battez-vous |
+| ![Quake 3 Arena](../icons/QUAKE3_APEHA.GIF) | `QUAKE3_APEHA` | [00001134.VMI](00001134.VMI) | [00001134.VMS](00001134.VMS) | Russian save for q3a.3 levels completed,passwords are not allawed.My e-mail:valentine_v@mail.ru |
+| ![Quake 3 Arena](../icons/QUAKE3_ARENA.GIF) | `QUAKE3_ARENA` | [00001302.VMI](00001302.VMI) | [00001302.VMS](00001302.VMS) | all unlocked |
+| ![Quake 3 Arena](../icons/QUAKE3_ARENA.GIF) | `QUAKE3_ARENA` | [00001322.VMI](00001322.VMI) | [00001322.VMS](00001322.VMS) | Q3 very hard |
+| ![Quake 3 Arena](../icons/QUAKE3_ARENA.GIF) | `QUAKE3_ARENA` | [00001331.VMI](00001331.VMI) | [00001331.VMS](00001331.VMS) | tem algumas configuracoes de controle e 4 cheats abertos.(le) |
+| ![Quake 3 Arena](../icons/QUAKE3_ARENA.GIF) | `QUAKE3_ARENA` | [00001391.VMI](00001391.VMI) | [00001391.VMS](00001391.VMS) | Proideno na raznyh yovnyah |
+| ![Quake 3 Arena](../icons/QUAKE3_APEHA.GIF) | `QUAKE3_APEHA` | [00001457.VMI](00001457.VMI) | [00001457.VMS](00001457.VMS) | Proydeno, no bes kodov, udobnoe upravlenie na klave joystah |
+| ![Quake 3 Arena](../icons/QUAKE3_ARENA.GIF) | `QUAKE3_ARENA` | [00002015.VMI](00002015.VMI) | [00002015.VMS](00002015.VMS) | default option file |
+| ![Quake 3 Arena](../icons/QUAKE3_APEHA.GIF) | `QUAKE3_APEHA` | [00002084.VMI](00002084.VMI) | [00002084.VMS](00002084.VMS) | easy level done |
+| ![Quake 3 Arena](../icons/QUAKE3_ARENA.GIF) | `QUAKE3_ARENA` | [00002141.VMI](00002141.VMI) | [00002141.VMS](00002141.VMS) | All levels on all difficulties completed and all cheats unlocked |
+| ![Quake 3 Arena](../icons/QUAKE3_APEHA.GIF) | `QUAKE3_APEHA` | [00002148.VMI](00002148.VMI) | [00002148.VMS](00002148.VMS) | everything done all start menu cheats available perfect save |
+| ![Quake 3 Arena](../icons/QUAKE3_ARENA.GIF) | `QUAKE3_ARENA` | [00002151.VMI](00002151.VMI) | [00002151.VMS](00002151.VMS) | fel save for the game |
+| ![Quake 3 Arena](../icons/QUAKE3_ARENA.GIF) | `QUAKE3_ARENA` | [00002178.VMI](00002178.VMI) | [00002178.VMS](00002178.VMS) | all byraul |
+| ![Quake 3 Arena](../icons/QUAKE3_ARENA.GIF) | `QUAKE3_ARENA` | [00002350.VMI](00002350.VMI) | [00002350.VMS](00002350.VMS) | todos os cheats destrados |
+| ![Quake 3 Arena](../icons/QUAKE3_ARENA.GIF) | `QUAKE3_ARENA` | [00002463.VMI](00002463.VMI) | [00002463.VMS](00002463.VMS) | game com cheats abertos |
+| ![Quake 3 Arena](../icons/QUAKE3_ARENA.GIF) | `QUAKE3_ARENA` | [00002716.VMI](00002716.VMI) | [00002716.VMS](00002716.VMS) | alles frei |
+| ![Quake 3 Arena](../icons/QUAKE3_ARENA.GIF) | `QUAKE3_ARENA` | [00002970.VMI](00002970.VMI) | [00002970.VMS](00002970.VMS) | Quake III Arena Save |

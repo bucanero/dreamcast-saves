@@ -17,3 +17,5 @@ permalink: ./soulcalibur/
 | ![Soul Calibur](../icons/SCALIBUR_MBU.GIF) | `SCALIBUR_MBU` | [00000031.vmi](00000031.vmi) | [00000031.VMS](00000031.VMS) | Everything opened, all secerts open.  |
 | ![Soul Calibur](../icons/SCALIBUR_MBE.GIF) | `SCALIBUR_MBE` | [SOULCEU.VMI](SOULCEU.VMI) | [SOULCEU.VMS](SOULCEU.VMS) | Cool save for Soul Calibur! |
 | ![Soul Calibur](../icons/SCALIBUR_MBE.GIF) | `SCALIBUR_MBE` | [SCALIBUR.VMI](SCALIBUR.VMI) | [SCALIBUR.VMS](SCALIBUR.VMS) | All unlocked. |
+| ![Soul Calibur](../icons/SCALIBUR_MBE.GIF) | `SCALIBUR_MBE` | [00000250.VMI](00000250.VMI) | [00000250.VMS](00000250.VMS) | Toutes les missions débloquées et complétées. Tous les modes de jeu disponibles. Toutes les images dans le mode "Art Gallery". Tous les personnages jouables |
+| ![Soul Calibur](../icons/SCALIBUR_MBD.GIF) | `SCALIBUR_MBD` | [00002718.VMI](00002718.VMI) | [00002718.VMS](00002718.VMS) | all unlocked |

@@ -6,3 +6,5 @@ v3910.vmi=Start on last level All levels open All Hakke available for jacking Al
 v43932.vmi=rank 6- washington and amazon are open 
 v40788.vmi=rank 4 venice is open blademaster devon 
 makenxjp.VMI=Perfect Save! All Secret Open!
+00000135.VMI=middle of the game (lyon stage)
+00001086.VMI=Saved At Forbidden City / Multiple Characters BrainJacked

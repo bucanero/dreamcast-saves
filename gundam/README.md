@@ -27,3 +27,9 @@ permalink: ./gundam/
 | ![Gundam Side Story 0079](../icons/GUNDAM_SS1DL.GIF) | `GUNDAM_SS1DL` | [GUNDAM2.VMI](GUNDAM2.VMI) | [GUNDAM2.VMS](GUNDAM2.VMS) | Good save for Gundam Side Story 0079! |
 | ![Gundam Side Story 0079](../icons/GUNDAM_SS_01.GIF) | `GUNDAM_SS_01` | [GUNDAM3.VMI](GUNDAM3.VMI) | [GUNDAM3.VMS](GUNDAM3.VMS) | Good save for Gundam Side Story 0079! |
 | ![Gundam Side Story 0079](../icons/GUNDAM_US_01.GIF) | `GUNDAM_US_01` | [v67186.vmi](v67186.vmi) | [v67186.VMS](v67186.VMS) | This save contains all extra options, and yes they are very cool to play with. The game is won on easy, medium, and hard. Its pretty damn cool.  |
+| ![Gundam Side Story 0079](../icons/GUNDAM_US_01.GIF) | `GUNDAM_US_01` | [00000547.VMI](00000547.VMI) | [00000547.VMS](00000547.VMS) | completo veja o final |
+| ![Gundam Side Story 0079](../icons/GUNDAM_US_01.GIF) | `GUNDAM_US_01` | [00001078.VMI](00001078.VMI) | [00001078.VMS](00001078.VMS) | All Complete / Special Items & Weapons |
+| ![Gundam Side Story 0079](../icons/GUNDAM_SS1DL.GIF) | `GUNDAM_SS1DL` | [00001188.VMI](00001188.VMI) | [00001188.VMS](00001188.VMS) | (Japanese version - Laser gun unlocked) |
+| ![Gundam Side Story 0079](../icons/GUNDAM_US_01.GIF) | `GUNDAM_US_01` | [00002291.VMI](00002291.VMI) | [00002291.VMS](00002291.VMS) | STAGE 2/3/4 with extra option |
+| ![Gundam Side Story 0079](../icons/GUNDAM_US_01.GIF) | `GUNDAM_US_01` | [00002292.VMI](00002292.VMI) | [00002292.VMS](00002292.VMS) | STAGE 5/6/7 with extra option. |
+| ![Gundam Side Story 0079](../icons/GUNDAM_US_01.GIF) | `GUNDAM_US_01` | [00002293.VMI](00002293.VMI) | [00002293.VMS](00002293.VMS) | STAGE 7/8/9 with extra option. |

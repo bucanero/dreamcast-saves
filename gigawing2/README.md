@@ -16,3 +16,6 @@ permalink: ./gigawing2/
 | ![Giga Wing 2](../icons/GIGAWING2SAV.GIF) | `GIGAWING2SAV` | [v36524.vmi](v36524.vmi) | [v36524.VMS](v36524.VMS) | Almost all finished... I have 4 upgraded planes, all artwork, and "character event mode off".You still need 1 plane (get with Albatross), and the other special option (unlock by getting more points).  |
 | ![Giga Wing 2](../icons/GIGAWING2SAV.GIF) | `GIGAWING2SAV` | [v29890.vmi](v29890.vmi) | [v29890.VMS](v29890.VMS) | It's about 80% done. lost of gallery pic's open. you should enjoy.  |
 | ![Giga Wing 2](../icons/GIGAWING2_SV.GIF) | `GIGAWING2_SV` | [GIGAWIN2.VMI](GIGAWIN2.VMI) | [GIGAWIN2.VMS](GIGAWIN2.VMS) | Perfect Save! All Secret Open! |
+| ![Giga Wing 2](../icons/GIGAWING2_SV.GIF) | `GIGAWING2_SV` | [00000605.VMI](00000605.VMI) | [00000605.VMS](00000605.VMS) | every artworks n' airplanes.                       by:BrazilBoy |
+| ![Giga Wing 2](../icons/GIGAWING2SAV.GIF) | `GIGAWING2SAV` | [00001075.VMI](00001075.VMI) | [00001075.VMS](00001075.VMS) | All Ships, Secret Options Open, & Score Attack Stages Open |
+| ![Giga Wing 2](../icons/GIGAWING2SAV.GIF) | `GIGAWING2SAV` | [00002086.VMI](00002086.VMI) | [00002086.VMS](00002086.VMS) | done |

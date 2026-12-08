@@ -19,3 +19,4 @@ permalink: ./psychicforce/
 | ![Psychic Force 2012](../icons/PSYCHIC_2012.GIF) | `PSYCHIC_2012` | [v10468.vmi](v10468.vmi) | [v10468.VMS](v10468.VMS) | OPENING SECRET MODE & CHARACTER  |
 | ![Psychic Force 2012](../icons/PSYCHIC_2012.GIF) | `PSYCHIC_2012` | [00000035.vmi](00000035.vmi) | [00000035.VMS](00000035.VMS) | Wong opened  |
 | ![Psychic Force 2012](../icons/PSYCHIC_2012.GIF) | `PSYCHIC_2012` | [P2012.VMI](P2012.VMI) | [P2012.VMS](P2012.VMS) | Perfect Save! All Secret Open! |
+| ![Psychic Force 2012](../icons/PSYCHIC_2012.GIF) | `PSYCHIC_2012` | [00001101.VMI](00001101.VMI) | [00001101.VMS](00001101.VMS) | All Characters Unlocked |

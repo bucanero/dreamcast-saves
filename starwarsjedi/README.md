@@ -21,3 +21,4 @@ permalink: ./starwarsjedi/
 | ![Star Wars Episode 1: Jedi Power Battles](../icons/SWEP1JPB.SAV.GIF) | `SWEP1JPB.SAV` | [v92210.vmi](v92210.vmi) | [v92210.VMS](v92210.VMS) | Game cleared with Obi-Wan and Qui-Gon. Last battle with Darth Maul for Adi Galia. Darth Maul(two sabers) and Captain Panaka unlocked.  |
 | ![Star Wars Episode 1: Jedi Power Battles](../icons/SWEP1JPB.SAV.GIF) | `SWEP1JPB.SAV` | [v79145.vmi](v79145.vmi) | [v79145.VMS](v79145.VMS) | Game was beat twice a lot of characters and Darth Maul.  |
 | ![Star Wars Episode 1: Jedi Power Battles](../icons/SWEP1JPB.SAV.GIF) | `SWEP1JPB.SAV` | [v72433.vmi](v72433.vmi) | [v72433.VMS](v72433.VMS) | Game completed with Obi Wan, plus training mode clear. and few new characters.  |
+| ![Star Wars Episode 1: Jedi Power Battles](../icons/SWEP1JPB.SAV.GIF) | `SWEP1JPB.SAV` | [00002087.VMI](00002087.VMI) | [00002087.VMS](00002087.VMS) | some done |

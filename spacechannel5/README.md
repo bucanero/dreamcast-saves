@@ -20,3 +20,7 @@ permalink: ./spacechannel5/
 | ![Space Channel 5](../icons/SPACECH5_001.GIF) | `SPACECH5_001` | [v53161.vmi](v53161.vmi) | [v53161.VMS](v53161.VMS) | 100% COMPLETED & EXTRA MODE CLEARED AND PROFILE UNLOCKED  |
 | ![Space Channel 5](../icons/SPACECH5_001.GIF) | `SPACECH5_001` | [v61335.vmi](v61335.vmi) | [v61335.VMS](v61335.VMS) | This will start you out on level 3.  |
 | ![Space Channel 5](../icons/SPACECH5_001.GIF) | `SPACECH5_001` | [space5jp.VMI](space5jp.VMI) | [space5jp.VMS](space5jp.VMS) | Best Save! Everything Unlocked |
+| ![Space Channel 5](../icons/SPACECH5_001.GIF) | `SPACECH5_001` | [00000042.VMI](00000042.VMI) | [00000042.VMS](00000042.VMS) | fini a 100% special Ulala dispo |
+| ![Space Channel 5](../icons/SPACECH5_001.GIF) | `SPACECH5_001` | [00000853.VMI](00000853.VMI) | [00000853.VMS](00000853.VMS) | 100% Rateing, All Profiles Unlocked |
+| ![Space Channel 5](../icons/SPACECH5_005.GIF) | `SPACECH5_005` | [00001653.VMI](00001653.VMI) | [00001653.VMS](00001653.VMS) | last stage/extra mode/100% |
+| ![Space Channel 5](../icons/SPACECH5_001.GIF) | `SPACECH5_001` | [00003132.VMI](00003132.VMI) | [00003132.VMS](00003132.VMS) | Empacado na nona fase Sn<L!NK>BR |

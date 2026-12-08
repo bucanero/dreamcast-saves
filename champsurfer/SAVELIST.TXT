@@ -3,3 +3,6 @@ v86604.vmi=All Beaches [10 beaches]Todas as praias Galera!!! arquivos - sanzao e
 v57326.vmi=Championship surfer all beaches opened but two. 
 v20426.vmi=good save, half of the beaches unlocked 
 v47130.vmi=1 level complete in arcade mode! (MUITO BOM) 
+00001544.VMI=6 new beaches unlocked
+00001545.VMI=mini-replay
+00001563.VMI=bonus 'arctic beach/polarman'(see gallery)+all 10 beaches

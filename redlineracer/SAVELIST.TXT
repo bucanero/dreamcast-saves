@@ -1,1 +1,2 @@
 REDRACE.VMI=First set of racers complete
+00000953.VMI=all tracks free

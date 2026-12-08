@@ -102,3 +102,45 @@ permalink: ./sonic2/
 | ![Sonic Adventure 2](../icons/SONIC2___T04.GIF) | `SONIC2___T04` | [THEME004.VMI](THEME004.VMI) | [THEME004.VMS](THEME004.VMS) | Shadow Theme File |
 | ![Sonic Adventure 2](../icons/SONIC2___T01.GIF) | `SONIC2___T01` | [00005942.VMI](00005942.VMI) | [00005942.VMS](00005942.VMS) | Sonic Theme File |
 | ![Sonic Adventure 2](../icons/SONIC2___T02.GIF) | `SONIC2___T02` | [00006203.VMI](00006203.VMI) | [00006203.VMS](00006203.VMS) | Tails Theme File |
+| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00003085.VMI](00003085.VMI) | [00003085.VMS](00003085.VMS) | No description |
+| ![Sonic Adventure 2](../icons/SONIC2___S02.GIF) | `SONIC2___S02` | [00003088.VMI](00003088.VMI) | [00003088.VMS](00003088.VMS) | No description |
+| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00000092.VMI](00000092.VMI) | [00000092.VMS](00000092.VMS) | vers la fin avec l'équipe de sonic au début avec l'équipe de shadow |
+| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00000112.VMI](00000112.VMI) | [00000112.VMS](00000112.VMS) | Save 3 ou 4 niveauxaprès le début du jeu. |
+| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00000269.VMI](00000269.VMI) | [00000269.VMS](00000269.VMS) | THE save qui tue. Tout les emblemes au rang A, et le clin d'oeil ultime au fans : Green Hill Zone modélisé en 3D TwT |
+| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00000432.VMI](00000432.VMI) | [00000432.VMS](00000432.VMS) | sauvegarde de jeux |
+| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00000817.VMI](00000817.VMI) | [00000817.VMS](00000817.VMS) | Aucune description |
+| ![Sonic Adventure 2](../icons/SONIC2___ALF.GIF) | `SONIC2___ALF` | [00000840.VMI](00000840.VMI) | [00000840.VMS](00000840.VMS) | Aucune description |
+| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00001198.VMI](00001198.VMI) | [00001198.VMS](00001198.VMS) | vitaly/sonic:the best odnim slovom!!!!!!!!!!!!!!!! vse emblemy |
+| ![Sonic Adventure 2](../icons/SONIC2___ALF.GIF) | `SONIC2___ALF` | [00001199.VMI](00001199.VMI) | [00001199.VMS](00001199.VMS) | mnoju vyraschennyj zeljonyj chao..... |
+| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00001385.VMI](00001385.VMI) | [00001385.VMS](00001385.VMS) | Projdeno vse i za vseh! Inferno |
+| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00001681.VMI](00001681.VMI) | [00001681.VMS](00001681.VMS) | Game complete with all 180 Emblems, all characters in 2player mode, good rankings, stage GREEN HIIL ZONE (REMAKE IN 3D OF THE SONIC 1 FOR MEGA DRIVE/GENESIS) in stage select and aprox. 95 lives. |
+| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00001699.VMI](00001699.VMI) | [00001699.VMS](00001699.VMS) | NC<CURRADOR!!!!!!!    TUDO ABERTO, TODOS OS PERSONAGEN ABERTO I INCLUINDO SONIC DE FERRO E SONIC DE ORO.OK |
+| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00001915.VMI](00001915.VMI) | [00001915.VMS](00001915.VMS) | Apsoljutno polnoe prohozhdenie!!! ( Mihon ) |
+| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00002047.VMI](00002047.VMI) | [00002047.VMS](00002047.VMS) | BCE!BCE!BCE! BCE!            CAHEK |
+| ![Sonic Adventure 2](../icons/SONIC2____VM.GIF) | `SONIC2____VM` | [00002059.VMI](00002059.VMI) | [00002059.VMS](00002059.VMS) | chao |
+| ![Sonic Adventure 2](../icons/SONIC2____VM.GIF) | `SONIC2____VM` | [00002103.VMI](00002103.VMI) | [00002103.VMS](00002103.VMS) | Super Sonic Chao/Max Stats/Fast runner. By rafraf www.konsolenportal.de |
+| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00002104.VMI](00002104.VMI) | [00002104.VMS](00002104.VMS) | bom save |
+| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00002156.VMI](00002156.VMI) | [00002156.VMS](00002156.VMS) | all episodes avaliable |
+| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00002238.VMI](00002238.VMI) | [00002238.VMS](00002238.VMS) | Schlägt irgendjemand die Punkte und zeit auf City Escape? Ansonsten alles A und alle Embleme. |
+| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00002298.VMI](00002298.VMI) | [00002298.VMS](00002298.VMS) | finished, unlocked all levels |
+| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00002343.VMI](00002343.VMI) | [00002343.VMS](00002343.VMS) | 180 emblèmes, tous les nvx débloqués (green hill aussi), rangs A. jeu fini à 100% sinon plus ;) |
+| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00002351.VMI](00002351.VMI) | [00002351.VMS](00002351.VMS) | Everything but not super sonic |
+| ![Sonic Adventure 2](../icons/SONIC2___ALF.GIF) | `SONIC2___ALF` | [00002424.VMI](00002424.VMI) | [00002424.VMS](00002424.VMS) | Otimo save... Criados por mim, esses chaos sao o maximos e sao lindos de morrer .... Melhor save ja habilitado sem game shar ou code breaker.... pegue esse save e estara contente... qualquer coisa conta-te me anthony.sales@imtv.com.br MSN:valkyrie_anthony@hotmail.com Orkut:anthony rafael sales Tel: 0xx21 27086224 anthony |
+| ![Sonic Adventure 2](../icons/SONIC2___ALF.GIF) | `SONIC2___ALF` | [00002427.VMI](00002427.VMI) | [00002427.VMS](00002427.VMS) | save com um sonic um knuckles e um seff chao.... |
+| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00002440.VMI](00002440.VMI) | [00002440.VMS](00002440.VMS) | Jogo virado por Sn<L!NK> |
+| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00002633.VMI](00002633.VMI) | [00002633.VMS](00002633.VMS) | Otana Save SA2 System |
+| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00002673.VMI](00002673.VMI) | [00002673.VMS](00002673.VMS) | just testing, hero campagn finished |
+| ![Sonic Adventure 2](../icons/SONIC2____VM.GIF) | `SONIC2____VM` | [00002705.VMI](00002705.VMI) | [00002705.VMS](00002705.VMS) | chao files testing |
+| ![Sonic Adventure 2](../icons/SONIC2____VM.GIF) | `SONIC2____VM` | [00002706.VMI](00002706.VMI) | [00002706.VMS](00002706.VMS) | chao files testing |
+| ![Sonic Adventure 2](../icons/SONIC2____VM.GIF) | `SONIC2____VM` | [00002707.VMI](00002707.VMI) | [00002707.VMS](00002707.VMS) | chao files testing |
+| ![Sonic Adventure 2](../icons/SONIC2____VM.GIF) | `SONIC2____VM` | [00002708.VMI](00002708.VMI) | [00002708.VMS](00002708.VMS) | chao files testing |
+| ![Sonic Adventure 2](../icons/SONIC2____VM.GIF) | `SONIC2____VM` | [00002709.VMI](00002709.VMI) | [00002709.VMS](00002709.VMS) | chao files testing |
+| ![Sonic Adventure 2](../icons/SONIC2____VM.GIF) | `SONIC2____VM` | [00002710.VMI](00002710.VMI) | [00002710.VMS](00002710.VMS) | chao files testing |
+| ![Sonic Adventure 2](../icons/SONIC2____VM.GIF) | `SONIC2____VM` | [00002711.VMI](00002711.VMI) | [00002711.VMS](00002711.VMS) | chao files testing |
+| ![Sonic Adventure 2](../icons/SONIC2____VM.GIF) | `SONIC2____VM` | [00002712.VMI](00002712.VMI) | [00002712.VMS](00002712.VMS) | chao files testing |
+| ![Sonic Adventure 2](../icons/SONIC2___S02.GIF) | `SONIC2___S02` | [00002769.VMI](00002769.VMI) | [00002769.VMS](00002769.VMS) | last non fini seum |
+| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00002938.VMI](00002938.VMI) | [00002938.VMS](00002938.VMS) | No description |
+| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00002966.VMI](00002966.VMI) | [00002966.VMS](00002966.VMS) | Sonic Adventure 2 Save |
+| ![Sonic Adventure 2](../icons/SONIC2___ALF.GIF) | `SONIC2___ALF` | [00003083.VMI](00003083.VMI) | [00003083.VMS](00003083.VMS) | idk sc17-0 |
+| ![Sonic Adventure 2](../icons/SONIC2___S10.GIF) | `SONIC2___S10` | [00003107.VMI](00003107.VMI) | [00003107.VMS](00003107.VMS) | 180 emblemas all caracteres 100% all rank A theme of knuckles ADRIANO SILVER...>>>  Brasil msn (of_silver@hotmail.com) |
+| ![Sonic Adventure 2](../icons/SONIC2___S01.GIF) | `SONIC2___S01` | [00003130.VMI](00003130.VMI) | [00003130.VMS](00003130.VMS) | All 180 emblems, Green Hill unlocked, all A rank (including Cannon's Core) |

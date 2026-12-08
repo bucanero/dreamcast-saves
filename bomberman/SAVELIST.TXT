@@ -17,3 +17,6 @@ v17160.vmi=almost everything
 v51947.vmi=SUPER SALVE COM POUCA COISA LIBERADAMAIS E COMECO 
 boonline.VMI=All collection and all charcater design!
 BOMBMO.VMI=All unlocked.
+00000430.VMI=bomberman online save
+00001141.VMI=tudo fechado
+00001704.VMI=Bomberman Online Data

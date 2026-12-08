@@ -1,1 +1,2 @@
 v27628.vmi=The perfect save all stages available. 
+00001000.VMI=all unlocked (PAL)

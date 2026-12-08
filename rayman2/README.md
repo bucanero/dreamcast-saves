@@ -26,3 +26,11 @@ permalink: ./rayman2/
 | ![Rayman 2: The Great Escape](../icons/RAYMAN_2.MEN.GIF) | `RAYMAN_2.MEN` | [00000032.vmi](00000032.vmi) | [00000032.VMS](00000032.VMS) | Bonus Level MEN Unlocked |
 | ![Rayman 2: The Great Escape](../icons/RAYMAN_2.SPA.GIF) | `RAYMAN_2.SPA` | [00000033.vmi](00000033.vmi) | [00000033.VMS](00000033.VMS) | Bonus Level SPA Unlocked |
 | ![Rayman 2: The Great Escape](../icons/RAYMAN_2.MAR.GIF) | `RAYMAN_2.MAR` | [RAYMAN2.VMI](RAYMAN2.VMI) | [RAYMAN2.VMS](RAYMAN2.VMS) | Cool save for Rayman 2! |
+| ![Rayman 2: The Great Escape](../icons/RAYMAN_2.RAM.GIF) | `RAYMAN_2.RAM` | [00000047.VMI](00000047.VMI) | [00000047.VMS](00000047.VMS) | fini a 100% |
+| ![Rayman 2: The Great Escape](../icons/RAYMAN_2.SY_.GIF) | `RAYMAN_2.SY_` | [00000048.VMI](00000048.VMI) | [00000048.VMS](00000048.VMS) | SYSTEM FILE, nécessaire pour faire marcher la sauvegarde "jeu fini a 100%" |
+| ![Rayman 2: The Great Escape](../icons/RAYMAN_J.SEB.GIF) | `RAYMAN_J.SEB` | [00000305.VMI](00000305.VMI) | [00000305.VMS](00000305.VMS) | quasiment à la fin. |
+| ![Rayman 2: The Great Escape](../icons/RAYMAN_2.ACE.GIF) | `RAYMAN_2.ACE` | [00001197.VMI](00001197.VMI) | [00001197.VMS](00001197.VMS) | nemnogo po detski sdelana..no zato horoshij dvizhok i grafika.......... |
+| ![Rayman 2: The Great Escape](../icons/RAYMAN_2.0PI.GIF) | `RAYMAN_2.0PI` | [00001383.VMI](00001383.VMI) | [00001383.VMS](00001383.VMS) | Projdeno 67% igry. Inferno |
+| ![Rayman 2: The Great Escape](../icons/RAYMAN_2.RAM.GIF) | `RAYMAN_2.RAM` | [00002488.VMI](00002488.VMI) | [00002488.VMS](00002488.VMS) | 100% completed by SiZiOUS (http://sbibuilder.dc-france.com/) |
+| ![Rayman 2: The Great Escape](../icons/RAYMAN_2.THA.GIF) | `RAYMAN_2.THA` | [00002719.VMI](00002719.VMI) | [00002719.VMS](00002719.VMS) | jogo terminado e mais de 70% dos lums coletados |
+| ![Rayman 2: The Great Escape](../icons/RAYMAN_2.LIK.GIF) | `RAYMAN_2.LIK` | [00003167.VMI](00003167.VMI) | [00003167.VMS](00003167.VMS) | 60.3% Por SnLINKBR |

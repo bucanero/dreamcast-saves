@@ -26,3 +26,4 @@ permalink: ./marinefish/
 | ![Sega Marine Fishing](../icons/MARINE_F.SYS.GIF) | `MARINE_F.SYS` | [v52833.vmi](v52833.vmi) | [v52833.VMS](v52833.VMS) | 200 plus items with the dog unlocked.  |
 | ![Sega Marine Fishing](../icons/MARINE_F.SYS.GIF) | `MARINE_F.SYS` | [v21653.vmi](v21653.vmi) | [v21653.VMS](v21653.VMS) | 156 items   |
 | ![Sega Marine Fishing](../icons/MARINE_F.SYS.GIF) | `MARINE_F.SYS` | [v69853.vmi](v69853.vmi) | [v69853.VMS](v69853.VMS) | 50+ items 2 new stages beggining aquarium  |
+| ![Sega Marine Fishing](../icons/MARINE_F.SYS.GIF) | `MARINE_F.SYS` | [00002240.VMI](00002240.VMI) | [00002240.VMS](00002240.VMS) | mnogo veshey |

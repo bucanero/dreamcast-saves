@@ -18,3 +18,4 @@ permalink: ./worm/
 | ![Worms Armageddon](../icons/ARMAGEDDONDC.GIF) | `ARMAGEDDONDC` | [v77302.vmi](v77302.vmi) | [v77302.VMS](v77302.VMS) | I am at a very high level with most training compleated. Use the name FREAKS  |
 | ![Worms Armageddon](../icons/ARMAGEDDONDC.GIF) | `ARMAGEDDONDC` | [v58500.vmi](v58500.vmi) | [v58500.VMS](v58500.VMS) | Up to bonus 6, mission 30, deathmatch 20.GREAT SAVE!!!  |
 | ![Worms Armageddon](../icons/ARMAGEDDONDC.GIF) | `ARMAGEDDONDC` | [00000585.vmi](00000585.vmi) | [00000585.VMS](00000585.VMS) | up to level 6, i think  |
+| ![Worms Armageddon](../icons/ARMAGEDDONDC.GIF) | `ARMAGEDDONDC` | [00002968.VMI](00002968.VMI) | [00002968.VMS](00002968.VMS) | Worms Armageddon |
