@@ -1,3 +1,6 @@
 v39669.vmi=has most secret players unlocked, championship modes unlocked, secret stuff unlocked 
 v34644.vmi=custom wrestlers created for ECW 
 v96747.vmi=ecw tv title is open 
+00000007.VMI=Cariere
+00000008.VMI=PLEINS DE NOUVEAUX PERSOS (environ 95% du jeu terminé)
+00001622.VMI=ot alexeja

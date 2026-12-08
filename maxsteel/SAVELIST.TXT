@@ -6,3 +6,5 @@ v7955.vmi=Almost half of the game is complete.
 v34812.vmi=Check out my favourite part of the game! 
 v18431.vmi=level protox B 
 v33878.vmi=preparate para pelear con tu ultimo enemigo 
+00001800.VMI=Nc<CURRADOR! esse save e o ultimo estagio do game.Ass.Andinho e Raquel
+00001801.VMI=Nc<CURRADOR! save opcoes. Ass:Ander e Kel

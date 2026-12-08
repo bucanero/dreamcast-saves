@@ -5,3 +5,5 @@ v59944.vmi=All cars and all championships open, and you can put your name as dri
 v97468.vmi=Everything clear: Arcade, v-rally trophy, championship,{european, world, expert}.All bonus cars and the stunning fullmotion video unlocked,{press the A button in the last bonus car, in the progression screen, to see it}. 
 v93443.vmi=All levels beaten, all cars attained. AND, as a VERY special bonus, a quite long movie of rally driver Ari Vatanen driving the Peugeot 405 T 16 up Pikes Peaks. The year is 1988. If you are a rally fan, then you LOVE this footage!!! 
 v91867.vmi=First two levels of each mode beaten and six cars unlocked. All tracks available to race in time trial mode. 
+00000758.VMI=All cars and the movie of PEUGEOT 405.
+00000952.VMI=all tracks,all cars   free.

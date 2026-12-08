@@ -23,3 +23,6 @@ permalink: ./rsrogue/
 | ![Rainbow Six: Rogue Spear](../icons/ROGUE_SP.CM2.GIF) | `ROGUE_SP.CM2` | [v43123.vmi](v43123.vmi) | [v43123.VMS](v43123.VMS) | Aztec Palace : ALL OPERATIVES  |
 | ![Rainbow Six: Rogue Spear](../icons/ROGUE_SP.CM2.GIF) | `ROGUE_SP.CM2` | [v32645.vmi](v32645.vmi) | [v32645.VMS](v32645.VMS) | high level. all characters still alive  |
 | ![Rainbow Six: Rogue Spear](../icons/ROGUE_SP.CM2.GIF) | `ROGUE_SP.CM2` | [v38922.vmi](v38922.vmi) | [v38922.VMS](v38922.VMS) | Mission 4  |
+| ![Rainbow Six: Rogue Spear](../icons/ROGUE_SP.CM2.GIF) | `ROGUE_SP.CM2` | [00001104.VMI](00001104.VMI) | [00001104.VMS](00001104.VMS) | All Missions Including Urban Ops Completed |
+| ![Rainbow Six: Rogue Spear](../icons/ROGUE_SP.CM2.GIF) | `ROGUE_SP.CM2` | [00001275.VMI](00001275.VMI) | [00001275.VMS](00001275.VMS) | all unlocked |
+| ![Rainbow Six: Rogue Spear](../icons/ROGUE_SP.CM2.GIF) | `ROGUE_SP.CM2` | [00001671.VMI](00001671.VMI) | [00001671.VMS](00001671.VMS) | rock roll o leandro de oliveira e o cara hevy metal |

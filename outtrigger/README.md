@@ -21,3 +21,6 @@ permalink: ./outtrigger/
 | ![Outtrigger](../icons/OUTTRIGR.SYS.GIF) | `OUTTRIGR.SYS` | [v4846.vmi](v4846.vmi) | [v4846.VMS](v4846.VMS) | All missions complete, all characters unlocked, and all weapons available.  |
 | ![Outtrigger](../icons/OUTTRIGR.SYS.GIF) | `OUTTRIGR.SYS` | [OUT_EURO.VMI](OUT_EURO.VMI) | [OUT_EURO.VMS](OUT_EURO.VMS) | Cool save for Outtrigger! |
 | ![Outtrigger](../icons/OUTTRIGR.SYS.GIF) | `OUTTRIGR.SYS` | [OUTTRIGR.VMI](OUTTRIGR.VMI) | [OUTTRIGR.VMS](OUTTRIGR.VMS) | All unlocked. |
+| ![Outtrigger](../icons/OUTTRIGR.SYS.GIF) | `OUTTRIGR.SYS` | [00000949.VMI](00000949.VMI) | [00000949.VMS](00000949.VMS) | all mission mode     free |
+| ![Outtrigger](../icons/OUTTRIGR.SYS.GIF) | `OUTTRIGR.SYS` | [00002859.VMI](00002859.VMI) | [00002859.VMS](00002859.VMS) | All characters unlocked, all extra costume, stages and weapons also. [Rolly - www.sega.prv.pl] |
+| ![Outtrigger](../icons/OUTTRIGR.SYS.GIF) | `OUTTRIGR.SYS` | [00002958.VMI](00002958.VMI) | [00002958.VMS](00002958.VMS) | Outtrigger save |

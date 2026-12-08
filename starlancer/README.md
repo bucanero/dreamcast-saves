@@ -22,3 +22,8 @@ permalink: ./starlancer/
 | ![Star Lancer](../icons/STARLANCER01.GIF) | `STARLANCER01` | [v71448.vmi](v71448.vmi) | [v71448.VMS](v71448.VMS) | Level 22 with almost every medal on normal difficulty.  |
 | ![Star Lancer](../icons/STARLANCER18.GIF) | `STARLANCER18` | [v92486.vmi](v92486.vmi) | [v92486.VMS](v92486.VMS) | Level 18 and a bunch of great ships and weapons.  |
 | ![Star Lancer](../icons/STARLANCER01.GIF) | `STARLANCER01` | [v94839.vmi](v94839.vmi) | [v94839.VMS](v94839.VMS) | Level 7   |
+| ![Star Lancer](../icons/STARLANCER00.GIF) | `STARLANCER00` | [00000598.VMI](00000598.VMI) | [00000598.VMS](00000598.VMS) | mission 5 by: h0Zt[DL] |
+| ![Star Lancer](../icons/STARLANCER03.GIF) | `STARLANCER03` | [00000599.VMI](00000599.VMI) | [00000599.VMS](00000599.VMS) | mission 7 by: h0Zt[DL] |
+| ![Star Lancer](../icons/STARLANCER00.GIF) | `STARLANCER00` | [00001260.VMI](00001260.VMI) | [00001260.VMS](00001260.VMS) | 23 missija from Nightman |
+| ![Star Lancer](../icons/STARLANCER00.GIF) | `STARLANCER00` | [00001436.VMI](00001436.VMI) | [00001436.VMS](00001436.VMS) | 14 missija                 by; Rudolf |
+| ![Star Lancer](../icons/STARLANCER01.GIF) | `STARLANCER01` | [00002316.VMI](00002316.VMI) | [00002316.VMS](00002316.VMS) | Mission 2 |

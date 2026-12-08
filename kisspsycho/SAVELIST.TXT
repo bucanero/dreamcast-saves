@@ -6,3 +6,4 @@ v25392.vmi=All characters complete. only have to complete the "nightmare" stage 
 v55188.vmi=Completed star bearer, beast king, started on celestial. 
 v15003.vmi=Kiss psycho circus: all weapons for star child and beginnig on cat man  
 KISSPC.VMI=All stages.
+00001841.VMI=1 dyadya PETYA proyden

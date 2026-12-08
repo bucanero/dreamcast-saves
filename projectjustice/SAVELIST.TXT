@@ -9,3 +9,6 @@ v70669.vmi=Almost all characters unlocked (only two are missing) and all the end
 school01.VMI=JP Save! All Open!
 schoolus.VMI=US Save! All Open!
 PJUSTEUR.VMI=Euro Save! All Open!
+00001572.VMI=Fully unlocked
+00001985.VMI=All secrets open
+00002835.VMI=All characters unlocked. All endings unlocked. All omake unlocked. A save that actually works! This game has a PROTECTED save format. The protection of my save is intact and can be copied over to any Dreamcast without a problem and still work.

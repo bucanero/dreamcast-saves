@@ -1,0 +1,3 @@
+00001454.VMI=ostalnie nizhe
+00001455.VMI=ostalnie nizhe
+00001456.VMI=ostalnie nizhe

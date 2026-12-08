@@ -21,3 +21,5 @@ permalink: ./coasterworks/
 | ![Coaster Works](../icons/COASTER1_001.GIF) | `COASTER1_001` | [v35815.vmi](v35815.vmi) | [v35815.VMS](v35815.VMS) | This file has all of the 5 stages done with kick @ss coasters.  You can have fun with the secret stage.  |
 | ![Coaster Works](../icons/COASTER1_001.GIF) | `COASTER1_001` | [v13052.vmi](v13052.vmi) | [v13052.VMS](v13052.VMS) | Levels 1-5 Completed, plus a Coaster In Level 6  |
 | ![Coaster Works](../icons/COASTER1_001.GIF) | `COASTER1_001` | [v13912.vmi](v13912.vmi) | [v13912.VMS](v13912.VMS) | Levels 1-4 passed.  |
+| ![Coaster Works](../icons/COASTER1_001.GIF) | `COASTER1_001` | [00001053.VMI](00001053.VMI) | [00001053.VMS](00001053.VMS) | All Levels Open  (1-6) |
+| ![Coaster Works](../icons/COASTER1_001.GIF) | `COASTER1_001` | [00001631.VMI](00001631.VMI) | [00001631.VMS](00001631.VMS) | vsyo proydeno |

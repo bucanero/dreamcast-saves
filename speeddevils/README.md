@@ -18,3 +18,4 @@ permalink: ./speeddevils/
 | ![Speed Devils](../icons/SPEEDDEV.DAT.GIF) | `SPEEDDEV.DAT` | [v28307.vmi](v28307.vmi) | [v28307.VMS](v28307.VMS) | All classes, more than 2,000,000, and the mystery car unlocked.  |
 | ![Speed Devils](../icons/SPEEDDEV.DAT.GIF) | `SPEEDDEV.DAT` | [v24161.vmi](v24161.vmi) | [v24161.VMS](v24161.VMS) | its about having it all.  |
 | ![Speed Devils](../icons/SPEEDDEV.DAT.GIF) | `SPEEDDEV.DAT` | [00000490.vmi](00000490.vmi) | [00000490.VMS](00000490.VMS) | Speed Devils Data File with all four classes open, all cars except Mystere purchased, level #2 acceleration, speed, brakes, nitro, armor, and radar jammer, most trophies and banners won, minimum of $500,000 cash per class.  |
+| ![Speed Devils](../icons/SPEEDDEV.DAT.GIF) | `SPEEDDEV.DAT` | [00000253.VMI](00000253.VMI) | [00000253.VMS](00000253.VMS) | Toutes les courses et toutes les voitures (ainsi que Driver X) |

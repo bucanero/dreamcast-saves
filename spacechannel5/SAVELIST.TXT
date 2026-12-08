@@ -8,3 +8,7 @@ v62695.vmi=level 4 with 86%
 v53161.vmi=100% COMPLETED & EXTRA MODE CLEARED AND PROFILE UNLOCKED 
 v61335.vmi=This will start you out on level 3. 
 space5jp.VMI=Best Save! Everything Unlocked
+00000042.VMI=fini a 100% special Ulala dispo
+00000853.VMI=100% Rateing, All Profiles Unlocked
+00001653.VMI=last stage/extra mode/100%
+00003132.VMI=Empacado na nona fase Sn<L!NK>BR

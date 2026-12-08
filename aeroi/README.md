@@ -26,3 +26,4 @@ permalink: ./aeroi/
 | ![Aero Dancing](../icons/AERODANI.E00.GIF) | `AERODANI.E00` | [aeroie12.VMI](aeroie12.VMI) | [aeroie12.VMS](aeroie12.VMS) | Emblem Date 13 |
 | ![Aero Dancing](../icons/AERODANI.E01.GIF) | `AERODANI.E01` | [aeroie13.VMI](aeroie13.VMI) | [aeroie13.VMS](aeroie13.VMS) | Emblem Date 14 |
 | ![Aero Dancing](../icons/AERODANI.E02.GIF) | `AERODANI.E02` | [aeroie14.VMI](aeroie14.VMI) | [aeroie14.VMS](aeroie14.VMS) | Emblem Date 15 |
+| ![Aero Dancing](../icons/AERODANI.SYS.GIF) | `AERODANI.SYS` | [00001160.VMI](00001160.VMI) | [00001160.VMS](00001160.VMS) | O mais completo. Cassio |

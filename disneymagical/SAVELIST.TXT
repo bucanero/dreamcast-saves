@@ -5,3 +5,4 @@ v35455.vmi=102% is going.
 v80612.vmi=All three hidden characters, bonus track. Good times on time trials. 
 v34869.vmi=Everything open, bonus track, all characters. At 139% 
 v53567.vmi=Everything including extra characters and tracks. 
+00000521.VMI=jeu terminer a 103% ciao ramza

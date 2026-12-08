@@ -21,3 +21,4 @@ permalink: ./dynamitecop/
 | ![Dynamite Cop](../icons/D_COP_US.REC.GIF) | `D_COP_US.REC` | [00000728.vmi](00000728.vmi) | [00000728.VMS](00000728.VMS) | Dynamite Cop "Combat File" with detonator pack and mission #1 completed.  |
 | ![Dynamite Cop](../icons/DDEKA2DC.REC.GIF) | `DDEKA2DC.REC` | [kuaida2.VMI](kuaida2.VMI) | [kuaida2.VMS](kuaida2.VMS) | Perfect Save! Everything Unlocked! |
 | ![Dynamite Cop](../icons/D_COP_US.TRI.GIF) | `D_COP_US.TRI` | [DET_PACK.VMI](DET_PACK.VMI) | [DET_PACK.VMS](DET_PACK.VMS) | Dynamite Cop Detonator Pack. |
+| ![Dynamite Cop](../icons/D_COP_PL.REC.GIF) | `D_COP_PL.REC` | [00000144.VMI](00000144.VMI) | [00000144.VMS](00000144.VMS) | jusqu'au niveau "showdown" |

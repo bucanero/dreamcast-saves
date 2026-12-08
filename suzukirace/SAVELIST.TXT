@@ -8,3 +8,4 @@ v55275.vmi=session 4 opened
 v19512.vmi=OPENING ALL SECRETS 
 00000727.vmi=Suzuki Alstare Extreme Racing with novice session #1 completed. 
 SUZUKI.VMI=All unlocked.
+00002088.VMI=done

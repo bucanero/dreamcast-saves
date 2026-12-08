@@ -1,2 +1,3 @@
 XIFENG01.VMI=Start with 999999 Money!
 XIFENG02.VMI=The Latest Save!
+00002797.VMI=Save near final Boss. Lots of money and rare items. Cyrano LV. 78.

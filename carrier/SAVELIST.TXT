@@ -9,3 +9,4 @@ v16562.vmi=Starts the game with Jack in a different costume.
 v666.vmi=FINAL STAGE WITH ALL ARMOL... 
 00000812.vmi=Last save for Jack before ending. 
 CARRIER.VMI=Perfect Save! All Secret Unlocked!
+00001703.VMI=jeu terminer avec   jack et jessifer     @+ ramza

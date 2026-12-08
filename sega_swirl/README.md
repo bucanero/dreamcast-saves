@@ -38,3 +38,5 @@ permalink: ./sega_swirl/
 | ![Sega Swirl](../icons/SWIRL_HS.SYS.GIF) | `SWIRL_HS.SYS` | [v87760.vmi](v87760.vmi) | [v87760.VMS](v87760.VMS) | my high score  |
 | ![Sega Swirl](../icons/SWIRL_HS.SYS.GIF) | `SWIRL_HS.SYS` | [00000692.vmi](00000692.vmi) | [00000692.VMS](00000692.VMS) | Swirl hi-scores  |
 | ![Sega Swirl](../icons/ICONDATA_VMS.GIF) | `ICONDATA_VMS` | [SWIRL.VMI](SWIRL.VMI) | [SWIRL.VMS](SWIRL.VMS) | SEGA Swirl VMU icon. |
+| ![Sega Swirl](../icons/SWIRL_HS.SYS.GIF) | `SWIRL_HS.SYS` | [00001542.VMI](00001542.VMI) | [00001542.VMS](00001542.VMS) | hi-scores up to level 8 [33972] |
+| ![Sega Swirl](../icons/SWIRL_HS.SYS.GIF) | `SWIRL_HS.SYS` | [00003169.VMI](00003169.VMI) | [00003169.VMS](00003169.VMS) | segaswirl full upload! |

@@ -27,3 +27,8 @@ permalink: ./airforcedelta/
 | ![Air Force Delta](../icons/AIRFORCE.001.GIF) | `AIRFORCE.001` | [v85446.vmi](v85446.vmi) | [v85446.VMS](v85446.VMS) | This is a special saved file with infinite missiles, custom hud colour option, all planes including sea harriers and the special one EE LIGHTNING. don't forget to fly F22 RAPTOR.  |
 | ![Air Force Delta](../icons/AIRFORCE.001.GIF) | `AIRFORCE.001` | [v27367.vmi](v27367.vmi) | [v27367.VMS](v27367.VMS) | EVERYTHING UNLOCKED!!!  |
 | ![Air Force Delta](../icons/AIRFORCE.001.GIF) | `AIRFORCE.001` | [v74019.vmi](v74019.vmi) | [v74019.VMS](v74019.VMS) | completo menos un avion  |
+| ![Air Force Delta](../icons/AF_DELTA.SYS.GIF) | `AF_DELTA.SYS` | [00000427.VMI](00000427.VMI) | [00000427.VMS](00000427.VMS) | tons of $$$$$$$               by:BrazilBoy |
+| ![Air Force Delta](../icons/AIRFORCE.001.GIF) | `AIRFORCE.001` | [00001574.VMI](00001574.VMI) | [00001574.VMS](00001574.VMS) | NAVARRO FERREIRA BRAZIL |
+| ![Air Force Delta](../icons/AIRFORCE.SYS.GIF) | `AIRFORCE.SYS` | [00001929.VMI](00001929.VMI) | [00001929.VMS](00001929.VMS) | All aircrafts{but N1}                                 Zaptos. |
+| ![Air Force Delta](../icons/AIRFORCE.SYS.GIF) | `AIRFORCE.SYS` | [00001930.VMI](00001930.VMI) | [00001930.VMS](00001930.VMS) | sys. fail . |
+| ![Air Force Delta](../icons/AIRFORCE.001.GIF) | `AIRFORCE.001` | [00001931.VMI](00001931.VMI) | [00001931.VMS](00001931.VMS) | Eshe odin fail ( polnoe prohozhdenie i vse samolety ) k tomu , chto nahoditsja vnizu . Skachai na VMU oba etih faila i vse budet kruto ! |

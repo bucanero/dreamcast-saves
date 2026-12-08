@@ -15,3 +15,7 @@ v77348.vmi=SECRET CHARACTERS IN LEVEL 32 + SUPER BISON (HOLD START IN M.BISON & 
 v56085.vmi=Strong characters and a gold. Evil Ryu too! 
 v27946.vmi=This Save have a ken ism lv32 with 6GDand Ryu ism lv31 with 3GD 
 sfz3best.VMI=Perfect Save! All Secret Open!
+00000683.VMI=All unlocked.
+00000684.VMI=World tour save.
+00002629.VMI=Otana Save SFA3 System
+00002632.VMI=Otana Save SFA3 World Tour

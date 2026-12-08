@@ -21,3 +21,6 @@ permalink: ./projectjustice/
 | ![Project Justice](../icons/MJUSTICE_SYS.GIF) | `MJUSTICE_SYS` | [school01.VMI](school01.VMI) | [school01.VMS](school01.VMS) | JP Save! All Open! |
 | ![Project Justice](../icons/PJUSTICE_SYS.GIF) | `PJUSTICE_SYS` | [schoolus.VMI](schoolus.VMI) | [schoolus.VMS](schoolus.VMS) | US Save! All Open! |
 | ![Project Justice](../icons/PJUSTICE_SYS.GIF) | `PJUSTICE_SYS` | [PJUSTEUR.VMI](PJUSTEUR.VMI) | [PJUSTEUR.VMS](PJUSTEUR.VMS) | Euro Save! All Open! |
+| ![Project Justice](../icons/PJUSTICE_SYS.GIF) | `PJUSTICE_SYS` | [00001572.VMI](00001572.VMI) | [00001572.VMS](00001572.VMS) | Fully unlocked |
+| ![Project Justice](../icons/MJUSTICE_SYS.GIF) | `MJUSTICE_SYS` | [00001985.VMI](00001985.VMI) | [00001985.VMS](00001985.VMS) | All secrets open |
+| ![Project Justice](../icons/PJUSTICE_SYS.GIF) | `PJUSTICE_SYS` | [00002835.VMI](00002835.VMI) | [00002835.VMS](00002835.VMS) | All characters unlocked. All endings unlocked. All omake unlocked. A save that actually works! This game has a PROTECTED save format. The protection of my save is intact and can be copied over to any Dreamcast without a problem and still work. |

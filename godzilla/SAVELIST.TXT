@@ -1,1 +1,2 @@
 GODZILLA.VMI=Hidden characters opened
+00001283.VMI=All characters unlocked Otaking <mog_san@tin.it>

@@ -9,3 +9,7 @@ v65162.vmi=All Strikers are in Level 3(MAX) with Daimon, Billy, Yamazaki, Kyo SP
 v70036.vmi=A score up to 800 and all strikers in justice and dark versions(also with gai and syo)!!! 
 v62523.vmi=You'll have verything you can get in this game (all straikers, characters, and full straikers levels). 
 v75278.vmi=[Japanese] ALL SECRETS OPEN & SECRETS ENDING  
+00000675.VMI=All strikers.
+00001159.VMI=By:HADES -All strikers -SYO and GUY
+00002380.VMI=dc
+00002793.VMI=More than 80 hours of play. Lots of fights. Extra and hidden Strikers open (LV.3 and Dark). [Rolly - www.sega.prv.pl]

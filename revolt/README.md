@@ -17,3 +17,6 @@ permalink: ./revolt/
 | ![Re-Volt](../icons/REVOLTDC.SAV.GIF) | `REVOLTDC.SAV` | [v54542.vmi](v54542.vmi) | [v54542.VMS](v54542.VMS) | All cars, tracks, and hidden game features have been unlocked (or most of them)   |
 | ![Re-Volt](../icons/REVOLTDC.SAV.GIF) | `REVOLTDC.SAV` | [00000588.vmi](00000588.vmi) | [00000588.VMS](00000588.VMS) | All the cars and tracks  |
 | ![Re-Volt](../icons/REVOLTDC.SAV.GIF) | `REVOLTDC.SAV` | [v63092.vmi](v63092.vmi) | [v63092.VMS](v63092.VMS) | 100% done |
+| ![Re-Volt](../icons/REVOLTDC.SAV.GIF) | `REVOLTDC.SAV` | [00001111.VMI](00001111.VMI) | [00001111.VMS](00001111.VMS) | All Unlocked |
+| ![Re-Volt](../icons/REVOLTDC.SAV.GIF) | `REVOLTDC.SAV` | [00001651.VMI](00001651.VMI) | [00001651.VMS](00001651.VMS) | 90% unlocked (san)>> |
+| ![Re-Volt](../icons/REVOLTDC.X04.GIF) | `REVOLTDC.X04` | [00001875.VMI](00001875.VMI) | [00001875.VMS](00001875.VMS) | a self made Track. more will come :) greetz _terror |

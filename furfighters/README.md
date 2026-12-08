@@ -19,3 +19,5 @@ permalink: ./furfighters/
 | ![Fur Fighters](../icons/FUR_FIGHTERS.GIF) | `FUR_FIGHTERS` | [v47052.vmi](v47052.vmi) | [v47052.VMS](v47052.VMS) | Have all weapons  |
 | ![Fur Fighters](../icons/FUR_FIGHTERS.GIF) | `FUR_FIGHTERS` | [v5903.vmi](v5903.vmi) | [v5903.VMS](v5903.VMS) | Have all tokens  |
 | ![Fur Fighters](../icons/FUR_FIGHTERS.GIF) | `FUR_FIGHTERS` | [v28135.vmi](v28135.vmi) | [v28135.VMS](v28135.VMS) | Infinite Health  |
+| ![Fur Fighters](../icons/FUR_FIGHTERS.GIF) | `FUR_FIGHTERS` | [00001073.VMI](00001073.VMI) | [00001073.VMS](00001073.VMS) | Game Complete With Most Secrets Open |
+| ![Fur Fighters](../icons/FUR_FIGHTERS.GIF) | `FUR_FIGHTERS` | [00002289.VMI](00002289.VMI) | [00002289.VMS](00002289.VMS) | all cheats unlocked/2005 tokens |

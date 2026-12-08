@@ -16,3 +16,5 @@ permalink: ./heavymetal/
 | ![Heavy Metal: Geomatrix](../icons/HEAVYMTL.SYS.GIF) | `HEAVYMTL.SYS` | [v93134.vmi](v93134.vmi) | [v93134.VMS](v93134.VMS) | chaosmatrix completo e muito mais SOU Eu Mesmo BIM  |
 | ![Heavy Metal: Geomatrix](../icons/HEAVYMTL.SYS.GIF) | `HEAVYMTL.SYS` | [v77137.vmi](v77137.vmi) | [v77137.VMS](v77137.VMS) | Chaosmatrix completo  |
 | ![Heavy Metal: Geomatrix](../icons/HEAVYMTL.SYS.GIF) | `HEAVYMTL.SYS` | [v22716.vmi](v22716.vmi) | [v22716.VMS](v22716.VMS) | All CHAOSMATRIX levels!.. Todos los niveles CHAOSMATRIX!.  |
+| ![Heavy Metal: Geomatrix](../icons/HEAVYMTL.SYS.GIF) | `HEAVYMTL.SYS` | [00001156.VMI](00001156.VMI) | [00001156.VMS](00001156.VMS) | By:HADES All clear! |
+| ![Heavy Metal: Geomatrix](../icons/HEAVYMTL.SYS.GIF) | `HEAVYMTL.SYS` | [00001638.VMI](00001638.VMI) | [00001638.VMS](00001638.VMS) | Jogo zerado.Por Sn<L!NK |

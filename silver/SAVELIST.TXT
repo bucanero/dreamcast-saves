@@ -12,3 +12,4 @@ v760.vmi=Save withs all orbs. All wepons, all specials. On end of the game
 v17633.vmi=Battle with Silver. 
 v259.vmi=Skip straight to the last battle with Apocolypse. 
 v90565.vmi=right after you kill fuge 
+00001672.VMI=START GAME WITH  MUCH GOLD.

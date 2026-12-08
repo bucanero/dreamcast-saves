@@ -19,3 +19,5 @@ permalink: ./powerstone/
 | ![Power Stone](../icons/POWSTONE_DAT.GIF) | `POWSTONE_DAT` | [v72823.vmi](v72823.vmi) | [v72823.VMS](v72823.VMS) | Perfect Save Press L to taunt Energy re-fill between battles: off  |
 | ![Power Stone](../icons/POWSTONE_DAT.GIF) | `POWSTONE_DAT` | [00000033.vmi](00000033.vmi) | [00000033.VMS](00000033.VMS) | Everything complete, all pages opened.  |
 | ![Power Stone](../icons/POWSTONE_DAT.GIF) | `POWSTONE_DAT` | [PSTONE1.VMI](PSTONE1.VMI) | [PSTONE1.VMS](PSTONE1.VMS) | Perfect Save! All secret open! |
+| ![Power Stone](../icons/POWSTONE_DAT.GIF) | `POWSTONE_DAT` | [00000241.VMI](00000241.VMI) | [00000241.VMS](00000241.VMS) | Toutes les arènes (ainsi que les 3 mini-jeux) |
+| ![Power Stone](../icons/POWSTONE_DAT.GIF) | `POWSTONE_DAT` | [00002526.VMI](00002526.VMI) | [00002526.VMS](00002526.VMS) | MosMost things unlocked..EEM |

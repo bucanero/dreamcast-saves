@@ -19,3 +19,7 @@ permalink: ./toycommander/
 | ![Toy Commander](../icons/TOY_COMM.JAC.GIF) | `TOY_COMM.JAC` | [v29600.vmi](v29600.vmi) | [v29600.VMS](v29600.VMS) | all is done. have fun in multiplayers!!!  |
 | ![Toy Commander](../icons/TOY_COMM.STE.GIF) | `TOY_COMM.STE` | [v33538.vmi](v33538.vmi) | [v33538.VMS](v33538.VMS) | all levels complete  |
 | ![Toy Commander](../icons/TOY_COMM.JAC.GIF) | `TOY_COMM.JAC` | [00000621.vmi](00000621.vmi) | [00000621.VMS](00000621.VMS) | Completely Beaten  |
+| ![Toy Commander](../icons/TOY_COMM.THD.GIF) | `TOY_COMM.THD` | [00000258.VMI](00000258.VMI) | [00000258.VMS](00000258.VMS) | Tous les niveaux complйtйs |
+| ![Toy Commander](../icons/TOY_COMM.POL.GIF) | `TOY_COMM.POL` | [00002050.VMI](00002050.VMI) | [00002050.VMS](00002050.VMS) | game finished. |
+| ![Toy Commander](../icons/TOY_COMM.GOD.GIF) | `TOY_COMM.GOD` | [00002160.VMI](00002160.VMI) | [00002160.VMS](00002160.VMS) | хороший сейв.открыта спальня |
+| ![Toy Commander](../icons/TOY_COMM.THD.GIF) | `TOY_COMM.THD` | [00002493.VMI](00002493.VMI) | [00002493.VMS](00002493.VMS) | Completed game. By SiZiOUS (http://sbibuilder.dc-france.com/) |

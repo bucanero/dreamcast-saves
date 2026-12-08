@@ -20,3 +20,9 @@ permalink: ./18wheeler/
 | ![18 Wheeler: Pro American Trucker](../icons/18WHDATA.SYS.GIF) | `18WHDATA.SYS` | [v78825.vmi](v78825.vmi) | [v78825.VMS](v78825.VMS) | completed 1 stage  |
 | ![18 Wheeler: Pro American Trucker](../icons/18WHDATA.SYS.GIF) | `18WHDATA.SYS` | [18LUN.VMI](18LUN.VMI) | [18LUN.VMS](18LUN.VMS) | Perfect Save! All Secret Unlocked! |
 | ![18 Wheeler: Pro American Trucker](../icons/18WHDATA.SYS.GIF) | `18WHDATA.SYS` | [v61567.vmi](v61567.vmi) | [v61567.VMS](v61567.VMS) | todos as fazes abertas e todos os caminhoes  |
+| ![18 Wheeler: Pro American Trucker](../icons/18WHDATA.SYS.GIF) | `18WHDATA.SYS` | [00000493.VMI](00000493.VMI) | [00000493.VMS](00000493.VMS) | completo             divoncir@pop.com.br |
+| ![18 Wheeler: Pro American Trucker](../icons/18WHDATA.SYS.GIF) | `18WHDATA.SYS` | [00000549.VMI](00000549.VMI) | [00000549.VMS](00000549.VMS) | save jap (new truck.all parking finish) @+ ramza |
+| ![18 Wheeler: Pro American Trucker](../icons/18WHDATA.SYS.GIF) | `18WHDATA.SYS` | [00001854.VMI](00001854.VMI) | [00001854.VMS](00001854.VMS) | game completed |
+| ![18 Wheeler: Pro American Trucker](../icons/18WHDATA.SYS.GIF) | `18WHDATA.SYS` | [00001862.VMI](00001862.VMI) | [00001862.VMS](00001862.VMS) | Game completed Hidden character is playable. |
+| ![18 Wheeler: Pro American Trucker](../icons/18WHDATA.SYS.GIF) | `18WHDATA.SYS` | [00002083.VMI](00002083.VMI) | [00002083.VMS](00002083.VMS) | done |
+| ![18 Wheeler: Pro American Trucker](../icons/18WHDATA.SYS.GIF) | `18WHDATA.SYS` | [00002595.VMI](00002595.VMI) | [00002595.VMS](00002595.VMS) | all clear |

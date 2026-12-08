@@ -24,3 +24,4 @@ permalink: ./silver/
 | ![Silver](../icons/_SILVER_.003.GIF) | `_SILVER_.003` | [v17633.vmi](v17633.vmi) | [v17633.VMS](v17633.VMS) | Battle with Silver.  |
 | ![Silver](../icons/_SILVER_.002.GIF) | `_SILVER_.002` | [v259.vmi](v259.vmi) | [v259.VMS](v259.VMS) | Skip straight to the last battle with Apocolypse.  |
 | ![Silver](../icons/_SILVER_.001.GIF) | `_SILVER_.001` | [v90565.vmi](v90565.vmi) | [v90565.VMS](v90565.VMS) | right after you kill fuge  |
+| ![Silver](../icons/_SILVER_.001.GIF) | `_SILVER_.001` | [00001672.VMI](00001672.VMI) | [00001672.VMS](00001672.VMS) | START GAME WITH  MUCH GOLD. |

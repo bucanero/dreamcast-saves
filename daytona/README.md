@@ -22,3 +22,9 @@ permalink: ./daytona/
 | ![Daytona USA](../icons/DAYTONA__CNF.GIF) | `DAYTONA__CNF` | [v13379.vmi](v13379.vmi) | [v13379.VMS](v13379.VMS) | [Japanese] ALL UNLOCKED.  |
 | ![Daytona USA](../icons/DAYTONA__CNF.GIF) | `DAYTONA__CNF` | [v77273.vmi](v77273.vmi) | [v77273.VMS](v77273.VMS) | [Japanese] Two news cars and a high score.  |
 | ![Daytona USA](../icons/DAYTONA__CNF.GIF) | `DAYTONA__CNF` | [dusa2001.VMI](dusa2001.VMI) | [dusa2001.VMS](dusa2001.VMS) | Perfect Save |
+| ![Daytona USA](../icons/DAYTONA__CNF.GIF) | `DAYTONA__CNF` | [00000345.VMI](00000345.VMI) | [00000345.VMS](00000345.VMS) | All Cars Unlocked |
+| ![Daytona USA](../icons/DAYTONA__R00.GIF) | `DAYTONA__R00` | [00000462.VMI](00000462.VMI) | [00000462.VMS](00000462.VMS) | Dinosaur cannion replay 4 laps. manual falcom |
+| ![Daytona USA](../icons/DAYTONA__CNF.GIF) | `DAYTONA__CNF` | [00000606.VMI](00000606.VMI) | [00000606.VMS](00000606.VMS) | All secret cars by:BrazilBoy |
+| ![Daytona USA](../icons/DAYTONA__CNF.GIF) | `DAYTONA__CNF` | [00001058.VMI](00001058.VMI) | [00001058.VMS](00001058.VMS) | 1st & 2nd Championship completed & 1 Extra Car Unlocked |
+| ![Daytona USA](../icons/DAYTONA__CNF.GIF) | `DAYTONA__CNF` | [00001881.VMI](00001881.VMI) | [00001881.VMS](00001881.VMS) | all cars and good scores by rafraf |
+| ![Daytona USA](../icons/DAYTONA__CNF.GIF) | `DAYTONA__CNF` | [00002057.VMI](00002057.VMI) | [00002057.VMS](00002057.VMS) | daytona |

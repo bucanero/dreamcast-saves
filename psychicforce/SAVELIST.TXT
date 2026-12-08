@@ -7,3 +7,4 @@ v16199.vmi=Has wong keith burn unlocked!!!
 v10468.vmi=OPENING SECRET MODE & CHARACTER 
 00000035.vmi=Wong opened 
 P2012.VMI=Perfect Save! All Secret Open!
+00001101.VMI=All Characters Unlocked

@@ -1,1 +1,3 @@
 v78823.vmi=Has Rai-on, and Kaede unlocked!! 
+00001098.VMI=Hidden Characters Unlocked
+00002638.VMI=Otana Save PS System

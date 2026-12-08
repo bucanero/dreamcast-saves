@@ -1,1 +1,5 @@
 sakurapz.VMI=Cool save for Sakura Wars Columns!
+00002497.VMI=Official SEGA download puzzle 1 of 3.
+00002498.VMI=Official SEGA download puzzle 2 of 3.
+00002499.VMI=Official SEGA download puzzle 3of 3.
+00002522.VMI=90 of the 100 puzzles done.

@@ -25,3 +25,6 @@ permalink: ./tonyhawk/
 | ![Tony Hawk's Pro Skater](../icons/TONYHAWK.G15.GIF) | `TONYHAWK.G15` | [v10555.vmi](v10555.vmi) | [v10555.VMS](v10555.VMS) | 475,000 points on wharehouse and almost beaten with everyone, beat that  |
 | ![Tony Hawk's Pro Skater](../icons/TONYHAWK.GR1.GIF) | `TONYHAWK.GR1` | [v14652.vmi](v14652.vmi) | [v14652.VMS](v14652.VMS) | perfect game... all tapes... all gold medals!  |
 | ![Tony Hawk's Pro Skater](../icons/TONYHAWK.GJU.GIF) | `TONYHAWK.GJU` | [v59154.vmi](v59154.vmi) | [v59154.VMS](v59154.VMS) | everything unlocked  |
+| ![Tony Hawk's Pro Skater](../icons/TONYHAWK.GJD.GIF) | `TONYHAWK.GJD` | [00002641.VMI](00002641.VMI) | [00002641.VMS](00002641.VMS) | 90% aberto com o tony felipe:ARARAS SP BRASIL |
+| ![Tony Hawk's Pro Skater](../icons/TONYHAWK.SYS.GIF) | `TONYHAWK.SYS` | [00002964.VMI](00002964.VMI) | [00002964.VMS](00002964.VMS) | Tony Hawk .sys file |
+| ![Tony Hawk's Pro Skater](../icons/TONYHAWK.GRB.GIF) | `TONYHAWK.GRB` | [00002965.VMI](00002965.VMI) | [00002965.VMS](00002965.VMS) | Tony Hawk .grb file |

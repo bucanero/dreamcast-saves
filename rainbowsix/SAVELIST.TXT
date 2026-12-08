@@ -14,3 +14,5 @@ v34921.vmi=this game is fairly difficult. I haven't gotten too far yet.
 v81017.vmi=all missions completed@ 
 v84094.vmi=LEVEL #8 
 RAINBOW6.VMI=Perfect Save! All Secret Unlocked!
+00001103.VMI=All Missions Open, Including Eagle Watch
+00002338.VMI=Sn<L!NK

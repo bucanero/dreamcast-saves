@@ -14,3 +14,4 @@ v99264.vmi=the second dungeon is completed and everyone on level 20 or higher.
 00000606.vmi=100% complete! 
 00000011.vmi=Perfect Save! All Open!
 evolujp.VMI=Good save for Evolution! (Jap)
+00001071.VMI=Has Mag, Chain, Level 44-46,& Saved A Little Before Last Boss In Case You Want To Level Up

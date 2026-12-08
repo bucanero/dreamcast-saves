@@ -38,3 +38,20 @@ permalink: ./marvelcapcom2/
 | ![Marvel vs Capcom 2](../icons/MVLVS.C2_SYS.GIF) | `MVLVS.C2_SYS` | [v45779.vmi](v45779.vmi) | [v45779.VMS](v45779.VMS) | [Japanese] All Secrets  |
 | ![Marvel vs Capcom 2](../icons/MVLVSCP2_SYS.GIF) | `MVLVSCP2_SYS` | [v38806.vmi](v38806.vmi) | [v38806.VMS](v38806.VMS) | Everything is unlocked. Beat my high score.  |
 | ![Marvel vs Capcom 2](../icons/MVLVSCP2_SYS.GIF) | `MVLVSCP2_SYS` | [v65991.vmi](v65991.vmi) | [v65991.VMS](v65991.VMS) | Everything unlocked, all characters, modes, costumes, and arenas. and some of my high scores.  |
+| ![Marvel vs Capcom 2](../icons/MVLVSCP2_SYS.GIF) | `MVLVSCP2_SYS` | [00000150.VMI](00000150.VMI) | [00000150.VMS](00000150.VMS) | tous les persos débloqués! |
+| ![Marvel vs Capcom 2](../icons/MVLVSCP2_SYS.GIF) | `MVLVSCP2_SYS` | [00000384.VMI](00000384.VMI) | [00000384.VMS](00000384.VMS) | all caracters and stages unlocked               by:BrazilBoy |
+| ![Marvel vs Capcom 2](../icons/MVLVSCP2_SYS.GIF) | `MVLVSCP2_SYS` | [00000522.VMI](00000522.VMI) | [00000522.VMS](00000522.VMS) | absolument tout est debloquer (nouveaux perso,nouveaux stages,nouvelles tenues)!!!!! all unlock(caracters,clothes,stages) @+ by ramza |
+| ![Marvel vs Capcom 2](../icons/MVLVSCP2_SYS.GIF) | `MVLVSCP2_SYS` | [00001088.VMI](00001088.VMI) | [00001088.VMS](00001088.VMS) | U.S.) EVERYTHING UNLOCKED |
+| ![Marvel vs Capcom 2](../icons/MVLVSCP2_SYS.GIF) | `MVLVSCP2_SYS` | [00001395.VMI](00001395.VMI) | [00001395.VMS](00001395.VMS) | Aucune description |
+| ![Marvel vs Capcom 2](../icons/MVLVSCP2_SYS.GIF) | `MVLVSCP2_SYS` | [00001659.VMI](00001659.VMI) | [00001659.VMS](00001659.VMS) | Marvel vs Capcom 2,todos os personagens mas falta as cores...Zetinho Br...13.01.2005. |
+| ![Marvel vs Capcom 2](../icons/MVLVSCP2_SYS.GIF) | `MVLVSCP2_SYS` | [00001697.VMI](00001697.VMI) | [00001697.VMS](00001697.VMS) | Tudo aberto ate ropas novas COMPLETO |
+| ![Marvel vs Capcom 2](../icons/MVLVSCP2_SYS.GIF) | `MVLVSCP2_SYS` | [00001728.VMI](00001728.VMI) | [00001728.VMS](00001728.VMS) | SOME CHAR UNLOCK |
+| ![Marvel vs Capcom 2](../icons/MVLVS.C2_SYS.GIF) | `MVLVS.C2_SYS` | [00002091.VMI](00002091.VMI) | [00002091.VMS](00002091.VMS) | Ulocked all characters, Todos os personagens liberados. Parana - BRASIL |
+| ![Marvel vs Capcom 2](../icons/MVLVSCP2_SYS.GIF) | `MVLVSCP2_SYS` | [00002134.VMI](00002134.VMI) | [00002134.VMS](00002134.VMS) | Complete game. Beat my 1st record!!Tudo completo. BY VoN-BR. |
+| ![Marvel vs Capcom 2](../icons/MVLVS.C2_SYS.GIF) | `MVLVS.C2_SYS` | [00002290.VMI](00002290.VMI) | [00002290.VMS](00002290.VMS) | Os 56 personagens destravados Version japonese |
+| ![Marvel vs Capcom 2](../icons/MVLVS.C2_SYS.GIF) | `MVLVS.C2_SYS` | [00002369.VMI](00002369.VMI) | [00002369.VMS](00002369.VMS) | marvel vs. capcom. everything |
+| ![Marvel vs Capcom 2](../icons/MVLVS.C2_SYS.GIF) | `MVLVS.C2_SYS` | [00002370.VMI](00002370.VMI) | [00002370.VMS](00002370.VMS) | No description |
+| ![Marvel vs Capcom 2](../icons/MVLVSCP2_SYS.GIF) | `MVLVSCP2_SYS` | [00002612.VMI](00002612.VMI) | [00002612.VMS](00002612.VMS) | my save file with my highest score |
+| ![Marvel vs Capcom 2](../icons/MVLVSCP2_SYS.GIF) | `MVLVSCP2_SYS` | [00002635.VMI](00002635.VMI) | [00002635.VMS](00002635.VMS) | Otana Save MvsC2 System |
+| ![Marvel vs Capcom 2](../icons/MVLVSCP2_SYS.GIF) | `MVLVSCP2_SYS` | [00002767.VMI](00002767.VMI) | [00002767.VMS](00002767.VMS) | ALL CHARACTERS |
+| ![Marvel vs Capcom 2](../icons/MVLVSCP2_SYS.GIF) | `MVLVSCP2_SYS` | [00003076.VMI](00003076.VMI) | [00003076.VMS](00003076.VMS) | quase completo by Ryu+evo+ |

@@ -6,3 +6,9 @@ v76804.vmi=All extra games and pool tables including cool tables open.
 v56543.vmi=5 new games unlocked plus 5 new tables. 
 MAXPOOL.VMI=All games unlocked.
 MAX2.VMI=Hacked save for online gameplay! Includes all games unlocked.
+00001951.VMI=File=MAX1 This Save file enables Online play once again !! 17.06.05 For peopel to play with Online visit ! http://dcarena.de http://onlineconsoles.com Further Infos http://dreamcast.onlineconsoles.com/phpBB2/viewtopic.php?p=44037#44037 http://pauth.com/forums/viewtopic.php?t=190
+00002019.VMI=save p/ jogar online
+00002431.VMI=Save para jogar online no server alternativo, por Sn<L!NK>
+00003052.VMI=test
+00003099.VMI=max pool test 2
+00003161.VMI=an updated save for max pool 10/10/09

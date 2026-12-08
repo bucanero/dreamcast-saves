@@ -26,3 +26,5 @@ permalink: ./rainbowsix/
 | ![Rainbow Six](../icons/RAINBOW6.CMP.GIF) | `RAINBOW6.CMP` | [v81017.vmi](v81017.vmi) | [v81017.VMS](v81017.VMS) | all missions completed@  |
 | ![Rainbow Six](../icons/RAINBOW6.CMP.GIF) | `RAINBOW6.CMP` | [v84094.vmi](v84094.vmi) | [v84094.VMS](v84094.VMS) | LEVEL #8  |
 | ![Rainbow Six](../icons/RAINBOW6.CMP.GIF) | `RAINBOW6.CMP` | [RAINBOW6.VMI](RAINBOW6.VMI) | [RAINBOW6.VMS](RAINBOW6.VMS) | Perfect Save! All Secret Unlocked! |
+| ![Rainbow Six](../icons/RAINBOW6.CMP.GIF) | `RAINBOW6.CMP` | [00001103.VMI](00001103.VMI) | [00001103.VMS](00001103.VMS) | All Missions Open, Including Eagle Watch |
+| ![Rainbow Six](../icons/RAINBOW6.CMP.GIF) | `RAINBOW6.CMP` | [00002338.VMI](00002338.VMI) | [00002338.VMS](00002338.VMS) | Sn<L!NK |

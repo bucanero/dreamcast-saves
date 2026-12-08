@@ -1,2 +1,5 @@
 v82937.vmi=The entire game has been completed and all secrets unlocked. 
 v90561.vmi=all levels complete and secret levels unlocked  
+00001195.VMI=102dalmatians
+00001746.VMI=vse projdeno mogno igrat' na lubom etape otkrutu vse mini igri
+00002174.VMI=100 completo

@@ -33,3 +33,13 @@ permalink: ./capcomsnk2/
 | ![Capcom Vs SNK 2](../icons/CVS.S2___SYS.GIF) | `CVS.S2___SYS` | [v43895.vmi](v43895.vmi) | [v43895.VMS](v43895.VMS) | estos datos son para el juego capcom vs.snk2,todo sacado lo que hay que hacer es jugar ok!  |
 | ![Capcom Vs SNK 2](../icons/CVS.S2___SYS.GIF) | `CVS.S2___SYS` | [v59287.vmi](v59287.vmi) | [v59287.VMS](v59287.VMS) | this is the first file of capcom vs. snk 2.it has all open from -characters [g.rugal&s.akuma] to special options.  |
 | ![Capcom Vs SNK 2](../icons/CVS.S2___SYS.GIF) | `CVS.S2___SYS` | [v46252.vmi](v46252.vmi) | [v46252.VMS](v46252.VMS) | Tudo aberto  |
+| ![Capcom Vs SNK 2](../icons/CVS.S2___SYS.GIF) | `CVS.S2___SYS` | [00000386.VMI](00000386.VMI) | [00000386.VMS](00000386.VMS) | Shin akuma and god Rugal playable.               by:BrazilBoy |
+| ![Capcom Vs SNK 2](../icons/CVS.S2___SYS.GIF) | `CVS.S2___SYS` | [00001650.VMI](00001650.VMI) | [00001650.VMS](00001650.VMS) | Shin Gouki, God Rugal e Groove Edit Mode habilitados. SEUD TRAJANO BOA VISTA - RR |
+| ![Capcom Vs SNK 2](../icons/CVS.S2___SYS.GIF) | `CVS.S2___SYS` | [00001679.VMI](00001679.VMI) | [00001679.VMS](00001679.VMS) | Good save, you need this save... it's a complete game save for Capcom Vs SNK version Jap. By $w_DanielCast |
+| ![Capcom Vs SNK 2](../icons/CVS.S2___RD0.GIF) | `CVS.S2___RD0` | [00002234.VMI](00002234.VMI) | [00002234.VMS](00002234.VMS) | Batl. |
+| ![Capcom Vs SNK 2](../icons/CVS.S2___RD0.GIF) | `CVS.S2___RD0` | [00002239.VMI](00002239.VMI) | [00002239.VMS](00002239.VMS) | batl 2 |
+| ![Capcom Vs SNK 2](../icons/CVS.S2___RD0.GIF) | `CVS.S2___RD0` | [00002242.VMI](00002242.VMI) | [00002242.VMS](00002242.VMS) | batl |
+| ![Capcom Vs SNK 2](../icons/CVS.S2___SYS.GIF) | `CVS.S2___SYS` | [00002469.VMI](00002469.VMI) | [00002469.VMS](00002469.VMS) | No description |
+| ![Capcom Vs SNK 2](../icons/CVS.S2___SYS.GIF) | `CVS.S2___SYS` | [00002627.VMI](00002627.VMI) | [00002627.VMS](00002627.VMS) | Otana Save Capcom Vs SNK 2 System |
+| ![Capcom Vs SNK 2](../icons/CVS.S2___SYS.GIF) | `CVS.S2___SYS` | [00002725.VMI](00002725.VMI) | [00002725.VMS](00002725.VMS) | tentem qubrar meu record...nao e nada impossivel.... |
+| ![Capcom Vs SNK 2](../icons/CVS.S2___RD0.GIF) | `CVS.S2___RD0` | [00002747.VMI](00002747.VMI) | [00002747.VMS](00002747.VMS) | alguns combos basicos com terry por Thales SP S2 Suelen |

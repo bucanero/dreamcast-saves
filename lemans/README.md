@@ -32,3 +32,12 @@ permalink: ./lemans/
 | ![Test Drive Le Mans](../icons/TDLEMANS.OPT.GIF) | `TDLEMANS.OPT` | [v8375.vmi](v8375.vmi) | [v8375.VMS](v8375.VMS) | All races in quick race mode finished! Jaguar unlocked  |
 | ![Test Drive Le Mans](../icons/TDLEMANS.OPT.GIF) | `TDLEMANS.OPT` | [v91547.vmi](v91547.vmi) | [v91547.VMS](v91547.VMS) | All the tracks plus several cars unlocked.  |
 | ![Test Drive Le Mans](../icons/LEMANS24.OPT.GIF) | `LEMANS24.OPT` | [LEMANS24.VMI](LEMANS24.VMI) | [LEMANS24.VMS](LEMANS24.VMS) | All unlocked. |
+| ![Test Drive Le Mans](../icons/LEMANS24.001.GIF) | `LEMANS24.001` | [00000496.VMI](00000496.VMI) | [00000496.VMS](00000496.VMS) | completo ate 24 hs use os 2 divoncir@pop.com.br |
+| ![Test Drive Le Mans](../icons/LEMANS24.OPT.GIF) | `LEMANS24.OPT` | [00000497.VMI](00000497.VMI) | [00000497.VMS](00000497.VMS) | completo divoncir@pop.com.br |
+| ![Test Drive Le Mans](../icons/LEMANS24.001.GIF) | `LEMANS24.001` | [00000690.VMI](00000690.VMI) | [00000690.VMS](00000690.VMS) | 24h mode in final. |
+| ![Test Drive Le Mans](../icons/LEMANS24.OPT.GIF) | `LEMANS24.OPT` | [00001233.VMI](00001233.VMI) | [00001233.VMS](00001233.VMS) | All cars open |
+| ![Test Drive Le Mans](../icons/LEMANS24.001.GIF) | `LEMANS24.001` | [00002073.VMI](00002073.VMI) | [00002073.VMS](00002073.VMS) | many laps left behind |
+| ![Test Drive Le Mans](../icons/LEMANS24.OPT.GIF) | `LEMANS24.OPT` | [00002074.VMI](00002074.VMI) | [00002074.VMS](00002074.VMS) | completed |
+| ![Test Drive Le Mans](../icons/LEMANS24.001.GIF) | `LEMANS24.001` | [00002105.VMI](00002105.VMI) | [00002105.VMS](00002105.VMS) | the last 373rd lap of 24 hours |
+| ![Test Drive Le Mans](../icons/LEMANS24.001.GIF) | `LEMANS24.001` | [00002106.VMI](00002106.VMI) | [00002106.VMS](00002106.VMS) | right after the last 373rd lap of 24 hours |
+| ![Test Drive Le Mans](../icons/LEMANS24.001.GIF) | `LEMANS24.001` | [00002110.VMI](00002110.VMI) | [00002110.VMS](00002110.VMS) | last 93rd lap of 6 hour mode |

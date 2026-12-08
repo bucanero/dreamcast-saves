@@ -3,3 +3,5 @@ v1309.vmi=All training levels completed (including reflexes) also another world 
 v76464.vmi=All missions completed. 
 cmission.VMI=Perfect Save! All Open!
 CONF_MS.VMI=All unlocked.
+00001054.VMI=Another World Unlocked, Mission Select Unlocked, All Training levels Beaten, High Scores 9,999,9999, & Inf Credits
+00002089.VMI=all done

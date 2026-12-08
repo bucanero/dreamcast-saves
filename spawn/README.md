@@ -27,3 +27,7 @@ permalink: ./spawn/
 | ![Spawn: In the Demon's Hand](../icons/SPAWNTDH.SYS.GIF) | `SPAWNTDH.SYS` | [SPAWN001.VMI](SPAWN001.VMI) | [SPAWN001.VMS](SPAWN001.VMS) | Perfect Save! All Secret Open! |
 | ![Spawn: In the Demon's Hand](../icons/SPAWNTDH.SYS.GIF) | `SPAWNTDH.SYS` | [SPAWNJ.VMI](SPAWNJ.VMI) | [SPAWNJ.VMS](SPAWNJ.VMS) | All unlocked. (Jap) |
 | ![Spawn: In the Demon's Hand](../icons/SPAWNTDH.SYS.GIF) | `SPAWNTDH.SYS` | [v44274.vmi](v44274.vmi) | [v44274.VMS](v44274.VMS) | almost all characters except [sub curse] u can get by passing it with [curse] including black brimstone.  |
+| ![Spawn: In the Demon's Hand](../icons/SPAWNTDH.SYS.GIF) | `SPAWNTDH.SYS` | [00000035.VMI](00000035.VMI) | [00000035.VMS](00000035.VMS) | tous les persos disponibles |
+| ![Spawn: In the Demon's Hand](../icons/SPAWNTDH.SYS.GIF) | `SPAWNTDH.SYS` | [00002336.VMI](00002336.VMI) | [00002336.VMS](00002336.VMS) | All characters unlocked |
+| ![Spawn: In the Demon's Hand](../icons/SPAWNTDH.SYS.GIF) | `SPAWNTDH.SYS` | [00002703.VMI](00002703.VMI) | [00002703.VMS](00002703.VMS) | backup! [Icaro cruz] |
+| ![Spawn: In the Demon's Hand](../icons/SPAWNTDH.SYS.GIF) | `SPAWNTDH.SYS` | [00002776.VMI](00002776.VMI) | [00002776.VMS](00002776.VMS) | All unlocked (including BLACK BRINSTONE!) but missing 1 [?] galery |

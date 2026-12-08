@@ -33,3 +33,15 @@ permalink: ./crazytaxi/
 | ![Crazy Taxi](../icons/CRAZYTAXI_DC.GIF) | `CRAZYTAXI_DC` | [c_taxi1.VMI](c_taxi1.VMI) | [c_taxi1.VMS](c_taxi1.VMS) | Perfect Save! All Secret Unlocked! |
 | ![Crazy Taxi](../icons/ICONDATA_VMS.GIF) | `ICONDATA_VMS` | [CRAZYT.VMI](CRAZYT.VMI) | [CRAZYT.VMS](CRAZYT.VMS) | Crazy Taxi VMU icon. |
 | ![Crazy Taxi](../icons/CRAZYTAXI_DC.GIF) | `CRAZYTAXI_DC` | [v99089.vmi](v99089.vmi) | [v99089.VMS](v99089.VMS) | limp bizkit unlocked.  |
+| ![Crazy Taxi](../icons/CRAZYTAXI_DC.GIF) | `CRAZYTAXI_DC` | [00003087.VMI](00003087.VMI) | [00003087.VMS](00003087.VMS) | No description |
+| ![Crazy Taxi](../icons/CRAZYTAXI_DC.GIF) | `CRAZYTAXI_DC` | [00000004.VMI](00000004.VMI) | [00000004.VMS](00000004.VMS) | tout est debloquer |
+| ![Crazy Taxi](../icons/CRAZYTAXI_DC.GIF) | `CRAZYTAXI_DC` | [00000018.VMI](00000018.VMI) | [00000018.VMS](00000018.VMS) | sauvegarde parfaite (scullder) |
+| ![Crazy Taxi](../icons/CRAZYTAXI_DC.GIF) | `CRAZYTAXI_DC` | [00000142.VMI](00000142.VMI) | [00000142.VMS](00000142.VMS) | tout le mode "crazy box" complété y compris les Special Stages. Nouveau vehicule disponible |
+| ![Crazy Taxi](../icons/CRAZYTAXI_DC.GIF) | `CRAZYTAXI_DC` | [00000314.VMI](00000314.VMI) | [00000314.VMS](00000314.VMS) | Aucune description |
+| ![Crazy Taxi](../icons/CRAZYTAXI_DC.GIF) | `CRAZYTAXI_DC` | [00000935.VMI](00000935.VMI) | [00000935.VMS](00000935.VMS) | Aucune description |
+| ![Crazy Taxi](../icons/CRAZYTAXI_DC.GIF) | `CRAZYTAXI_DC` | [00001680.VMI](00001680.VMI) | [00001680.VMS](00001680.VMS) | Complete game of the CT. crazy box with Crazy Records(DNL). By $w_DanielCast |
+| ![Crazy Taxi](../icons/CRAZYTAXI_DC.GIF) | `CRAZYTAXI_DC` | [00001773.VMI](00001773.VMI) | [00001773.VMS](00001773.VMS) | CrazyBox Complete.Good scores. By.rafraf www.konsolenportal.de |
+| ![Crazy Taxi](../icons/CRAZYTAXI_DC.GIF) | `CRAZYTAXI_DC` | [00002078.VMI](00002078.VMI) | [00002078.VMS](00002078.VMS) | done |
+| ![Crazy Taxi](../icons/CRAZYTAXI_DC.GIF) | `CRAZYTAXI_DC` | [00002491.VMI](00002491.VMI) | [00002491.VMS](00002491.VMS) | Completed game (all stuffs unlocked). By SiZiOUS (http://sbibuilder.dc-france.com/) |
+| ![Crazy Taxi](../icons/CRAZYTAXI_DC.GIF) | `CRAZYTAXI_DC` | [00002525.VMI](00002525.VMI) | [00002525.VMS](00002525.VMS) | Most crazybox complete.EEM |
+| ![Crazy Taxi](../icons/CRAZYTAXI_DC.GIF) | `CRAZYTAXI_DC` | [00002969.VMI](00002969.VMI) | [00002969.VMS](00002969.VMS) | Crazy Taxi save |

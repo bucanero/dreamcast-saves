@@ -18,3 +18,4 @@ permalink: ./kisspsycho/
 | ![KISS Psycho Circus: The Nightmare Child](../icons/TRMR_KPC.DAT.GIF) | `TRMR_KPC.DAT` | [v55188.vmi](v55188.vmi) | [v55188.VMS](v55188.VMS) | Completed star bearer, beast king, started on celestial.  |
 | ![KISS Psycho Circus: The Nightmare Child](../icons/TRMR_KPC.DAT.GIF) | `TRMR_KPC.DAT` | [v15003.vmi](v15003.vmi) | [v15003.VMS](v15003.VMS) | Kiss psycho circus: all weapons for star child and beginnig on cat man   |
 | ![KISS Psycho Circus: The Nightmare Child](../icons/TRMR_KPC.DAT.GIF) | `TRMR_KPC.DAT` | [KISSPC.VMI](KISSPC.VMI) | [KISSPC.VMS](KISSPC.VMS) | All stages. |
+| ![KISS Psycho Circus: The Nightmare Child](../icons/TRMR_KPC.DAT.GIF) | `TRMR_KPC.DAT` | [00001841.VMI](00001841.VMI) | [00001841.VMS](00001841.VMS) | 1 dyadya PETYA proyden |

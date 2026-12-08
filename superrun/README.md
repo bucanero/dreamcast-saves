@@ -21,3 +21,7 @@ permalink: ./superrun/
 | ![Super Runabout SF Edition](../icons/SUPER_RB.SY0.GIF) | `SUPER_RB.SY0` | [v58936.vmi](v58936.vmi) | [v58936.VMS](v58936.VMS) | Everything unlocked.  |
 | ![Super Runabout SF Edition](../icons/SUPER_RB.SY0.GIF) | `SUPER_RB.SY0` | [SUPERRBT.VMI](SUPERRBT.VMI) | [SUPERRBT.VMS](SUPERRBT.VMS) | All unlocked. (Jap/USA) |
 | ![Super Runabout SF Edition](../icons/SUPER_RB.SY2.GIF) | `SUPER_RB.SY2` | [v41776.vmi](v41776.vmi) | [v41776.VMS](v41776.VMS) | All missions open and secret emblem found in normal mode.  |
+| ![Super Runabout SF Edition](../icons/SUPER_RB.SY1.GIF) | `SUPER_RB.SY1` | [00000995.VMI](00000995.VMI) | [00000995.VMS](00000995.VMS) | normal mode: all     missions+tank (PAL) |
+| ![Super Runabout SF Edition](../icons/SUPER_RB.SY0.GIF) | `SUPER_RB.SY0` | [00001335.VMI](00001335.VMI) | [00001335.VMS](00001335.VMS) | vse otkryto tank,f1.svinya,avtobus!!! |
+| ![Super Runabout SF Edition](../icons/RUNABOUU._VM.GIF) | `RUNABOUU._VM` | [00002784.VMI](00002784.VMI) | [00002784.VMS](00002784.VMS) | Mini game for VMU - Runabout. [Rolly - www.sega.prv.pl] |
+| ![Super Runabout SF Edition](../icons/SUPER_RB.SY2.GIF) | `SUPER_RB.SY2` | [00003108.VMI](00003108.VMI) | [00003108.VMS](00003108.VMS) | hard mode: all missions |

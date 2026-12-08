@@ -23,3 +23,6 @@ permalink: ./mdk2/
 | ![MDK 2](../icons/MDK2SAVE.SAV.GIF) | `MDK2SAVE.SAV` | [v35819.vmi](v35819.vmi) | [v35819.VMS](v35819.VMS) | to level 7-A  |
 | ![MDK 2](../icons/MDK2SAVE.SAV.GIF) | `MDK2SAVE.SAV` | [v71379.vmi](v71379.vmi) | [v71379.VMS](v71379.VMS) | I've finished the game.  |
 | ![MDK 2](../icons/MDK2SAVE.SAV.GIF) | `MDK2SAVE.SAV` | [00001154.vmi](00001154.vmi) | [00001154.VMS](00001154.VMS) | i am up to stage 4  |
+| ![MDK 2](../icons/MDK2SAVE.SAV.GIF) | `MDK2SAVE.SAV` | [00000467.VMI](00000467.VMI) | [00000467.VMS](00000467.VMS) | varias fases |
+| ![MDK 2](../icons/MDK2SAVE.SAV.GIF) | `MDK2SAVE.SAV` | [00001089.VMI](00001089.VMI) | [00001089.VMS](00001089.VMS) | All Checkpoints Open |
+| ![MDK 2](../icons/MDK2SAVE.SAV.GIF) | `MDK2SAVE.SAV` | [00001565.VMI](00001565.VMI) | [00001565.VMS](00001565.VMS) | all stages unlocked shortymac |

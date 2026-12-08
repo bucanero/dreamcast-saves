@@ -5,3 +5,5 @@ v82858.vmi=[European Version] Secret characters.
 00000031.vmi=Everything opened, all secerts open. 
 SOULCEU.VMI=Cool save for Soul Calibur!
 SCALIBUR.VMI=All unlocked.
+00000250.VMI=Toutes les missions débloquées et complétées. Tous les modes de jeu disponibles. Toutes les images dans le mode "Art Gallery". Tous les personnages jouables
+00002718.VMI=all unlocked

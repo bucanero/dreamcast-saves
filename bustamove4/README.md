@@ -16,3 +16,5 @@ permalink: ./bustamove4/
 | ![Bust A Move 4](../icons/BUST_A_MOVE4.GIF) | `BUST_A_MOVE4` | [v1608.vmi](v1608.vmi) | [v1608.VMS](v1608.VMS) | Complete game  |
 | ![Bust A Move 4](../icons/PZLBBL4FORDC.GIF) | `PZLBBL4FORDC` | [pb4jp.VMI](pb4jp.VMI) | [pb4jp.VMS](pb4jp.VMS) | JP Perfect Save! All Open! |
 | ![Bust A Move 4](../icons/BUST_A_MOVE4.GIF) | `BUST_A_MOVE4` | [pb4us.VMI](pb4us.VMI) | [pb4us.VMS](pb4us.VMS) | US Perfect Save! All Open! |
+| ![Bust A Move 4](../icons/BUST_A_MOVE4.GIF) | `BUST_A_MOVE4` | [00001231.VMI](00001231.VMI) | [00001231.VMS](00001231.VMS) | 4 new charas+tarot reading unlocked (PAL) |
+| ![Bust A Move 4](../icons/BUST_A_MOVE4.GIF) | `BUST_A_MOVE4` | [00002129.VMI](00002129.VMI) | [00002129.VMS](00002129.VMS) | all characters + tarot reading available |

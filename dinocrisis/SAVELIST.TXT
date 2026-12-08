@@ -9,3 +9,4 @@ v24016.vmi=This file will let you finish out the last part of the game so you ca
 v18718.vmi=At the end of the game. All you have to do is to find out how are you going to scape. Try to solve this last challenge. 
 DINO1.VMI=Perfect Save! All Secret Open!
 DINOCR.VMI=Operation Wipeout unlocked.
+00000396.VMI=all games

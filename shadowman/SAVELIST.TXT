@@ -9,3 +9,6 @@ v6915.vmi=FINAL BATTLE & SUPER FORCE
 v94384.vmi=Everything beat 
 v75146.vmi=This is saved right before the final battle with Legion. All abilities gained, as well as all cardeux & dark souls. Not every secret, tho', some bug ate some of them. Enjoy the ones that are there! 
 v8737.vmi=Shadowman Voodo Teddy bear VMU icon.
+00000251.VMI=Shadowlevel 19 110 "Dark Souls" 5 "Murder" éliminés Avant le dernier ennemi
+00000505.VMI=/// 999 ///
+00001116.VMI=All DarkSouls & 480 Cadeaux

@@ -32,3 +32,9 @@ permalink: ./rush2049/
 | ![San Francisco Rush 2049](../icons/RUSH2049.P00.GIF) | `RUSH2049.P00` | [v45179.vmi](v45179.vmi) | [v45179.VMS](v45179.VMS) | I have all tracks, all upgrades, and 2 extra cars.  |
 | ![San Francisco Rush 2049](../icons/RUSH2049.P01.GIF) | `RUSH2049.P01` | [v81920.vmi](v81920.vmi) | [v81920.VMS](v81920.VMS) | four stunt tracks and alot of other stuff...  |
 | ![San Francisco Rush 2049](../icons/RUSH2049.P00.GIF) | `RUSH2049.P00` | [v85962.vmi](v85962.vmi) | [v85962.VMS](v85962.VMS) | Oasis open in stunt  |
+| ![San Francisco Rush 2049](../icons/RUSH2049.P00.GIF) | `RUSH2049.P00` | [00000235.VMI](00000235.VMI) | [00000235.VMS](00000235.VMS) | killer save diegolivo |
+| ![San Francisco Rush 2049](../icons/RUSH2049.P00.GIF) | `RUSH2049.P00` | [00001113.VMI](00001113.VMI) | [00001113.VMS](00001113.VMS) | All Unlocked! Extra Cars, Tracks, Ect. |
+| ![San Francisco Rush 2049](../icons/RUSH2049.2F1.GIF) | `RUSH2049.2F1` | [00001192.VMI](00001192.VMI) | [00001192.VMS](00001192.VMS) | DcD.JaPa.Br _______________________VC PODE ME DESAFIAAGORA!!! _______________________SE QUEBRAR MANDE PARA sharkbr@sw.isao.net OU PONHA AQUI BLZ? |
+| ![San Francisco Rush 2049](../icons/RUSH2049.2F3.GIF) | `RUSH2049.2F3` | [00001564.VMI](00001564.VMI) | [00001564.VMS](00001564.VMS) | Record: 4;05.973 in Haight Track. By Juliano (DcD.Saturn) www.segaparks.cjb.net |
+| ![San Francisco Rush 2049](../icons/RUSH2049.P00.GIF) | `RUSH2049.P00` | [00001974.VMI](00001974.VMI) | [00001974.VMS](00001974.VMS) | 80% |
+| ![San Francisco Rush 2049](../icons/RUSH2049.P01.GIF) | `RUSH2049.P01` | [00002494.VMI](00002494.VMI) | [00002494.VMS](00002494.VMS) | my name is vova(Dj DEVIL) i am the bes in rush.my telefon namber 80977694184 coll my if you think win!!!ha haha!!??ukrain |

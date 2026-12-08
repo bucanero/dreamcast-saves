@@ -4,3 +4,5 @@ v12546.vmi=Todas as fases concluidas. Todas armas no maximo.
 v93134.vmi=chaosmatrix completo e muito mais SOU Eu Mesmo BIM 
 v77137.vmi=Chaosmatrix completo 
 v22716.vmi=All CHAOSMATRIX levels!.. Todos los niveles CHAOSMATRIX!. 
+00001156.VMI=By:HADES All clear!
+00001638.VMI=Jogo zerado.Por Sn<L!NK

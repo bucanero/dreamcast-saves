@@ -1,2 +1,4 @@
 TOKYOBUS.VMI=JP Perfect Save! All Open!
 TOKYOBU2.VMI=All tracks unlocked.
+00001500.VMI=Tokyo Bus Guide game save
+00001501.VMI=Tokyo Bus Guide Game Save (different)

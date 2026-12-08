@@ -30,3 +30,8 @@ permalink: ./bsting/
 | ![Blue Stinger](../icons/BLUESTIN.000.GIF) | `BLUESTIN.000` | [v10039.vmi](v10039.vmi) | [v10039.VMS](v10039.VMS) | mad mode   |
 | ![Blue Stinger](../icons/BLUESTIN.002.GIF) | `BLUESTIN.002` | [00000391.vmi](00000391.vmi) | [00000391.VMS](00000391.VMS) | Cleared w/ Swimmer Mode  |
 | ![Blue Stinger](../icons/BLUESTIN.001.GIF) | `BLUESTIN.001` | [bluestin.VMI](bluestin.VMI) | [bluestin.VMS](bluestin.VMS) | Perfect Save! All Secret Open! |
+| ![Blue Stinger](../icons/BLUESTIN.000.GIF) | `BLUESTIN.000` | [00000139.VMI](00000139.VMI) | [00000139.VMS](00000139.VMS) | au dernier boss avec toutes les armes |
+| ![Blue Stinger](../icons/BLUESTIN.001.GIF) | `BLUESTIN.001` | [00001402.VMI](00001402.VMI) | [00001402.VMS](00001402.VMS) | Laboratory... 999000money, all weapon |
+| ![Blue Stinger](../icons/BLUESTIN.000.GIF) | `BLUESTIN.000` | [00002082.VMI](00002082.VMI) | [00002082.VMS](00002082.VMS) | done |
+| ![Blue Stinger](../icons/BLUESTIN.003.GIF) | `BLUESTIN.003` | [00003105.VMI](00003105.VMI) | [00003105.VMS](00003105.VMS) | Swimsuit Mode $97070 Dollars |
+| ![Blue Stinger](../icons/BLUESTIN.000.GIF) | `BLUESTIN.000` | [00003106.VMI](00003106.VMI) | [00003106.VMS](00003106.VMS) | Mad Mode Eliot in Swimsuit All Eliot's Weapons Infinite $58030 |

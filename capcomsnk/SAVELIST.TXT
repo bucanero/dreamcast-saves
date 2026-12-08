@@ -22,3 +22,7 @@ v10881.vmi=All unlocked and the best hi-score ever
 v56329.vmi=Capcom vs SNK Icon 
 cvs1jp01.VMI=All mode and all character!
 v40109.vmi=[Japanese] Ken is ryu color 1 
+00000122.VMI=acheté ex ryu et ex iori, débloqué les autres (extra characters) acheté secret 62, 63 et 64 (combat contre gouki, morigane et nakoruru) extra colors débloquées tous les extra stages débloqués sauf celui de sagat (ciel violet) acheté pair match mode, character ratio selection et original music
+00002470.VMI=No description
+00002471.VMI=No description
+00002628.VMI=Otana Save Capcom Vs SNK System

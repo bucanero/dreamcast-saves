@@ -22,3 +22,8 @@ permalink: ./aerowings2/
 | ![Aero Wings 2: Air Strike](../icons/AEROWIN2.001.GIF) | `AEROWIN2.001` | [v90411.vmi](v90411.vmi) | [v90411.VMS](v90411.VMS) | Carrier landing F-14  |
 | ![Aero Wings 2: Air Strike](../icons/AEROWIN2.000.GIF) | `AEROWIN2.000` | [v55157.vmi](v55157.vmi) | [v55157.VMS](v55157.VMS) | F-18 carrier landing  |
 | ![Aero Wings 2: Air Strike](../icons/AEROWIN2.001.GIF) | `AEROWIN2.001` | [v86752.vmi](v86752.vmi) | [v86752.VMS](v86752.VMS) | Fighter Pilot mission complete, plus some pretty cool replays.  |
+| ![Aero Wings 2: Air Strike](../icons/AEROWIN2.SYS.GIF) | `AEROWIN2.SYS` | [00000974.VMI](00000974.VMI) | [00000974.VMS](00000974.VMS) | My system file |
+| ![Aero Wings 2: Air Strike](../icons/AEROWIN2.000.GIF) | `AEROWIN2.000` | [00000975.VMI](00000975.VMI) | [00000975.VMS](00000975.VMS) | my saved1 |
+| ![Aero Wings 2: Air Strike](../icons/AEROWIN2.001.GIF) | `AEROWIN2.001` | [00000976.VMI](00000976.VMI) | [00000976.VMS](00000976.VMS) | my saved2 |
+| ![Aero Wings 2: Air Strike](../icons/AEROWIN2.003.GIF) | `AEROWIN2.003` | [00001586.VMI](00001586.VMI) | [00001586.VMS](00001586.VMS) | Do you think it's interesting(Imade it)? |
+| ![Aero Wings 2: Air Strike](../icons/AEROWIN2.002.GIF) | `AEROWIN2.002` | [00001587.VMI](00001587.VMI) | [00001587.VMS](00001587.VMS) | Replay |

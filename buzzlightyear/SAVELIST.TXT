@@ -4,3 +4,5 @@ v15769.vmi=8 fases completadas
 v18060.vmi=este juego esta bacan, completo! 
 v30491.vmi=almost done with game 
 v65591.vmi=First, second, and third completed. 
+00000997.VMI=mission 1 - 11 (PAL)
+00002870.VMI=all missions (1 - 14) unlocked

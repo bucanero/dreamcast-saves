@@ -24,3 +24,9 @@ permalink: ./tombraider/
 | ![Tomb Raider: The Last Revelation](../icons/TOMBRAID.001.GIF) | `TOMBRAID.001` | [v99644.vmi](v99644.vmi) | [v99644.VMS](v99644.VMS) | STARS AT THE TOMB AT THE SETH WITH ALL WEAPONS, AMMOR, ETC.   |
 | ![Tomb Raider: The Last Revelation](../icons/TOMBRAID.000.GIF) | `TOMBRAID.000` | [00000001.vmi](00000001.vmi) | [00000001.VMS](00000001.VMS) | Perfect Save! Everything Unlocked! |
 | ![Tomb Raider: The Last Revelation](../icons/TOMBRAID.000.GIF) | `TOMBRAID.000` | [TOMBR4.VMI](TOMBR4.VMI) | [TOMBR4.VMS](TOMBR4.VMS) | 225 Ammo, Guns, Med packs. |
+| ![Tomb Raider: The Last Revelation](../icons/TOMBRAID.000.GIF) | `TOMBRAID.000` | [00001533.VMI](00001533.VMI) | [00001533.VMS](00001533.VMS) | No description |
+| ![Tomb Raider: The Last Revelation](../icons/TOMBRAID.000.GIF) | `TOMBRAID.000` | [00001739.VMI](00001739.VMI) | [00001739.VMS](00001739.VMS) | Nc<CURRADOR ate que fim eu cheguei no final. esse save e o final do game.ok |
+| ![Tomb Raider: The Last Revelation](../icons/TOMBRAID.000.GIF) | `TOMBRAID.000` | [00001745.VMI](00001745.VMI) | [00001745.VMS](00001745.VMS) | Tomb of Semerkhet |
+| ![Tomb Raider: The Last Revelation](../icons/TOMBRAID.001.GIF) | `TOMBRAID.001` | [00002244.VMI](00002244.VMI) | [00002244.VMS](00002244.VMS) | at the catacombs |
+| ![Tomb Raider: The Last Revelation](../icons/TOMBRAID.002.GIF) | `TOMBRAID.002` | [00002245.VMI](00002245.VMI) | [00002245.VMS](00002245.VMS) | in Alexandria |
+| ![Tomb Raider: The Last Revelation](../icons/TOMBRAID.000.GIF) | `TOMBRAID.000` | [00002998.VMI](00002998.VMI) | [00002998.VMS](00002998.VMS) | 40 Level [Dmitry] |

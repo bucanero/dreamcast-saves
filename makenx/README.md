@@ -18,3 +18,5 @@ permalink: ./makenx/
 | ![Maken X](../icons/MAKEN__X.002.GIF) | `MAKEN__X.002` | [v43932.vmi](v43932.vmi) | [v43932.VMS](v43932.VMS) | rank 6- washington and amazon are open  |
 | ![Maken X](../icons/MAKEN__X.001.GIF) | `MAKEN__X.001` | [v40788.vmi](v40788.vmi) | [v40788.VMS](v40788.VMS) | rank 4 venice is open blademaster devon  |
 | ![Maken X](../icons/MAKEN__X.001.GIF) | `MAKEN__X.001` | [makenxjp.VMI](makenxjp.VMI) | [makenxjp.VMS](makenxjp.VMS) | Perfect Save! All Secret Open! |
+| ![Maken X](../icons/MAKEN__X.001.GIF) | `MAKEN__X.001` | [00000135.VMI](00000135.VMI) | [00000135.VMS](00000135.VMS) | middle of the game (lyon stage) |
+| ![Maken X](../icons/MAKEN__X.001.GIF) | `MAKEN__X.001` | [00001086.VMI](00001086.VMI) | [00001086.VMS](00001086.VMS) | Saved At Forbidden City / Multiple Characters BrainJacked |

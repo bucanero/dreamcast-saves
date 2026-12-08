@@ -19,3 +19,5 @@ permalink: ./armymen/
 | ![Army Men: Sarge's Heroes](../icons/AM_SARGE.SAV.GIF) | `AM_SARGE.SAV` | [v23978.vmi](v23978.vmi) | [v23978.VMS](v23978.VMS) | Entering the hoover rescue mission  |
 | ![Army Men: Sarge's Heroes](../icons/AM_SARGE.SAV.GIF) | `AM_SARGE.SAV` | [v82896.vmi](v82896.vmi) | [v82896.VMS](v82896.VMS) | The last level in Army men sarges heros (The Way Home.) Also all multiplayer characters have been unlocked.  |
 | ![Army Men: Sarge's Heroes](../icons/AM_SARGE.SAV.GIF) | `AM_SARGE.SAV` | [v14368.vmi](v14368.vmi) | [v14368.VMS](v14368.VMS) | Entering grimms base  |
+| ![Army Men: Sarge's Heroes](../icons/AM_SARGE.SAV.GIF) | `AM_SARGE.SAV` | [00001787.VMI](00001787.VMI) | [00001787.VMS](00001787.VMS) | Nc<CURRADOR esse save ta tudo aberto |
+| ![Army Men: Sarge's Heroes](../icons/AM_SARGE.SAV.GIF) | `AM_SARGE.SAV` | [00001799.VMI](00001799.VMI) | [00001799.VMS](00001799.VMS) | Nc<CURRADOR! esse save paresse q e do final do game sorri mas eu nao me lenbro. Ass:Andinho e Raquel |

@@ -19,3 +19,6 @@ permalink: ./xsports/
 | ![Xtreme Sports](../icons/EXTREMES.SYS.GIF) | `EXTREMES.SYS` | [EXTS2.VMI](EXTS2.VMI) | [EXTS2.VMS](EXTS2.VMS) | Xtreme Sports save. |
 | ![Xtreme Sports](../icons/EXTREMES.SYS.GIF) | `EXTREMES.SYS` | [EXTS3.VMI](EXTS3.VMI) | [EXTS3.VMS](EXTS3.VMS) | Xtreme Sports save. |
 | ![Xtreme Sports](../icons/EXTREMES.SYS.GIF) | `EXTREMES.SYS` | [EXTS4.VMI](EXTS4.VMI) | [EXTS4.VMS](EXTS4.VMS) | Xtreme Sports save. |
+| ![Xtreme Sports](../icons/EXTREMES.SYS.GIF) | `EXTREMES.SYS` | [00000996.VMI](00000996.VMI) | [00000996.VMS](00000996.VMS) | all tracks unlocked (PAL) |
+| ![Xtreme Sports](../icons/EXTREMES.SYS.GIF) | `EXTREMES.SYS` | [00001332.VMI](00001332.VMI) | [00001332.VMS](00001332.VMS) | todos os modos abertos.(le da rua dos mineiros)the best |
+| ![Xtreme Sports](../icons/EXTREMES.R04.GIF) | `EXTREMES.R04` | [00001741.VMI](00001741.VMI) | [00001741.VMS](00001741.VMS) | Replay: Kilimanjaro extreme. (press 'down' for chara change) |

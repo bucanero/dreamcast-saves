@@ -1,1 +1,2 @@
 drilleru.VMI=Perfect Save! All Open!
+00002127.VMI=all 'time attack' -levels complete + blue costume

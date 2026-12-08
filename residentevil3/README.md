@@ -36,3 +36,13 @@ permalink: ./residentevil3/
 | ![Resident Evil 3: Nemesis](../icons/RESEVIL3.SYS.GIF) | `RESEVIL3.SYS` | [v93576.vmi](v93576.vmi) | [v93576.VMS](v93576.VMS) | Todas as armas infinitas quando pegadas. E com algumas armas ja infinitas no comeco. COOOOLLLLLLLL  |
 | ![Resident Evil 3: Nemesis](../icons/RESEVIL3.002.GIF) | `RESEVIL3.002` | [v18254.vmi](v18254.vmi) | [v18254.VMS](v18254.VMS) | All weapons with infinite ammo. Try to beat this save twice to see both endings.  |
 | ![Resident Evil 3: Nemesis](../icons/RESEVIL3.SYS.GIF) | `RESEVIL3.SYS` | [v27144.vmi](v27144.vmi) | [v27144.VMS](v27144.VMS) | This save has all the file for you to view. All weapons at max all weapons are in the box and you can view both endings of the game.  |
+| ![Resident Evil 3: Nemesis](../icons/RESEVIL3.000.GIF) | `RESEVIL3.000` | [00000399.VMI](00000399.VMI) | [00000399.VMS](00000399.VMS) | :-) INFINTE :-o |
+| ![Resident Evil 3: Nemesis](../icons/RESEVIL3.001.GIF) | `RESEVIL3.001` | [00000484.VMI](00000484.VMI) | [00000484.VMS](00000484.VMS) | kaif (*_*) |
+| ![Resident Evil 3: Nemesis](../icons/RESEVIL3.001.GIF) | `RESEVIL3.001` | [00000498.VMI](00000498.VMI) | [00000498.VMS](00000498.VMS) | a vot i ja <g_g> |
+| ![Resident Evil 3: Nemesis](../icons/RESEVIL3.SYS.GIF) | `RESEVIL3.SYS` | [00000693.VMI](00000693.VMI) | [00000693.VMS](00000693.VMS) | All unlocked. |
+| ![Resident Evil 3: Nemesis](../icons/RESEVIL3.005.GIF) | `RESEVIL3.005` | [00000925.VMI](00000925.VMI) | [00000925.VMS](00000925.VMS) | Another one |
+| ![Resident Evil 3: Nemesis](../icons/RESEVIL3.002.GIF) | `RESEVIL3.002` | [00001109.VMI](00001109.VMI) | [00001109.VMS](00001109.VMS) | Near End Of Game With Lots Of Weapons |
+| ![Resident Evil 3: Nemesis](../icons/RESEVIL3.001.GIF) | `RESEVIL3.001` | [00001705.VMI](00001705.VMI) | [00001705.VMS](00001705.VMS) | abbcmdd4fg6 |
+| ![Resident Evil 3: Nemesis](../icons/RESEVIL3.SYS.GIF) | `RESEVIL3.SYS` | [00002357.VMI](00002357.VMI) | [00002357.VMS](00002357.VMS) | final>destravado |
+| ![Resident Evil 3: Nemesis](../icons/RESEVIL3.SYS.GIF) | `RESEVIL3.SYS` | [00002609.VMI](00002609.VMI) | [00002609.VMS](00002609.VMS) | felipe; todas armas infinitas |
+| ![Resident Evil 3: Nemesis](../icons/RESEVIL3.SYS.GIF) | `RESEVIL3.SYS` | [00002637.VMI](00002637.VMI) | [00002637.VMS](00002637.VMS) | Otana Save RE3 System |

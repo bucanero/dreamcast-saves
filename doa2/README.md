@@ -30,3 +30,16 @@ permalink: ./doa2/
 | ![Dead or Alive 2](../icons/DEADORALIVE2.GIF) | `DEADORALIVE2` | [doa2jpse.VMI](doa2jpse.VMI) | [doa2jpse.VMS](doa2jpse.VMS) | All secret open! (US Version) |
 | ![Dead or Alive 2](../icons/DEADORALIVE2.GIF) | `DEADORALIVE2` | [v87623.vmi](v87623.vmi) | [v87623.VMS](v87623.VMS) | Everything gotten  |
 | ![Dead or Alive 2](../icons/DOA2DATA_JPN.GIF) | `DOA2DATA_JPN` | [v64364.vmi](v64364.vmi) | [v64364.VMS](v64364.VMS) | todos personagens, bye  |
+| ![Dead or Alive 2](../icons/DEADORALIVE2.GIF) | `DEADORALIVE2` | [00000037.VMI](00000037.VMI) | [00000037.VMS](00000037.VMS) | Sauvegarde euro. tous les persos et les costumes dont les costumes speciaux tina,kazumi et helena |
+| ![Dead or Alive 2](../icons/DEADORALIVE2.GIF) | `DEADORALIVE2` | [00001060.VMI](00001060.VMI) | [00001060.VMS](00001060.VMS) | Kasumi is naked in intro & "bounce" is maxed out!     NOTE: DO NOT CHANGE THE AGE SETTING! It is set at 255. If you alter it you will not get it back unless you use the save again! |
+| ![Dead or Alive 2](../icons/DEADORALIVE2.GIF) | `DEADORALIVE2` | [00001181.VMI](00001181.VMI) | [00001181.VMS](00001181.VMS) | ppppqqqqqqqqq |
+| ![Dead or Alive 2](../icons/DEADORALIVE2.GIF) | `DEADORALIVE2` | [00002345.VMI](00002345.VMI) | [00002345.VMS](00002345.VMS) | hivcfvfv |
+| ![Dead or Alive 2](../icons/DEADORALIVE2.GIF) | `DEADORALIVE2` | [00002492.VMI](00002492.VMI) | [00002492.VMS](00002492.VMS) | Try to beat my time attacks ! :P By SiZiOUS (http://sbibuilder.dc-france.com/) |
+| ![Dead or Alive 2](../icons/DEADORALIVE2.GIF) | `DEADORALIVE2` | [00002715.VMI](00002715.VMI) | [00002715.VMS](00002715.VMS) | alles frei und realdemo |
+| ![Dead or Alive 2](../icons/DOA2DATA_JPN.GIF) | `DOA2DATA_JPN` | [00002771.VMI](00002771.VMI) | [00002771.VMS](00002771.VMS) | seum 3e costume qques perso |
+| ![Dead or Alive 2](../icons/DEADORALIVE2.GIF) | `DEADORALIVE2` | [00003098.VMI](00003098.VMI) | [00003098.VMS](00003098.VMS) | All costumes.Kasumi good Playing. |
+| ![Dead or Alive 2](../icons/DOA2DATA_JPN.GIF) | `DOA2DATA_JPN` | [00000124.VMI](00000124.VMI) | [00000124.VMS](00000124.VMS) | 3 premiers costumes débloqués pour chaque personnage |
+| ![Dead or Alive 2](../icons/DOA2DATA_JPN.GIF) | `DOA2DATA_JPN` | [00000212.VMI](00000212.VMI) | [00000212.VMS](00000212.VMS) | everything unlocked (all costumes and characters + images gallery) |
+| ![Dead or Alive 2](../icons/DOA2DATA_JPN.GIF) | `DOA2DATA_JPN` | [00000293.VMI](00000293.VMI) | [00000293.VMS](00000293.VMS) | All Costumes Unlocked. |
+| ![Dead or Alive 2](../icons/DOA2DATA_JPN.GIF) | `DOA2DATA_JPN` | [00002111.VMI](00002111.VMI) | [00002111.VMS](00002111.VMS) | No description |
+| ![Dead or Alive 2](../icons/DOA2DATA_JPN.GIF) | `DOA2DATA_JPN` | [00003006.VMI](00003006.VMI) | [00003006.VMS](00003006.VMS) | Jogo zerado Por Sn<L!NK> |

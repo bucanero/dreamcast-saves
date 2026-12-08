@@ -11,3 +11,6 @@ v62477.vmi=I am up to the last level
 v35819.vmi=to level 7-A 
 v71379.vmi=I've finished the game. 
 00001154.vmi=i am up to stage 4 
+00000467.VMI=varias fases
+00001089.VMI=All Checkpoints Open
+00001565.VMI=all stages unlocked shortymac

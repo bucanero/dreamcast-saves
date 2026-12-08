@@ -1,1 +1,13 @@
 jetsetdx.VMI=Perfect Save! All Secret Open!
+00000407.VMI=Tout, tout, tout, vous aurez tout sur l'graffiti ! (lol)
+00002166.VMI=All unlocked : Goji Rokaku, Love Shockers, Poison Jam, Noise Tank and Potts (dog)+all graffity soul. By : ALGERIAN
+00002191.VMI=-={(kolibry)}=- game clear, on the raod of graffiti soul !
+00002321.VMI=Tout en JET !
+00002695.VMI=only levels clear,need liberat other gangs
+00002861.VMI=Small grafitti from Shenmue (Ryo & ShenHua). [Rolly - www.sega.prv.pl]
+00002902.VMI=Small custom JSR graffiti - girl from manga. [Rolly - www.sega.prv.pl]
+00002903.VMI=Xtra large custom JSR graffiti - Sega Support Site logo. [Rolly - www.sega.prv.pl]
+00003004.VMI=Jogo zerado (faltam alguns grafites)
+00003027.VMI=jet set radioooooo
+00003034.VMI=DFL - Jet Set Radio. Almost characters unlocked
+00003005.VMI=Jogo zerado (faltam alguns grafites) Por Sn<L!NK>

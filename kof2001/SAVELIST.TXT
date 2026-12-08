@@ -1,3 +1,8 @@
 KOF_2001.VMI=Puzzle Mode & All Gallery Unlocked
 v37891.vmi=modo puzzle habilitado the king of fighters 2001 
 v91551.vmi=KOF2001 mestres feitos. Perfectsalve. Aproveite. ass: GERECO. 
+00000677.VMI=ZERO & IGNIZ unlocked.
+00001158.VMI=By:HADES ALL UNLOCKED!
+00001448.VMI=All Characters: Igniz and Zero Ass: Zetinho Br.
+00001693.VMI=AQUI E O NC<CURRADOR.ESSE SAVE ESTA TUDO Q TEM NO JOGO FECHADO, ESTA ABERTO INCLUINDO OS DOIS ULTIMOS BOSS=MESTRES. OK DESFRUSTEN DO SAVE PORQ EU RALEI MUITO
+00002163.VMI=all unlocked

@@ -5,3 +5,5 @@ v94898.vmi=HelpGuru's Game Save. This Game save has everything that you could po
 v45604.vmi=All lures, including sonic, and all areas. Only HUGE fish in practice diary, right on last tournement in 1st! 
 v72094.vmi=My save. Sonic lure unlocked 
 00000073.vmi=Very good save. 
+00000238.VMI=Les meilleurs scores, pourez vous faire mieux?
+00001114.VMI=All Lakes & All Lures *Including The "SONIC" Lure!

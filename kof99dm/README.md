@@ -16,3 +16,4 @@ permalink: ./kof99dm/
 | ![The King Of Fighters: Dream Match '99](../icons/KOF_1999.DAT.GIF) | `KOF_1999.DAT` | [v7284.vmi](v7284.vmi) | [v7284.VMS](v7284.VMS) | SECRETS PHOTOS  |
 | ![The King Of Fighters: Dream Match '99](../icons/KOF_1999.DAT.GIF) | `KOF_1999.DAT` | [KOF_1998.VMI](KOF_1998.VMI) | [KOF_1998.VMS](KOF_1998.VMS) | Best Save, Everything Unlocked |
 | ![The King Of Fighters: Dream Match '99](../icons/KOF_1999.DAT.GIF) | `KOF_1999.DAT` | [v86685.vmi](v86685.vmi) | [v86685.VMS](v86685.VMS) | KOF 99 Dream Match Save |
+| ![The King Of Fighters: Dream Match '99](../icons/KOF_1999.DAT.GIF) | `KOF_1999.DAT` | [00000674.VMI](00000674.VMI) | [00000674.VMS](00000674.VMS) | All pictures. |

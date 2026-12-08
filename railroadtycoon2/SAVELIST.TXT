@@ -6,3 +6,4 @@ v21051.vmi=All senerios have been played but not all have been beat.
 v1995.vmi=3 scenerios finished. each are great money makers. 
 v95539.vmi=First two senerios beat, with silver medals in easy mode, and over a million dollars for each senerio. 
 RTYCOON2.VMI=Completed save. 4 bonus stages.
+00001024.VMI=mercury@mail.zp.ua

@@ -26,3 +26,5 @@ v87984.vmi=my high scores
 v87760.vmi=my high score 
 00000692.vmi=Swirl hi-scores 
 SWIRL.VMI=SEGA Swirl VMU icon.
+00001542.VMI=hi-scores up to level 8 [33972]
+00003169.VMI=segaswirl full upload!

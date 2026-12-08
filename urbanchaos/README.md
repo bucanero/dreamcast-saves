@@ -17,3 +17,6 @@ permalink: ./urbanchaos/
 | ![Urban Chaos](../icons/UR_CHAOS.006.GIF) | `UR_CHAOS.006` | [v24319.vmi](v24319.vmi) | [v24319.VMS](v24319.VMS) | This is a download for those who want just a start and not the whole thing finished... enjoy$$$  |
 | ![Urban Chaos](../icons/UR_CHAOS.001.GIF) | `UR_CHAOS.001` | [v76883.vmi](v76883.vmi) | [v76883.VMS](v76883.VMS) | Past level 20.  |
 | ![Urban Chaos](../icons/UR_CHAOS.010.GIF) | `UR_CHAOS.010` | [v8052.vmi](v8052.vmi) | [v8052.VMS](v8052.VMS) | All Levels completed up until level 10 , The Arms (Where you have to blow up the gangsters weapon stores)  |
+| ![Urban Chaos](../icons/UR_CHAOS.001.GIF) | `UR_CHAOS.001` | [00001356.VMI](00001356.VMI) | [00001356.VMS](00001356.VMS) | complite |
+| ![Urban Chaos](../icons/UR_CHAOS.001.GIF) | `UR_CHAOS.001` | [00001829.VMI](00001829.VMI) | [00001829.VMS](00001829.VMS) | All open. by Diogo the Master. evilfaithbr@yahoo.com.br |
+| ![Urban Chaos](../icons/UR_CHAOS.001.GIF) | `UR_CHAOS.001` | [00002066.VMI](00002066.VMI) | [00002066.VMS](00002066.VMS) | completed |

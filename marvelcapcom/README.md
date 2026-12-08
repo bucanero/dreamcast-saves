@@ -19,3 +19,4 @@ permalink: ./marvelcapcom/
 | ![Marvel vs Capcom](../icons/MVLVSCAP_DAT.GIF) | `MVLVSCAP_DAT` | [v55825.vmi](v55825.vmi) | [v55825.VMS](v55825.VMS) | OPENING ALL SECRETS  |
 | ![Marvel vs Capcom](../icons/MVLVSCAP_DAT.GIF) | `MVLVSCAP_DAT` | [00000007.vmi](00000007.vmi) | [00000007.VMS](00000007.VMS) | Perfect Save. Onslaught Mode.  |
 | ![Marvel vs Capcom](../icons/MVLVSCAP_DAT.GIF) | `MVLVSCAP_DAT` | [00000008.vmi](00000008.vmi) | [00000008.VMS](00000008.VMS) | JP Perfect Save! All Open! |
+| ![Marvel vs Capcom](../icons/MVLVSCAP_DAT.GIF) | `MVLVSCAP_DAT` | [00001087.VMI](00001087.VMI) | [00001087.VMS](00001087.VMS) | All hidden characters, Onslaught mode enabled |

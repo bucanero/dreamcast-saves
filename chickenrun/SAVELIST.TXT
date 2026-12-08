@@ -2,3 +2,6 @@ v70580.vmi=A CAMINHO DO FIM! 80% DO JOGO. SEM TRUQUES! VARIOS MOVIES EFOTOS. SEJ
 v7111.vmi=100% beaten. Including the Bonus Movie. All pics/movies/map pieces unlocked. 
 v98258.vmi=100% game complete with all levels, picture gallery and movie clipings except only one bonus ending clip. 
 CHICKEN.VMI=Perfect Save! All Open!
+00001052.VMI=All Unlocked
+00001300.VMI=projdena vsya
+00001399.VMI=<>

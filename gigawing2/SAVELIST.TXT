@@ -4,3 +4,6 @@ v58396.vmi=it has every ship, all artwork bolth codes. best code save i GUARNTE!
 v36524.vmi=Almost all finished... I have 4 upgraded planes, all artwork, and "character event mode off".You still need 1 plane (get with Albatross), and the other special option (unlock by getting more points). 
 v29890.vmi=It's about 80% done. lost of gallery pic's open. you should enjoy. 
 GIGAWIN2.VMI=Perfect Save! All Secret Open!
+00000605.VMI=every artworks n' airplanes.                       by:BrazilBoy
+00001075.VMI=All Ships, Secret Options Open, & Score Attack Stages Open
+00002086.VMI=done

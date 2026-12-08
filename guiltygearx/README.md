@@ -23,3 +23,4 @@ permalink: ./guiltygearx/
 | ![Guilty Gear X](../icons/DCGUILTY.DAT.GIF) | `DCGUILTY.DAT` | [v40444.vmi](v40444.vmi) | [v40444.VMS](v40444.VMS) | [Japanese] New colors, characters, voices and GG Mode opened. A great hi-score.  |
 | ![Guilty Gear X](../icons/DCGUILTY.DAT.GIF) | `DCGUILTY.DAT` | [v66277.vmi](v66277.vmi) | [v66277.VMS](v66277.VMS) | [Japanese] New colors. Dizzy and Testament avaliable.  |
 | ![Guilty Gear X](../icons/DCGUILTY.DAT.GIF) | `DCGUILTY.DAT` | [guiltyx.VMI](guiltyx.VMI) | [guiltyx.VMS](guiltyx.VMS) | Perfect save! all secret open! |
+| ![Guilty Gear X](../icons/DCGUILTY.DAT.GIF) | `DCGUILTY.DAT` | [00000455.VMI](00000455.VMI) | [00000455.VMS](00000455.VMS) | Testament et Dizzy débloqués. |

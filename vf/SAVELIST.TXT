@@ -3,3 +3,6 @@ v57870.vmi=Ending movie unlocked plus unbeatable records. VF 4 life
 v42173.vmi=Ending unlocked! 
 00001125.vmi=COMPLETE! Ending movie unlocked. 
 vf3tb.VMI=Perfect Save! All Secret Open!
+00000046.VMI=film de fin dispo
+00000260.VMI=Film de fin
+00002639.VMI=Otana Save VF3 System

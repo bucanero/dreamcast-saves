@@ -20,3 +20,4 @@ permalink: ./suzukirace/
 | ![Suzuki Alstare Extreme Racing](../icons/ALSTRACE.SAV.GIF) | `ALSTRACE.SAV` | [v19512.vmi](v19512.vmi) | [v19512.VMS](v19512.VMS) | OPENING ALL SECRETS  |
 | ![Suzuki Alstare Extreme Racing](../icons/ALSTRACE.SAV.GIF) | `ALSTRACE.SAV` | [00000727.vmi](00000727.vmi) | [00000727.VMS](00000727.VMS) | Suzuki Alstare Extreme Racing with novice session #1 completed.  |
 | ![Suzuki Alstare Extreme Racing](../icons/ALSTRACE.SAV.GIF) | `ALSTRACE.SAV` | [SUZUKI.VMI](SUZUKI.VMI) | [SUZUKI.VMS](SUZUKI.VMS) | All unlocked. |
+| ![Suzuki Alstare Extreme Racing](../icons/ALSTRACE.SAV.GIF) | `ALSTRACE.SAV` | [00002088.VMI](00002088.VMI) | [00002088.VMS](00002088.VMS) | done |

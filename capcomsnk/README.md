@@ -34,3 +34,7 @@ permalink: ./capcomsnk/
 | ![Capcom vs SNK: Millennium Fight 2000](../icons/ICONDATA_VMS.GIF) | `ICONDATA_VMS` | [v56329.vmi](v56329.vmi) | [v56329.VMS](v56329.VMS) | Capcom vs SNK Icon  |
 | ![Capcom vs SNK: Millennium Fight 2000](../icons/CAPVSSNK_SYS.GIF) | `CAPVSSNK_SYS` | [cvs1jp01.VMI](cvs1jp01.VMI) | [cvs1jp01.VMS](cvs1jp01.VMS) | All mode and all character! |
 | ![Capcom vs SNK: Millennium Fight 2000](../icons/CAPVSSNK_SYS.GIF) | `CAPVSSNK_SYS` | [v40109.vmi](v40109.vmi) | [v40109.VMS](v40109.VMS) | [Japanese] Ken is ryu color 1  |
+| ![Capcom vs SNK: Millennium Fight 2000](../icons/VS.SNKMF_SYS.GIF) | `VS.SNKMF_SYS` | [00000122.VMI](00000122.VMI) | [00000122.VMS](00000122.VMS) | acheté ex ryu et ex iori, débloqué les autres (extra characters) acheté secret 62, 63 et 64 (combat contre gouki, morigane et nakoruru) extra colors débloquées tous les extra stages débloqués sauf celui de sagat (ciel violet) acheté pair match mode, character ratio selection et original music |
+| ![Capcom vs SNK: Millennium Fight 2000](../icons/CAPVSSNK_SYS.GIF) | `CAPVSSNK_SYS` | [00002470.VMI](00002470.VMI) | [00002470.VMS](00002470.VMS) | No description |
+| ![Capcom vs SNK: Millennium Fight 2000](../icons/VS.SNKMF_SYS.GIF) | `VS.SNKMF_SYS` | [00002471.VMI](00002471.VMI) | [00002471.VMS](00002471.VMS) | No description |
+| ![Capcom vs SNK: Millennium Fight 2000](../icons/VS.SNKMF_SYS.GIF) | `VS.SNKMF_SYS` | [00002628.VMI](00002628.VMI) | [00002628.VMS](00002628.VMS) | Otana Save Capcom Vs SNK System |

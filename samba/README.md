@@ -47,3 +47,12 @@ permalink: ./samba/
 | ![Samba de Amigo](../icons/SAMBAV2K.D13.GIF) | `SAMBAV2K.D13` | [MUSIC_13.VMI](MUSIC_13.VMI) | [MUSIC_13.VMS](MUSIC_13.VMS) | Track 13 Samba de Amigo ver. 2000 |
 | ![Samba de Amigo](../icons/SAMBAV2K.D14.GIF) | `SAMBAV2K.D14` | [MUSIC_14.VMI](MUSIC_14.VMI) | [MUSIC_14.VMS](MUSIC_14.VMS) | Track 14 Samba de Amigo ver. 2000 |
 | ![Samba de Amigo](../icons/SAMBAV2K.D15.GIF) | `SAMBAV2K.D15` | [MUSIC_15.VMI](MUSIC_15.VMI) | [MUSIC_15.VMS](MUSIC_15.VMS) | Track 15 Samba de Amigo ver. 2000 |
+| ![Samba de Amigo](../icons/SAMBAUS1.D13.GIF) | `SAMBAUS1.D13` | [00000182.VMI](00000182.VMI) | [00000182.VMS](00000182.VMS) | Aucune description |
+| ![Samba de Amigo](../icons/SAMBAUS1.D12.GIF) | `SAMBAUS1.D12` | [00000183.VMI](00000183.VMI) | [00000183.VMS](00000183.VMS) | Aucune description |
+| ![Samba de Amigo](../icons/SAMBAUS1.D11.GIF) | `SAMBAUS1.D11` | [00000184.VMI](00000184.VMI) | [00000184.VMS](00000184.VMS) | Aucune description |
+| ![Samba de Amigo](../icons/SAMBAUS1.D10.GIF) | `SAMBAUS1.D10` | [00000185.VMI](00000185.VMI) | [00000185.VMS](00000185.VMS) | Aucune description |
+| ![Samba de Amigo](../icons/SAMBAUS1.SYS.GIF) | `SAMBAUS1.SYS` | [00000339.VMI](00000339.VMI) | [00000339.VMS](00000339.VMS) | High Scores&All Music Open |
+| ![Samba de Amigo](../icons/SAMBAEU1.SYS.GIF) | `SAMBAEU1.SYS` | [00001708.VMI](00001708.VMI) | [00001708.VMS](00001708.VMS) | Luth's system save, hopefully with PAL download songs? |
+| ![Samba de Amigo](../icons/SAMBAV2K.SYS.GIF) | `SAMBAV2K.SYS` | [00000211.VMI](00000211.VMI) | [00000211.VMS](00000211.VMS) | story 5-2 |
+| ![Samba de Amigo](../icons/SAMBAV2K.SYS.GIF) | `SAMBAV2K.SYS` | [00001906.VMI](00001906.VMI) | [00001906.VMS](00001906.VMS) | samba mmmmmmm |
+| ![Samba de Amigo](../icons/SAMBAV2K.SYS.GIF) | `SAMBAV2K.SYS` | [00002887.VMI](00002887.VMI) | [00002887.VMS](00002887.VMS) | angelo falta 3 pra zera |

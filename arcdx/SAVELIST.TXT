@@ -1,2 +1,8 @@
 arcdx1.VMI=Action Replay CDX save with many codes loaded.
 AR423.VMI=This Action Replay CDX code save contains codes for 423 games (including orginal codes) for all regions.
+00000300.VMI=codes pour + de 100 jeux!
+00000944.VMI=codes qui marches a 100% sur jeux pal
+00001234.VMI=This is the biggest AR save what I created - save for 345 games [JAP,US,EU] by Pavlik - pavlikdc@o2.pl
+00002071.VMI=68 games
+00002873.VMI=1
+00002874.VMI=2

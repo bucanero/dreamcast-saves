@@ -16,3 +16,5 @@ permalink: ./streetfight3di/
 | ![Street Fighter 3: Double Impact](../icons/STF3_D_I.DAT.GIF) | `STF3_D_I.DAT` | [v75558.vmi](v75558.vmi) | [v75558.VMS](v75558.VMS) | everything unlocked. shin Akuma: at selection screen go to Akuma and hold start and press any kick or punch buttons.   |
 | ![Street Fighter 3: Double Impact](../icons/STF3_D_I.DAT.GIF) | `STF3_D_I.DAT` | [v88846.vmi](v88846.vmi) | [v88846.VMS](v88846.VMS) | OPENING ALL SECRETS & CHARACTERS  |
 | ![Street Fighter 3: Double Impact](../icons/STF3_D_I.DAT.GIF) | `STF3_D_I.DAT` | [v33370.vmi](v33370.vmi) | [v33370.VMS](v33370.VMS) | OPTION EXTRA ALL CLEAR |
+| ![Street Fighter 3: Double Impact](../icons/STF3_D_I.DAT.GIF) | `STF3_D_I.DAT` | [00000680.VMI](00000680.VMI) | [00000680.VMS](00000680.VMS) | GILL unlocked. |
+| ![Street Fighter 3: Double Impact](../icons/STF3_D_I.DAT.GIF) | `STF3_D_I.DAT` | [00002631.VMI](00002631.VMI) | [00002631.VMS](00002631.VMS) | Otana Save SF3 DI System |

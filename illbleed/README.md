@@ -25,3 +25,8 @@ permalink: ./illbleed/
 | ![Illbleed](../icons/ILLBLEED.SAV.GIF) | `ILLBLEED.SAV` | [v78583.vmi](v78583.vmi) | [v78583.VMS](v78583.VMS) | half way through the first stage have a breath and injection.  |
 | ![Illbleed](../icons/ILLBLEED.SAV.GIF) | `ILLBLEED.SAV` | [v18164.vmi](v18164.vmi) | [v18164.VMS](v18164.VMS) | ALLMOST FINISHED WITH FIRST STAGE WITH LOTS OF NEAT STUFF LIKE THE HORROR MONITOR AND CALCULATOR  |
 | ![Illbleed](../icons/ILLBLEED.SAV.GIF) | `ILLBLEED.SAV` | [illbldjp.VMI](illbldjp.VMI) | [illbldjp.VMS](illbldjp.VMS) | Last save and the character is nude! |
+| ![Illbleed](../icons/ILLBLEED.SAV.GIF) | `ILLBLEED.SAV` | [00001648.VMI](00001648.VMI) | [00001648.VMS](00001648.VMS) | ultimate Boss.Eriko Nude |
+| ![Illbleed](../icons/ILLBLEED.OMK.GIF) | `ILLBLEED.OMK` | [00001649.VMI](00001649.VMI) | [00001649.VMS](00001649.VMS) | appendix,minigames bonus |
+| ![Illbleed](../icons/ILLBLEED.SAV.GIF) | `ILLBLEED.SAV` | [00001710.VMI](00001710.VMI) | [00001710.VMS](00001710.VMS) | STAGES 1&2&3 FREE MANY ITEMS.CODE STAGE 3:9663 |
+| ![Illbleed](../icons/ILLBLEED.SAV.GIF) | `ILLBLEED.SAV` | [00001713.VMI](00001713.VMI) | [00001713.VMS](00001713.VMS) | STAGES 4&5&6 FREE MANY ITEMS.CODE FOR CALCULATOR STAGE 4 FIRST:1863 SECOND:2161 |
+| ![Illbleed](../icons/ILLBLEED.SAV.GIF) | `ILLBLEED.SAV` | [00001729.VMI](00001729.VMI) | [00001729.VMS](00001729.VMS) | STAGE 7 FREE MUCH MONEY |

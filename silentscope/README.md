@@ -20,3 +20,5 @@ permalink: ./silentscope/
 | ![Silent Scope](../icons/SILENT01.DAT.GIF) | `SILENT01.DAT` | [v91000.vmi](v91000.vmi) | [v91000.VMS](v91000.VMS) | [USA] Game solved on difficultlty level 4Real time aiming unlocked The realtime aime makes the game so much better to play See if you can beat my scores. Have fun  |
 | ![Silent Scope](../icons/SILENT01.DAT.GIF) | `SILENT01.DAT` | [v47063.vmi](v47063.vmi) | [v47063.VMS](v47063.VMS) | 3 outdoor training stages unlocked.  |
 | ![Silent Scope](../icons/SSCOPE01.DAT.GIF) | `SSCOPE01.DAT` | [sscopejp.VMI](sscopejp.VMI) | [sscopejp.VMS](sscopejp.VMS) | time 999, continue 999 |
+| ![Silent Scope](../icons/SILENT01.DAT.GIF) | `SILENT01.DAT` | [00000021.VMI](00000021.VMI) | [00000021.VMS](00000021.VMS) | sauvegarde normale |
+| ![Silent Scope](../icons/SILENT01.DAT.GIF) | `SILENT01.DAT` | [00002957.VMI](00002957.VMI) | [00002957.VMS](00002957.VMS) | Silent Scope Save |

@@ -29,3 +29,28 @@ permalink: ./metropolisracer/
 | ![Metropolis Street Racer](../icons/MSRSINGL.SAV.GIF) | `MSRSINGL.SAV` | [v84436.vmi](v84436.vmi) | [v84436.VMS](v84436.VMS) | [IMPORT] Hacked file better than the other guys save here trust me I downloded it !! Mines is better everything unlokced plus all the best cars won in challenge more ( Nissan GTR SkyLine, Audi TT Roadster loved that car in Mission Imposible:2 |
 | ![Metropolis Street Racer](../icons/MSRSINGL.SAV.GIF) | `MSRSINGL.SAV` | [v6728.vmi](v6728.vmi) | [v6728.VMS](v6728.VMS) | todos os carros e pistas.  |
 | ![Metropolis Street Racer](../icons/MSRSINGL.SAV.GIF) | `MSRSINGL.SAV` | [v74970.vmi](v74970.vmi) | [v74970.VMS](v74970.VMS) | 95% do game completo. otimo save!!!!  |
+| ![Metropolis Street Racer](../icons/MSRSINGL.SAV.GIF) | `MSRSINGL.SAV` | [00000049.VMI](00000049.VMI) | [00000049.VMS](00000049.VMS) | toutes les voitures, pistes dispo (version 60hertz) |
+| ![Metropolis Street Racer](../icons/MSRSINGL.SAV.GIF) | `MSRSINGL.SAV` | [00000271.VMI](00000271.VMI) | [00000271.VMS](00000271.VMS) | all open full save |
+| ![Metropolis Street Racer](../icons/MSRSINGL.SAV.GIF) | `MSRSINGL.SAV` | [00000492.VMI](00000492.VMI) | [00000492.VMS](00000492.VMS) | completo             divoncir@pop.com.br |
+| ![Metropolis Street Racer](../icons/MSRSINGL.SAV.GIF) | `MSRSINGL.SAV` | [00000726.VMI](00000726.VMI) | [00000726.VMS](00000726.VMS) | 50% GAME |
+| ![Metropolis Street Racer](../icons/MSRSINGL.SAV.GIF) | `MSRSINGL.SAV` | [00001270.VMI](00001270.VMI) | [00001270.VMS](00001270.VMS) | Metropolis Street Racer [SILANTIY] |
+| ![Metropolis Street Racer](../icons/MSRSINGL.SAV.GIF) | `MSRSINGL.SAV` | [00001296.VMI](00001296.VMI) | [00001296.VMS](00001296.VMS) | 100%(60 Herz) |
+| ![Metropolis Street Racer](../icons/MSRSINGL.SAV.GIF) | `MSRSINGL.SAV` | [00001298.VMI](00001298.VMI) | [00001298.VMS](00001298.VMS) | MSR cousin game:) |
+| ![Metropolis Street Racer](../icons/MSRGHOST.169.GIF) | `MSRGHOST.169` | [00001312.VMI](00001312.VMI) | [00001312.VMS](00001312.VMS) | Ghost car |
+| ![Metropolis Street Racer](../icons/MSRSINGL.SAV.GIF) | `MSRSINGL.SAV` | [00001401.VMI](00001401.VMI) | [00001401.VMS](00001401.VMS) | 55%games |
+| ![Metropolis Street Racer](../icons/MSRSINGL.SAV.GIF) | `MSRSINGL.SAV` | [00001956.VMI](00001956.VMI) | [00001956.VMS](00001956.VMS) | kucha kudos vozmozhny novye tachki |
+| ![Metropolis Street Racer](../icons/MSRSINGL.SAV.GIF) | `MSRSINGL.SAV` | [00002067.VMI](00002067.VMI) | [00002067.VMS](00002067.VMS) | completed |
+| ![Metropolis Street Racer](../icons/MSRSINGL.SAV.GIF) | `MSRSINGL.SAV` | [00002079.VMI](00002079.VMI) | [00002079.VMS](00002079.VMS) | 25% |
+| ![Metropolis Street Racer](../icons/MSRSINGL.SAV.GIF) | `MSRSINGL.SAV` | [00002113.VMI](00002113.VMI) | [00002113.VMS](00002113.VMS) | metade do jogo ass:gregory |
+| ![Metropolis Street Racer](../icons/MSRGHOST.088.GIF) | `MSRGHOST.088` | [00002241.VMI](00002241.VMI) | [00002241.VMS](00002241.VMS) | e5rytert  ret ert erte rr |
+| ![Metropolis Street Racer](../icons/MSRSINGL.SAV.GIF) | `MSRSINGL.SAV` | [00002322.VMI](00002322.VMI) | [00002322.VMS](00002322.VMS) | The best cars ready to run away of the guys |
+| ![Metropolis Street Racer](../icons/MSRSINGL.SAV.GIF) | `MSRSINGL.SAV` | [00002340.VMI](00002340.VMI) | [00002340.VMS](00002340.VMS) | 60HZ SAVE 50%/chapter 12 check: matchingservice.dcarena.de by rafraf july 2006 |
+| ![Metropolis Street Racer](../icons/MSRGHOST.084.GIF) | `MSRGHOST.084` | [00002347.VMI](00002347.VMI) | [00002347.VMS](00002347.VMS) | 60hz/ghost car More times on: http://matchingservice.dcarena.de by.rafraf |
+| ![Metropolis Street Racer](../icons/MSRGHOST.085.GIF) | `MSRGHOST.085` | [00002348.VMI](00002348.VMI) | [00002348.VMS](00002348.VMS) | 60hz/ghost car More times on: http://matchingservice.dcarena.de by.rafraf |
+| ![Metropolis Street Racer](../icons/MSRSINGL.SAV.GIF) | `MSRSINGL.SAV` | [00002359.VMI](00002359.VMI) | [00002359.VMS](00002359.VMS) | Complete save. http://matchingservice.dcarena.de @rafraf 2006 |
+| ![Metropolis Street Racer](../icons/MSRSINGL.SAV.GIF) | `MSRSINGL.SAV` | [00002375.VMI](00002375.VMI) | [00002375.VMS](00002375.VMS) | 60HZ-Save All Cars,All Tracks(262) Join http://matchingservice.dcarena.de |
+| ![Metropolis Street Racer](../icons/MSRSINGL.SAV.GIF) | `MSRSINGL.SAV` | [00002489.VMI](00002489.VMI) | [00002489.VMS](00002489.VMS) | Very advanced single player game (50Hz). By SiZiOUS (http://sbibuilder.dc-france.com/) |
+| ![Metropolis Street Racer](../icons/MSRSINGL.SAV.GIF) | `MSRSINGL.SAV` | [00002577.VMI](00002577.VMI) | [00002577.VMS](00002577.VMS) | all clear pasei tudu eu sou bom feradogarfo@hotmail.com |
+| ![Metropolis Street Racer](../icons/MSRSINGL.SAV.GIF) | `MSRSINGL.SAV` | [00002955.VMI](00002955.VMI) | [00002955.VMS](00002955.VMS) | MSR Single Save |
+| ![Metropolis Street Racer](../icons/MSRSINGL.SAV.GIF) | `MSRSINGL.SAV` | [00003002.VMI](00003002.VMI) | [00003002.VMS](00003002.VMS) | MOE COXPAHEHNE !!! |
+| ![Metropolis Street Racer](../icons/MSRSINGL.SAV.GIF) | `MSRSINGL.SAV` | [00003003.VMI](00003003.VMI) | [00003003.VMS](00003003.VMS) | Carros Abertos ate o Peugeout 306   Data: 28/06/08 por Sn<L!NK> |
